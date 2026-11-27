@@ -12,6 +12,8 @@ for i in range(len(L)-1):
     exp=st0+(en0-st0)*cum[i]
     cands=[g for g in gaps if g not in used and (not bounds or g>bounds[-1])]
     g=min(cands,key=lambda x:abs(x-exp)); bounds.append(g); used.add(g)
+import os
+if os.environ.get("B"): bounds=[float(x) for x in os.environ["B"].split(",")]
 edges=[0]+bounds+[dur]
 print([round(x,2) for x in edges])
 # build voice.wav with small lead and keep natural timing
