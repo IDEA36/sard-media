@@ -13,6 +13,7 @@ Lives in the GitHub repo IDEA36/sard-media under engine/. Work in a fresh folder
 ### Zero confirmations
 - The owner taps NOTHING except "موافق — انشر" on the office approval card. Never ask him to confirm, approve, click or save anything on the PC or in chat. His standing instruction covers generating and downloading the daily Mansour voiceover from his own ElevenLabs account.
 - Never write files to his PC. Final mp4, voice mp3 and script go to this repo (videos/, voices/, scripts/).
+- The ElevenLabs download may be named ElevenLabs_<UTC>__s50_sim75_v4.mp3 (no voice name); list Downloads and take the newest ElevenLabs_*.mp3. Trim leading silence before split.py; pass B=<bounds> to split.py to set sentence bounds manually from silencedetect if the auto split looks wrong.
 
 ### 5:00 PM Riyadh = video is live, 100%
 - The video must be public on YouTube and TikTok by 17:00 Riyadh. Earlier is better.
@@ -40,7 +41,7 @@ Lives in the GitHub repo IDEA36/sard-media under engine/. Work in a fresh folder
 - NO caption bar; only occasional big keyword pops built into the motion.
 - Clean, realistic, high-quality drawings, nothing overlapping.
 - Transitions and SFX fresh every video (v.html TR list + new ones; bed.py TRS map).
-- Done topics (don't repeat): ep1 Eiffel Tower, ep2 mosquito deadliest animal, ep3 Cleopatra/Moon landing, ep4 baqala + octopus story, ep5 Venus day longer than its year. Next episode number = highest N in videos/sard_epN_* + 1.
+- Done topics (don't repeat): ep1 Eiffel Tower, ep2 mosquito deadliest animal, ep3 Cleopatra/Moon landing, ep4 baqala + octopus story, ep5 Venus day longer than its year, ep6 GTA 6 day-one $3.79B (trend). Next episode number = highest N in videos/sard_epN_* + 1.
 
 ## Pipeline
 1. script.json: {"L":[line, ...]} 6–9 short colloquial lines, 20–30 s.
