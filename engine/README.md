@@ -25,6 +25,12 @@ Lives in the GitHub repo IDEA36/sard-media under engine/. Work in a fresh folder
 - Keep key text and faces out of the TikTok UI zones: top 160px (search bar), right strip x>900 between y 700–1650 (buttons), bottom y>1600 (caption). Motion may pass through those zones; important content must not sit there.
 - The watermark "سَرد|" may move per episode (any corner/edge that is clear of the UI zones and of that episode's motion). It must never be covered by the motion.
 
+### TikTok cover (owner's order 2026-11-27) — every video
+- Every TikTok post gets an eye-catching COVER that works like a hook, so his profile grid isn't grey: big 2-line hook text (one word in copper) inside a dark rounded box near the top, a bold full-bleed illustration of the topic below, a copper pill with a teaser question at the bottom, small "سَرد|" mark. Keep text inside the profile-grid crop (y 240–1680). Never reveal the answer on the cover. Example: engine/cover_example.py → scripts/sard_ep6_cover.png.
+- Render cover.png (1080x1920), then make the TikTok version with the cover as its first frames (TikTok uses the first frame as the cover):
+  ffmpeg -loop 1 -framerate 30 -t 0.1 -i cover.png -f lavfi -t 0.1 -i anullsrc=r=44100:cl=stereo -i sard_epN_<slug>.mp4 -filter_complex "[0:v]scale=1080:1920,format=yuv420p,setsar=1[c];[2:v]setsar=1[m];[c][1:a][m][2:a]concat=n=2:v=1:a=1[v][a]" -map "[v]" -map "[a]" -c:v libx264 -crf 18 -preset veryfast -pix_fmt yuv420p -r 30 -c:a aac -b:a 192k sard_epN_<slug>_tt.mp4
+- Push both to videos/, upload both with vidiq_video_upload, and give the TIKTOK destination its own media = the _tt upload (YouTube keeps the plain video; YouTube needs no cover).
+
 ### Content: short, shocking, for everyone
 - NOT lessons. No long explanations or numbers lists. One shocking idea per video that makes anyone say "مستحيل!" and share it.
 - Length 20–30 seconds (6–9 short lines, ~250–380 characters). Fast, light, fun.
