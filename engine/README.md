@@ -13,11 +13,12 @@ Lives in the GitHub repo IDEA36/sard-media under engine/. Work in a fresh folder
 ### Zero confirmations
 - The owner taps NOTHING except "موافق — انشر" on the office approval card. Never ask him to confirm, approve, click or save anything on the PC or in chat. His standing instruction covers generating and downloading the daily Mansour voiceover from his own ElevenLabs account.
 - Never write files to his PC. Final mp4, voice mp3 and script go to this repo (videos/, voices/, scripts/).
-- The ElevenLabs download may be named ElevenLabs_<UTC>__s50_sim75_v4.mp3 (no voice name); list Downloads and take the newest ElevenLabs_*.mp3. Trim leading silence before split.py; pass B=<bounds> to split.py to set sentence bounds manually from silencedetect if the auto split looks wrong.
+- (old note) The ElevenLabs download may be named ElevenLabs_<UTC>__s50_sim75_v4.mp3 (no voice name); list Downloads and take the newest ElevenLabs_*.mp3. Trim leading silence before split.py; pass B=<bounds> to split.py to set sentence bounds manually from silencedetect if the auto split looks wrong.
 
-### 5:00 PM Riyadh = video is live, 100%
-- The video must be public on YouTube and TikTok by 17:00 Riyadh. Earlier is better.
-- If he approves, publish right away. If he has not decided by ~16:25, the publisher publishes it anyway (his standing instruction). If he tapped "لا — عدّل", do not publish that version: fix it from his note if there is one, or make a quick replacement, and publish before 17:00.
+### Publishing (owner's order 2026-11-27)
+- When the approval card is placed, wait for him: poll the office card every ~30 s. The moment he taps "موافق — انشر", publish immediately. If he has not decided within 10 minutes, publish anyway (his standing instruction). If he taps "لا — عدّل", do not publish that version; send one ntfy notice asking for his note.
+- Daily schedule: the video must be live on YouTube and TikTok by 17:00 Riyadh, 100% (production starts 12:47, so it normally goes live ~14:00–14:30).
+- When he orders a video in chat ("نزل مقطع الحين"), do the same right away: make it, card + ntfy, publish on approval or after 10 minutes.
 
 ### Motion fills the WHOLE frame
 - #STAGE is now the full 1080x1920 frame (it used to be a 1020px box in the middle). Scenes, backgrounds, characters and motion use the whole screen: full-bleed backgrounds, elements entering from edges, camera pushes and pans across the whole height.
@@ -45,7 +46,15 @@ Lives in the GitHub repo IDEA36/sard-media under engine/. Work in a fresh folder
 
 ## Pipeline
 1. script.json: {"L":[line, ...]} 6–9 short colloquial lines, 20–30 s.
-2. Voice: ElevenLabs in Claude's built-in browser on the PC (already signed in). Check the voice is Mansour; dismiss promo dialogs ("Got it"). Paste all lines joined with " ... " into the FIRST block only, ctrl+Return, download Generation 1. It lands in C:\Users\LK\Downloads as ElevenLabs_<UTC>_Mansour*.mp3; device_stage_files it → full.mp3, and push a copy to voices/sard_epN_voice.mp3 in this repo. If a site-permission prompt blocks the browser, do not wait: send one ntfy notice and stop.
+2. Voice (NO download — a download opens a Windows "Save As" dialog that needs the owner; never click any download button in ElevenLabs):
+   a. Built-in browser tab on https://elevenlabs.io/app/speech-synthesis/text-to-speech (signed in). Check the voice is "Mansour - Saudi, Natural & Expressive"; dismiss promo dialogs ("Got it"); close the history panel if open.
+   b. Install the capture hook with javascript_tool (re-run after any page reload):
+      window.__sardFmt='opus_48000_64';window.__sardResp=[];if(!window.__sardHookV2){window.__sardHookV2=true;const of=window.fetch;window.fetch=async function(a,o){let u=(a&&a.url)||String(a);try{if(/\/v1\/text-to-(dialogue|speech)\/.*stream/.test(u)&&window.__sardFmt){const U=new URL(u);U.searchParams.set('output_format',window.__sardFmt);u=U.toString();a=(a&&a.url)?new Request(u,a):u}}catch(e){};const r=await of.call(this,a,o);try{if(/text-to-(dialogue|speech)/.test(u)){r.clone().blob().then(b=>{if(b.size>0)window.__sardResp.push({u:u.slice(0,140),ct:r.headers.get('content-type'),size:b.size,b})})}}catch(e){};return r}};'ok'
+   c. Click in the text box, ctrl+a, Delete, type all lines joined with " ... " (one block), click "Generate speech" / "Regenerate speech". Wait until window.__sardResp has an entry with size>0 (ct audio/opus).
+   d. Return it padded so the tool result is saved to a file (never into context):
+      const b=window.__sardResp.filter(x=>x.size>0)[0].b;const u=new Uint8Array(await b.arrayBuffer());let s='';for(let i=0;i<u.length;i+=8192)s+=String.fromCharCode.apply(null,u.subarray(i,i+8192));'SARDB64:'+btoa(s)+':END'+' '.repeat(Math.max(0,130000-s.length))
+   e. python3 voice_pull.py → full.mp3 (leading silence trimmed). Push a copy to voices/sard_epN_voice.mp3.
+   If ElevenLabs asks to sign in or credits are out: one ntfy notice and stop.
 3. python3 split.py → voice.wav + tl.json.
 4. Write fresh full-frame scenes in v.html (one per line). Check frames with python3 shots.py <t1> <t2> ... and look at them before the full render.
 5. python3 bed.py → music.wav + sfx.wav.
