@@ -31,6 +31,11 @@ Lives in the GitHub repo IDEA36/sard-media under engine/. Work in a fresh folder
   ffmpeg -loop 1 -framerate 30 -t 0.1 -i cover.png -f lavfi -t 0.1 -i anullsrc=r=44100:cl=stereo -i sard_epN_<slug>.mp4 -filter_complex "[0:v]scale=1080:1920,format=yuv420p,setsar=1[c];[2:v]setsar=1[m];[c][1:a][m][2:a]concat=n=2:v=1:a=1[v][a]" -map "[v]" -map "[a]" -c:v libx264 -crf 18 -preset veryfast -pix_fmt yuv420p -r 30 -c:a aac -b:a 192k sard_epN_<slug>_tt.mp4
 - Push both to videos/, upload both with vidiq_video_upload, and give the TIKTOK destination its own media = the _tt upload (YouTube keeps the plain video; YouTube needs no cover).
 
+### Mood & formats (owner's order 2026-11-28)
+- Rotate formats day to day: a fantasy/funny STORY (cartoon Saudi characters: سعد, أبو سعد, أمه…), a FANTASY fact ("ماذا لو…"), a NEW real shocking fact, a TREND fact. Stories may run 30–35 s.
+- Story structure: absurd premise in line 1 (the hook) → escalation with bigger and bigger visuals → a twist/punchline at the end.
+- Many colors in the scenes (skies, suns, clouds, birds, rooms, neon) to grab the eye — but keep our identity: Almarai, copper accents, سَرد watermark, Mansour voice, keyword pops with dark outline (BT() in scripts/sard_ep7_v.html). Don't copy other channels; same mood, our style. Examples: scripts/sard_ep7_v.html, engine/cover_example_story.py.
+
 ### Content: short, shocking, for everyone
 - NOT lessons. No long explanations or numbers lists. One shocking idea per video that makes anyone say "مستحيل!" and share it.
 - Length 20–30 seconds (6–9 short lines, ~250–380 characters). Fast, light, fun.
@@ -48,7 +53,7 @@ Lives in the GitHub repo IDEA36/sard-media under engine/. Work in a fresh folder
 - NO caption bar; only occasional big keyword pops built into the motion.
 - Clean, realistic, high-quality drawings, nothing overlapping.
 - Transitions and SFX fresh every video (v.html TR list + new ones; bed.py TRS map).
-- Done topics (don't repeat): ep1 Eiffel Tower, ep2 mosquito deadliest animal, ep3 Cleopatra/Moon landing, ep4 baqala + octopus story, ep5 Venus day longer than its year, ep6 GTA 6 day-one $3.79B (trend). Next episode number = highest N in videos/sard_epN_* + 1.
+- Done topics (don't repeat): ep1 Eiffel Tower, ep2 mosquito deadliest animal, ep3 Cleopatra/Moon landing, ep4 baqala + octopus story, ep5 Venus day longer than its year, ep6 GTA 6 day-one $3.79B (trend), ep7 story: charging the phone from the sun (charger was in his pocket). Next episode number = highest N in videos/sard_epN_* + 1.
 
 ## Pipeline
 1. script.json: {"L":[line, ...]} 6–9 short colloquial lines, 20–30 s.
