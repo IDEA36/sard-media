@@ -31,10 +31,11 @@ Lives in the GitHub repo IDEA36/sard-media under engine/. Work in a fresh folder
   ffmpeg -loop 1 -framerate 30 -t 0.1 -i cover.png -f lavfi -t 0.1 -i anullsrc=r=44100:cl=stereo -i sard_epN_<slug>.mp4 -filter_complex "[0:v]scale=1080:1920,format=yuv420p,setsar=1[c];[2:v]setsar=1[m];[c][1:a][m][2:a]concat=n=2:v=1:a=1[v][a]" -map "[v]" -map "[a]" -c:v libx264 -crf 18 -preset veryfast -pix_fmt yuv420p -r 30 -c:a aac -b:a 192k sard_epN_<slug>_tt.mp4
 - Push both to videos/, upload both with vidiq_video_upload, and give the TIKTOK destination its own media = the _tt upload (YouTube keeps the plain video; YouTube needs no cover).
 
-### Mood & formats (owner's order 2026-11-28)
-- Rotate formats day to day: a fantasy/funny STORY (cartoon Saudi characters: سعد, أبو سعد, أمه…), a FANTASY fact ("ماذا لو…"), a NEW real shocking fact, a TREND fact. Stories may run 30–35 s.
-- Story structure: absurd premise in line 1 (the hook) → escalation with bigger and bigger visuals → a twist/punchline at the end.
-- Many colors in the scenes (skies, suns, clouds, birds, rooms, neon) to grab the eye — but keep our identity: Almarai, copper accents, سَرد watermark, Mansour voice, keyword pops with dark outline (BT() in scripts/sard_ep7_v.html). Don't copy other channels; same mood, our style. Examples: scripts/sard_ep7_v.html, engine/cover_example_story.py.
+### Mood & formats (owner's order 2026-11-28, updated)
+- Stay with OUR identity (dark charcoal + off-white + copper, Almarai, سَرد mark, Mansour). Reference videos the owner sends are only examples of a mood — never copy their idea or look.
+- Alternate one format per day: a FACT day (shocking real/new or trend fact), then a STORY day, and so on. Check the last episode in the office log / Done topics to pick today's format.
+- Stories may be fictional but must be LOGICAL and believable — something that could plausibly happen (a real-life situation with a smart or funny twist), never absurd fantasy (no charging a phone from the sun). Think: a clever shopkeeper, a kid who outsmarts a scam, a grandpa's old habit that turns out genius. The ending must land: a surprise that makes sense, or a laugh.
+- Use more color inside our palette and scenes (warm rooms, streets, skies) to grab the eye, but keep the brand look. Facts and numbers must be verified.
 
 ### Content: short, shocking, for everyone
 - NOT lessons. No long explanations or numbers lists. One shocking idea per video that makes anyone say "مستحيل!" and share it.
