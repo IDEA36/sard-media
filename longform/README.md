@@ -33,3 +33,16 @@ Long videos are NOT part of the daily plan. Make one only when the owner orders 
    - Never draw the same building or element twice in one shot (the two factories were the same shape). Vary shape, size, roofline, signage, windows and age.
    - Add real-world detail: river with banks, stones, reeds, reflections, a proper bridge with railings, a street with lamps, people and carts in the distance, depth (near/mid/far layers).
 6. Clean words in the script. Avoid words that sound crude or dirty in Saudi usage, e.g. say "الأحذية" not "الجزمة/الجزم", and pick the polite word every time. عبدالله checks the script for this before the voice step.
+
+## ElevenLabs editor changed (2026-11-29): Eleven v4 + Tiptap "dialogueNode" editor
+execCommand no longer updates the real text. Set the text through the Tiptap editor instance instead (counter then matches exactly):
+```js
+window.__sardSet2=function(txt){const ed=document.querySelector('.ProseMirror').editor;const vid=(ed.getJSON().content[0].attrs||{}).voiceId||'5HAezIQAaoSgJypcI0NP';ed.commands.setContent({type:'doc',content:[{type:'dialogueNode',attrs:{type:'div',voiceId:vid},content:[{type:'text',text:txt}]}]},true);return ed.getText().length};
+// chapter texts pushed to the repo first (long/<name>_text/chNN.txt), the page fetches them (CORS ok):
+window.__sardGo=async function(i){const t=await fetch('https://raw.githubusercontent.com/IDEA36/sard-media/main/long/long2_text/ch'+String(i).padStart(2,'0')+'.txt?x='+Date.now()).then(r=>r.text());const n=window.__sardSet2(t.trim());await new Promise(r=>setTimeout(r,600));const c=(document.body.innerText.match(/([\d,]+) \/ 100,000/)||[])[1];if(String(n)!==String(c).replace(/,/g,''))return ['mismatch',n,c];return [n,c,window.__sardClick()]};
+window.__sardWait=async function(){for(let k=0;k<110;k++){if(window.__sardResp.filter(x=>x.size>0).length>=2)break;await new Promise(r=>setTimeout(r,1000))}const L=window.__sardResp.map(x=>x.size);if(!L.length)return 'none';return [L, await window.__sardB64()]};
+```
+Per chapter: `await __sardGo(i); await __sardWait()` (one call) → one javascript_tool call per `__sardPart(k)` → `python3 vpull2.py chNN.mp3`.
+
+## Kids story engine (long2, Togo & Balto) — files in long/long2_src
+kids.js adds a snow world on top of lv.html: dog() with full face, team(), musher(), crate(), Nome town with 7 different buildings, sea ice, blizzard, clinic, map, etc. Renderer v3: sub-shots (a scene entry can be a list → paragraph split into equal shots), labels at the TOP (never over characters), keyword at the top, no progress bar, brand mark bar left of the word. shots2.py = contact sheets of every sub-shot (check before voice).
