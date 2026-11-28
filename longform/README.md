@@ -20,3 +20,16 @@ Owner's order 2026-11-28: long REAL stories for YouTube (watch hours for monetiz
 6. Concat, mix (voice + music .5 sidechain + sfx), loudnorm -14. Keep the mp4 under 95 MB (GitHub limit 100 MB): -c:v libx264 -crf 24.
 7. Thumbnail 1280x720 (thumb.py): two big faces with emotion, 2-line hook text, brand mark. Description with chapter timestamps + sources + hashtags.
 8. Publish YouTube only (vidIQ draft → office card → publish on approval or after 10 min).
+
+## Owner feedback on long story 1 (2026-11-28) — apply to EVERY long video from now on
+Long videos are NOT part of the daily plan. Make one only when the owner orders it in chat, then publish the normal way (office card → publish on approval or after 10 min).
+1. Nothing may cover anything else. Before rendering, check frames for any text over text, text over a face, or text cut by the frame edge.
+   - The keyword pop (orange, top center) overlapped the speech bubble and the owner never even noticed it. Give speech bubbles and the kw pop separate zones, or drop the kw pop when a bubble is on screen.
+   - Labels at the bottom (e.g. "نهر آمباخ") sat too low and were cut off while sliding up. Keep all text inside the safe area (≥ 90 px from every edge) and show it fully at once (a quick fade, no slow slide from off-screen).
+2. Brand mark: the orange bar covered the letter د in "سَرد" for the whole video. Draw the bar beside the word, never on top of it, and keep the mark fully inside the frame.
+3. NO progress bar in long videos (YouTube already shows one). The progress bar is for Shorts only.
+4. No looping shots. A scene must never repeat the same walk/motion while the voice keeps talking (the stadium scene looped). Every paragraph gets its own shot. If a paragraph is long, split it into 2–3 different shots (new angle, new action, new framing) — one motion per shot, played once.
+5. Realism and variety:
+   - Never draw the same building or element twice in one shot (the two factories were the same shape). Vary shape, size, roofline, signage, windows and age.
+   - Add real-world detail: river with banks, stones, reeds, reflections, a proper bridge with railings, a street with lamps, people and carts in the distance, depth (near/mid/far layers).
+6. Clean words in the script. Avoid words that sound crude or dirty in Saudi usage, e.g. say "الأحذية" not "الجزمة/الجزم", and pick the polite word every time. عبدالله checks the script for this before the voice step.

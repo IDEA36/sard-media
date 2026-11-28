@@ -39,6 +39,7 @@ Lives in the GitHub repo IDEA36/sard-media under engine/. Work in a fresh folder
 
 ### Words to avoid (owner's order 2026-11-28)
 - Never write words that can sound insulting in Saudi usage. Example: "قطوتك تربيك" (implies the viewer isn't well raised) — say "قطوتك تعتني فيك" / "تهتم فيك" instead. Avoid تربيك/ما تربيت/قليل أدب/غبي and any word that mocks the viewer; when in doubt pick the polite wording. عبدالله checks every script for this.
+- Avoid crude/dirty-sounding words too: say "الأحذية" not "الجزمة/الجزم"; always pick the polite word (owner, 2026-11-28).
 
 ### Content: short, shocking, for everyone
 - NOT lessons. No long explanations or numbers lists. One shocking idea per video that makes anyone say "مستحيل!" and share it.
