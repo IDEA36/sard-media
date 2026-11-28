@@ -37,6 +37,9 @@ Lives in the GitHub repo IDEA36/sard-media under engine/. Work in a fresh folder
 - Stories may be fictional but must be LOGICAL and believable — something that could plausibly happen (a real-life situation with a smart or funny twist), never absurd fantasy (no charging a phone from the sun). Think: a clever shopkeeper, a kid who outsmarts a scam, a grandpa's old habit that turns out genius. The ending must land: a surprise that makes sense, or a laugh.
 - Use more color inside our palette and scenes (warm rooms, streets, skies) to grab the eye, but keep the brand look. Facts and numbers must be verified.
 
+### Words to avoid (owner's order 2026-11-28)
+- Never write words that can sound insulting in Saudi usage. Example: "قطوتك تربيك" (implies the viewer isn't well raised) — say "قطوتك تعتني فيك" / "تهتم فيك" instead. Avoid تربيك/ما تربيت/قليل أدب/غبي and any word that mocks the viewer; when in doubt pick the polite wording. عبدالله checks every script for this.
+
 ### Content: short, shocking, for everyone
 - NOT lessons. No long explanations or numbers lists. One shocking idea per video that makes anyone say "مستحيل!" and share it.
 - Length 20–30 seconds (6–9 short lines, ~250–380 characters). Fast, light, fun.
