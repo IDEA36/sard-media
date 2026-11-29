@@ -67,6 +67,7 @@ Before producing anything, read office/state. If it has `dailyDone` equal to tod
 ### Content direction (owner's order 2026-11-29) — replaces "Content: short, shocking, for everyone" where they differ
 - Analyse the SAUDI market, not the international one: what is happening in Saudi Arabia right now, what Saudis are searching/talking about (trends in KSA), and what people NEED to know at this moment. Every fact real, strong and useful, and preferably shocking.
 - Format like the owner's reference (Saudi explainer, ~45–60 s): a real current event → "what actually happens behind it" step by step with maps/diagrams → what YOU should do. Big bold captions, a timeline bar of steps at the top, in our identity (charcoal/off-white/copper, Almarai, سَرد mark, Mansour).
+- NO politics (owner's order, media-authority rules): never name countries/groups/parties in a conflict, no political opinions, nothing banned or sensitive. Keep current-event videos civic and educational only (how things work + official safety guidance).
 - NEVER promote or advertise any other account/person at the end. End with our own follow + like ask only.
 - Long YouTube stories: target ADULTS again. Thumbnails must be very strong and COLOURFUL (bright saturated colours, big faces/objects, 2–4 huge words); the kids' thumbnail with dark night colours got no views.
 
