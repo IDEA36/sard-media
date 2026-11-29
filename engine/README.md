@@ -60,6 +60,16 @@ Lives in the GitHub repo IDEA36/sard-media under engine/. Work in a fresh folder
 - Transitions and SFX fresh every video (v.html TR list + new ones; bed.py TRS map).
 - Done topics (don't repeat): ep1 Eiffel Tower, ep2 mosquito deadliest animal, ep3 Cleopatra/Moon landing, ep4 baqala + octopus story, ep5 Venus day longer than its year, ep6 GTA 6 day-one $3.79B (trend), ep7 story: charging the phone from the sun (charger was in his pocket), ep8 fact: cats meow only for humans (purr hides a baby-cry). Next episode number = highest N in videos/sard_epN_* + 1.
 
+
+## ⚠️ FIRST CHECK EVERY DAILY RUN (owner's order 2026-11-29)
+Before producing anything, read office/state. If it has `dailyDone` equal to today's Riyadh date (YYYY-MM-DD), today's daily video was already made and published from the chat on the owner's order → do NOT make another one; just exit (no card, no ntfy).
+
+### Content direction (owner's order 2026-11-29) — replaces "Content: short, shocking, for everyone" where they differ
+- Analyse the SAUDI market, not the international one: what is happening in Saudi Arabia right now, what Saudis are searching/talking about (trends in KSA), and what people NEED to know at this moment. Every fact real, strong and useful, and preferably shocking.
+- Format like the owner's reference (Saudi explainer, ~45–60 s): a real current event → "what actually happens behind it" step by step with maps/diagrams → what YOU should do. Big bold captions, a timeline bar of steps at the top, in our identity (charcoal/off-white/copper, Almarai, سَرد mark, Mansour).
+- NEVER promote or advertise any other account/person at the end. End with our own follow + like ask only.
+- Long YouTube stories: target ADULTS again. Thumbnails must be very strong and COLOURFUL (bright saturated colours, big faces/objects, 2–4 huge words); the kids' thumbnail with dark night colours got no views.
+
 ## Pipeline
 1. script.json: {"L":[line, ...]} 6–9 short colloquial lines, 20–30 s.
 2. Voice (NO download — a download opens a Windows "Save As" dialog that needs the owner; never click any download button in ElevenLabs):
