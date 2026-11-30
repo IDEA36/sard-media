@@ -76,6 +76,11 @@ Lives in the GitHub repo IDEA36/sard-media under engine/. Work in a fresh folder
 - Last line always asks the viewer a direct question to answer in comments ("لو أنت مكانه… كان انتبهت؟ اكتب 👇").
 - Caption = hook question + "شاركه مع صاحب بقالة/أهلك" + 4–6 hashtags (#سرد #السعودية + topic + #اكسبلور).
 - Shareable value: every video teaches one useful thing people will send to family/friends (protect yourself, know your rights, how something works).
+### Growth mechanics (owner approved 2026-11-30) — EVERY video from 2026-12-01
+- «اسمك في الحلقة»: every video (series and Saudi-now) ends with: "اكتب اسمك بالتعليقات وتابع… ونكتب اسمك على جدار بقالة أبو صالح في الحلقة الجاية" (TikTok uses its own end card too).
+- Every SERIES episode shows «جدار المتابعين» (a board on the baqala wall) with real names from comments: before writing the episode, read the comments of the last 2–3 videos (vidiq_tiktok_comment_list on our TikTok video URLs, vidiq_video_comments on our YouTube ids). Take only names people wrote to be featured (or their display names), first names only, max ~20, skip anything rude/political/brand/ad, never phone numbers or full names. One of them becomes the named customer in the story. If there are no names yet, show the board with "مكانك هنا ✍️".
+- Public goal: "إذا وصلنا ٥٠٠ متابع… تنزل حلقة خاصة: أخطر حيلة" — mention it in the end card/caption until reached; when reached, make that special episode (real promise, keep it).
+- NEVER fake giveaways, fake prizes or fake numbers.
 ### Posting cadence (owner's order)
 - TikTok: MAX ONE post per Riyadh day. office/state.tiktokNext = the next free Riyadh date (YYYY-MM-DD). When drafting: if tiktokNext <= today → TikTok destination posts now and set tiktokNext = tomorrow; else give the TikTok destination publishAt = tiktokNext at 17:00 Riyadh (14:00Z) and set tiktokNext = that day + 1. A TikTok destination with status "scheduled" is a success.
 - YouTube: immediate, back-to-back is fine (free plan: 3 uploads/day).
