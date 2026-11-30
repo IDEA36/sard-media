@@ -58,7 +58,7 @@ Lives in the GitHub repo IDEA36/sard-media under engine/. Work in a fresh folder
 - NO caption bar; only occasional big keyword pops built into the motion.
 - Clean, realistic, high-quality drawings, nothing overlapping.
 - Transitions and SFX fresh every video (v.html TR list + new ones; bed.py TRS map).
-- Done topics (don't repeat): ep1 Eiffel Tower, ep2 mosquito deadliest animal, ep3 Cleopatra/Moon landing, ep4 baqala + octopus story, ep5 Venus day longer than its year, ep6 GTA 6 day-one $3.79B (trend), ep7 story: charging the phone from the sun (charger was in his pocket), ep8 fact: cats meow only for humans (purr hides a baby-cry), ep9 (owner's reference, Saudi current event): what happens in the minutes after the Riyadh emergency alert + Civil Defense safety steps (civic, no politics). Next episode number = highest N in videos/sard_epN_* + 1.
+- Done topics (don't repeat): ep1 Eiffel Tower, ep2 mosquito deadliest animal, ep3 Cleopatra/Moon landing, ep4 baqala + octopus story, ep5 Venus day longer than its year, ep6 GTA 6 day-one $3.79B (trend), ep7 story: charging the phone from the sun (charger was in his pocket), ep8 fact: cats meow only for humans (purr hides a baby-cry), ep9 (owner's reference, Saudi current event): what happens in the minutes after the Riyadh emergency alert + Civil Defense safety steps (civic, no politics). ep10 story: «صورة بصورة» — fake bank-transfer screenshot at Abu Saleh's baqala (he "pays" back with a photo of the carton). Next episode number = highest N in videos/sard_epN_* + 1.
 
 
 ## ⚠️ FIRST CHECK EVERY DAILY RUN (owner's order 2026-11-29)
