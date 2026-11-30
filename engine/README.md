@@ -78,12 +78,17 @@ Lives in the GitHub repo IDEA36/sard-media under engine/. Work in a fresh folder
 - Shareable value: every video teaches one useful thing people will send to family/friends (protect yourself, know your rights, how something works).
 ### Growth mechanics (owner approved 2026-11-30) — EVERY video from 2026-12-01
 - «اسمك في الحلقة» — ONLY in the baqala series «حيل البقالة» (owner 2026-11-30); «وش صاير بالسعودية؟» is a separate series without names. Every baqala episode ends with: "اكتب اسمك بالتعليقات وتابع… ونكتب اسمك على جدار بقالة أبو صالح في الحلقة الجاية" (TikTok uses its own end card too).
-- NAME WALL + «بطل اليوم» DRAW — every «حيل البقالة» episode (owner's rule 2026-11-30, TikTok AND YouTube):
-  1. Before writing the episode, read ALL comments of the previous episode(s) on both platforms (vidiq_tiktok_comment_list on our TikTok URLs, vidiq_video_comments on our YouTube ids; also the announcement short). Collect every name a real viewer wrote (first name / display name only; skip rude, political, brand/ad, numbers). Keep the list in office/state.realNames (append, no duplicates, with date + platform).
-  2. The wall is titled «زبائن بقالة أبو صالح» and must never look empty: show ALL real names first, then fill up to ~8–12 cards with Abu Saleh's regular customers — fixed fictional Saudi first names that recur in the series (keep them in office/state.regulars: أبو فهد، خالد، نورة، أبو عبدالله، ريم، ماجد، أم سعد، تركي). Grow the wall every episode (more real names over time; at least 4–5 more cards than last time if real names are few). Never write on screen that the regulars commented.
-  3. On-screen draw «بطل حلقة اليوم 🎉»: a quick spin/shuffle over the wall that ALWAYS lands on a REAL commenter (if several real ones, pick one fairly at random among the real ones only; a regular can never win). The episode is "برعاية <name>" and opens with «واليوم… قصة <name>» — a logical fictional baqala story starring him.
-  4. If there is no real name yet, skip the draw and show «مكانك هنا ✍️» on the hero card.
-  5. Every episode ends with the reminder: «اكتب اسمك بالتعليقات وتابع… يمكن تكون بطل الحلقة الجاية!».
+- NAME WALL + «بطل اليوم» DRAW — every «حيل البقالة» episode (owner's rules 2026-11-30, TikTok AND YouTube):
+  1. Before writing the episode, read ALL new comments since the last draw on both platforms (vidiq_video_comments on our YouTube ids incl. replies — every page; vidiq_tiktok_comment_list on our TikTok URLs) and merge them into data/names.json (format [firstName, @handle, commentId]; ONE entry per account no matter how many times they commented; skip rude/political/ads/numbers). The first batch (49 real people) is already there.
+  2. Wall «زبائن بقالة أبو صالح»: show EVERY real name in data/names.json as small colourful cards (dense grid, the camera pans/scrolls over it; if more than ~60, show the newest 60 + a counter «+N»). Abu Saleh's fictional regulars (office/state.regulars) are used ONLY when there are fewer than 8 real names, and never labelled as commenters.
+  3. Draw «بطل حلقة اليوم 🎉»: spin/shuffle over the wall, then pick ONE winner uniformly at random among real entries not already in drawnWinners (python random, seed printed in the log). Append the winner to drawnWinners. Regulars can never win.
+  4. MENTION the winner (owner: so we are never liars):
+     - In the video: a winner card that looks like their comment — avatar circle with their first letter, their exact @handle, their comment text (trimmed), and «🎉 بطل حلقة اليوم». Voice: «والفايز اليوم… <name>! مبروك 🎉».
+     - In the caption/description: «برعاية @handle 🎉».
+     - YouTube: reply to the winner's comment with vidiq_reply_to_comment: «مبروك يا <name>! 🎉 أنت بطل حلقة اليوم من حيل البقالة 👉 <video link>» (one reply only; never repeat after an uncertain result).
+     - TikTok winners (no handle from the API): show their name + «من تعليقات تيك توك».
+  5. The episode opens with «واليوم… قصة <name>» and tells a logical fictional baqala story starring the winner.
+  6. Every episode ends with: «اكتب اسمك بالتعليقات وتابع… يمكن تكون بطل الحلقة الجاية!».
 - Public goal: "إذا وصلنا ٥٠٠ متابع… تنزل حلقة خاصة: أخطر حيلة" — mention it in the end card/caption until reached; when reached, make that special episode (real promise, keep it).
 - NEVER fake giveaways, fake prizes or fake numbers.
 ### Posting cadence (owner's order)
