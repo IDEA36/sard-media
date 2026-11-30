@@ -62,6 +62,14 @@ Lives in the GitHub repo IDEA36/sard-media under engine/. Work in a fresh folder
 
 
 
+## 🗓️ DAILY PLAN FROM 2026-12-01 (owner's order 2026-11-30 — overrides the alternating plan below)
+Every daily run makes TWO short videos:
+1. «وش صاير بالسعودية؟» — today's real Saudi trend → YouTube + TikTok (TikTok: this is the ONE TikTok post of the day, publish now; set office/state.tiktokNext = tomorrow).
+2. «حيل البقالة» (Abu Saleh) next episode with the names wall + draw + mention → YouTube ONLY (never TikTok).
+One office card per video (or one card listing both); same 10-min auto-publish rule. Both must be live by 17:00 Riyadh.
+Long YouTube videos: NEVER unless the owner asks in chat.
+ElevenLabs: 2 videos/day ≈ 1,200 credits/day — warn the owner via ntfy when credits < 5,000.
+
 ## 📣 MARKETING PLAN (owner approved 2026-11-30) — applies to every daily run
 ### Two alternating formats (still one per day)
 - STORY day = the series «حيل البقالة» (Abu Saleh's baqala). Every episode = one REAL con/trick that happens in Saudi shops (fake transfer screenshot, quick-change «الفكة», fake bill, "I paid already", wrong-item return, etc.) and how Abu Saleh beats it smartly. Same cast and same store every time (reuse scripts/sard_ep10_v.html / sard_ep11_v.html: store(), counter(), register(), abuSaad() = Abu Saleh, cust()). Episode 1 = ep10 (صورة التحويل), episode 2 = ep11 (الفكة). Number every episode: badge «حيل البقالة | الحلقة N» on the video top-left (y≈300) AND on the TikTok cover, and "الحلقة N" in the title/caption. End with a cliffhanger for the next one ("الحلقة الجاية: حيلة أذكى…") — never promise a date.
