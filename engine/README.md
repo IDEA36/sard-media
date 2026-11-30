@@ -63,13 +63,15 @@ Lives in the GitHub repo IDEA36/sard-media under engine/. Work in a fresh folder
 
 
 ## 🗓️ DAILY PLAN FROM 2026-12-01 (owner's order 2026-11-30 — overrides the alternating plan below)
+**2026-12-01 ONLY: token limit resets 19:00 Riyadh. Any run that starts BEFORE 19:00 Riyadh on 2026-12-01 must exit immediately and do nothing. The full daily work runs at 19:01 Riyadh (one-time task); publish as soon as ready, ignore the 17:00 deadline that day.**
+
 **UPDATE 2026-11-30 (owner): TikTok is PAUSED. Publish NOTHING to TikTok until the owner says so. YouTube @SARD14 only.**
 Goal: YouTube Partner Program — 1,000 subs + 10M Shorts views/90d (or 4,000 long-form hours).
 Every daily run makes TWO YouTube Shorts (15–25 s, loop ending back to the first frame, end with a question to make people comment):
 1. «وش صاير بالسعودية؟» — today's real Saudi trend → YouTube ONLY.
 2. «حيل البقالة» (Abu Saleh) next episode with the names wall + draw + mention → YouTube ONLY.
 One office card per video (or one card listing both); same 10-min auto-publish rule. Both live by 17:00 Riyadh.
-Weekly (Friday run): ONE long YouTube video = compilation of the week's episodes (reuse existing mp4s, add a new intro/outro + chapters, NO new voice credits) for watch hours. Other long videos only when the owner asks.
+Long videos: NONE for now (owner will discuss later). Shorts only.
 ElevenLabs: warn the owner via ntfy when credits < 5,000.
 
 ## 📣 MARKETING PLAN (owner approved 2026-11-30) — applies to every daily run
