@@ -61,6 +61,26 @@ Lives in the GitHub repo IDEA36/sard-media under engine/. Work in a fresh folder
 - Done topics (don't repeat): ep1 Eiffel Tower, ep2 mosquito deadliest animal, ep3 Cleopatra/Moon landing, ep4 baqala + octopus story, ep5 Venus day longer than its year, ep6 GTA 6 day-one $3.79B (trend), ep7 story: charging the phone from the sun (charger was in his pocket), ep8 fact: cats meow only for humans (purr hides a baby-cry), ep9 (owner's reference, Saudi current event): what happens in the minutes after the Riyadh emergency alert + Civil Defense safety steps (civic, no politics). ep10 story: «صورة بصورة» — fake bank-transfer screenshot at Abu Saleh's baqala (he "pays" back with a photo of the carton). Next episode number = highest N in videos/sard_epN_* + 1.
 
 
+
+## 📣 MARKETING PLAN (owner approved 2026-11-30) — applies to every daily run
+### Two alternating formats (still one per day)
+- STORY day = the series «حيل البقالة» (Abu Saleh's baqala). Every episode = one REAL con/trick that happens in Saudi shops (fake transfer screenshot, quick-change «الفكة», fake bill, "I paid already", wrong-item return, etc.) and how Abu Saleh beats it smartly. Same cast and same store every time (reuse scripts/sard_ep10_v.html / sard_ep11_v.html: store(), counter(), register(), abuSaad() = Abu Saleh, cust()). Episode 1 = ep10 (صورة التحويل), episode 2 = ep11 (الفكة). Number every episode: badge «حيل البقالة | الحلقة N» on the video top-left (y≈300) AND on the TikTok cover, and "الحلقة N" in the title/caption. End with a cliffhanger for the next one ("الحلقة الجاية: حيلة أذكى…") — never promise a date.
+- SAUDI-NOW day = «وش صاير بالسعودية؟»: one thing happening in Saudi Arabia this week that people need to understand (like ep9 alert). No politics.
+### Hook rules (the first second decides everything)
+1. Frame 1 already moving and full of colour: the most surprising picture of the story + 3–5 huge words. No logo, no intro, no "السلام".
+2. First spoken words in the first 0.2 s, and they must be a PARADOX or a number that doesn't make sense yet ("اشترى بريال… وطلع كسبان خمسين!", "جوالك صاح… إنذار!"). The viewer must need the answer.
+3. Every 1–1.5 s something changes on screen (cut, zoom, object flies in, number counts). Never a still shot.
+4. RE-HOOK in the middle (40–55 %): a twist line ("بس بكرة… رجع نفس الرجال!") with a sound hit.
+5. Payoff only at the end; the last line ends on a question to the viewer.
+### Engagement tricks
+- Last line always asks the viewer a direct question to answer in comments ("لو أنت مكانه… كان انتبهت؟ اكتب 👇").
+- Caption = hook question + "شاركه مع صاحب بقالة/أهلك" + 4–6 hashtags (#سرد #السعودية + topic + #اكسبلور).
+- Shareable value: every video teaches one useful thing people will send to family/friends (protect yourself, know your rights, how something works).
+### Posting cadence (owner's order)
+- TikTok: MAX ONE post per Riyadh day. office/state.tiktokNext = the next free Riyadh date (YYYY-MM-DD). When drafting: if tiktokNext <= today → TikTok destination posts now and set tiktokNext = tomorrow; else give the TikTok destination publishAt = tiktokNext at 17:00 Riyadh (14:00Z) and set tiktokNext = that day + 1. A TikTok destination with status "scheduled" is a success.
+- YouTube: immediate, back-to-back is fine (free plan: 3 uploads/day).
+- Long YouTube videos: paused until the channel has a few hundred subscribers (they got <100 views). Then 1/week for adults, very colourful thumbnail.
+
 ## ⚠️ FIRST CHECK EVERY DAILY RUN (owner's order 2026-11-29)
 Before producing anything, read office/state. If it has `dailyDone` equal to today's Riyadh date (YYYY-MM-DD), today's daily video was already made and published from the chat on the owner's order → do NOT make another one; just exit (no card, no ntfy).
 
