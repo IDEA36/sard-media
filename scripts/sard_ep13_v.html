@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Alm;src:url(fonts/Almarai-Bold.ttf);font-weight:700}
+@font-face{font-family:Alm;src:url(fonts/Almarai-ExtraBold.ttf);font-weight:800}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#1C1C1E;font-family:Alm;color:#F2F2F0}
+.a{position:absolute}.L{position:absolute;inset:0}
+.c{position:absolute;left:0;right:0;text-align:center;direction:rtl}
+.cu{color:#D9622B}
+#STAGE{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden}
+</style></head><body>
+<div class="L" style="background:radial-gradient(120% 70% at 50% 45%,#242427 0%,#1C1C1E 55%,#141416 100%)"></div>
+<div id="STAGE"><div class="L" id="S"></div><div class="L" id="O"></div></div>
+<div class="L" id="T"></div><div class="L" id="W"></div><div class="L" id="X"></div>
+<script>
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const E=x=>{x=cl(x);return 1-Math.pow(1-x,3)};
+const EIO=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const BK=x=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const P=(t,s,d=.5)=>E((t-s)/d),PB=(t,s,d=.5)=>BK((t-s)/d),lerp=(a,b,p)=>a+(b-a)*p,op=(t,s,d=.3)=>cl((t-s)/d);
+const WH='#F2F2F0',W2='#CFCFCA',CU='#D9622B',BK0='#1C1C1E',C2='#2A2A2E',SKIN='#C98E64',SKIN2='#B77B52',RED='#C23B30';
+const FT=`font-family="Alm" font-weight="800"`;
+const g=(x,y,s=1,inner='',o=1,r=0)=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})" opacity="${o}">${inner}</g>`;
+let TL=null,AMP=[];const amp=T=>AMP[Math.floor(T*30)]||0;
+// ---------------- characters ----------------
+function face(mood,t,talk=0,beard=0,sx=0){
+ const blink=((t+sx)%3.1)<.12;
+ const eyes=mood==='laugh'?`<path d="M-30 -8 Q-20 -18 -10 -8 M10 -8 Q20 -18 30 -8" stroke="${BK0}" stroke-width="6" fill="none" stroke-linecap="round"/>`:blink?`<path d="M-30 -10 H-12 M12 -10 H30" stroke="${BK0}" stroke-width="6" stroke-linecap="round"/>`:`<circle cx="-21" cy="-10" r="7" fill="${BK0}"/><circle cx="21" cy="-10" r="7" fill="${BK0}"/>`;
+ const brows=mood==='sad'?`<path d="M-34 -28 L-12 -22 M34 -28 L12 -22" stroke="${BK0}" stroke-width="5" stroke-linecap="round"/>`:`<path d="M-34 -26 Q-22 -32 -12 -26 M12 -26 Q22 -32 34 -26" stroke="${BK0}" stroke-width="5" fill="none" stroke-linecap="round"/>`;
+ const m=mood==='sad'?`<path d="M-16 30 Q0 20 16 30" stroke="${BK0}" stroke-width="6" fill="none" stroke-linecap="round"/>`:mood==='laugh'?`<path d="M-22 18 Q0 ${48+Math.sin(t*25)*4} 22 18Z" fill="#6b1f24"/>`:mood==='shock'?`<ellipse cx="0" cy="26" rx="12" ry="16" fill="#6b1f24"/>`:`<path d="M-18 22 Q0 ${30+talk*14} 18 22" stroke="${BK0}" stroke-width="6" fill="${talk>.3?'#6b1f24':'none'}" stroke-linecap="round"/>`;
+ return `${beard?`<path d="M-48 0 Q-50 60 0 70 Q50 60 48 0 Q30 40 0 42 Q-30 40 -48 0Z" fill="${beard}"/>`:''}${eyes}${brows}${m}<path d="M0 -2 Q-6 10 2 12" stroke="${SKIN2}" stroke-width="4" fill="none"/>`;
+}
+const thobe=(w=1)=>`<path d="M${-90*w} 320 L${-80*w} 60 Q${-80*w} 20 ${-40*w} 14 H${40*w} Q${80*w} 20 ${80*w} 60 L${90*w} 320Z" fill="${WH}"/><path d="M-14 16 V110" stroke="${W2}" stroke-width="4"/><circle cx="0" cy="40" r="4" fill="${W2}"/><circle cx="0" cy="66" r="4" fill="${W2}"/>`;
+function abuSaad(t,mood='neutral',talk=0){const bob=mood==='laugh'?Math.sin(t*22)*5:Math.sin(t*2)*2;return `<g transform="translate(0 ${bob})">${thobe(1.05)}
+ <g transform="translate(0 -60)"><path d="M-74 10 Q-80 -70 0 -76 Q80 -70 74 10 L84 120 L40 60 L-40 60 L-84 120Z" fill="${WH}"/>
+ ${[...Array(7)].map((_,i)=>`<path d="M${-70+i*22} -60 L${-80+i*24} 110" stroke="${RED}" stroke-width="5" opacity=".55"/>`).join('')}
+ <ellipse cx="0" cy="0" rx="50" ry="58" fill="${SKIN}"/>${face(mood,t,talk,'#9a9a96')}
+ <path d="M-62 -52 Q0 -78 62 -52" stroke="#111" stroke-width="12" fill="none"/><path d="M-60 -40 Q0 -64 60 -40" stroke="#111" stroke-width="10" fill="none"/></g></g>`}
+function saad(t,mood='neutral',talk=0){return `<g>${thobe(.9)}<g transform="translate(0 -50)"><ellipse cx="0" cy="0" rx="46" ry="54" fill="${SKIN}"/><path d="M-48 -10 Q-52 -66 0 -62 Q52 -66 48 -10 Q40 -40 0 -42 Q-40 -40 -48 -10Z" fill="#161412"/>${face(mood,t,talk,0,1.3)}</g></g>`}
+function kid(t,c=CU,i=0,mood='neutral'){return `<g transform="scale(.72)">${thobe(.85)}<rect x="40" y="40" width="50" height="90" rx="14" fill="${c}"/><g transform="translate(0 -48)"><ellipse cx="0" cy="0" rx="44" ry="50" fill="${i%2?SKIN:SKIN2}"/><path d="M-46 -8 Q-50 -60 0 -58 Q50 -60 46 -8 Q36 -36 0 -38 Q-36 -36 -46 -8Z" fill="#161412"/>${face(mood,t,0,0,i*.7)}</g></g>`}
+function suit(t,mood='neutral'){return `<g><path d="M-95 320 L-85 60 Q-80 18 -40 12 H40 Q80 18 85 60 L95 320Z" fill="#3a3d44"/><path d="M-30 14 L0 90 L30 14Z" fill="${WH}"/><path d="M-6 30 L0 110 L6 30Z" fill="${CU}"/><g transform="translate(0 -52)"><ellipse cx="0" cy="0" rx="48" ry="56" fill="${SKIN}"/><path d="M-50 -10 Q-52 -70 0 -64 Q52 -70 50 -10 Q30 -46 0 -40Q-30 -46 -50 -10Z" fill="#2b2622"/>${face(mood,t)}${mood==='shock'?`<path d="M54 -20 q8 14 0 22 q-8 -8 0 -22z" fill="#8ec5ff"/>`:''}</g></g>`}
+// ---------------- props ----------------
+const shop=(lit=1)=>`<g><rect x="-230" y="-260" width="460" height="300" fill="#3a332c"/><rect x="-230" y="-300" width="460" height="56" rx="8" fill="${C2}" stroke="${CU}" stroke-width="4"/><text x="0" y="-260" text-anchor="middle" font-size="36" fill="${CU}" ${FT} direction="rtl">بقالة أبو سعد</text>
+ ${[...Array(8)].map((_,i)=>`<path d="M${-230+i*57.5} -244 h57.5 l-10 40 h-37.5Z" fill="${i%2?WH:CU}"/>`).join('')}
+ <rect x="-200" y="-190" width="250" height="190" fill="${lit?'#f3d38a':'#4a4540'}" opacity="${.35+.65*lit}"/>${[0,1,2].map(r=>[...Array(6)].map((_,c)=>`<rect x="${-190+c*40}" y="${-178+r*62}" width="28" height="40" rx="4" fill="${['#C23B30','#2F6BFF','#22B07D','#E3B341'][(r+c)%4]}" opacity="${.4+.6*lit}"/>`).join('')).join('')}
+ <rect x="80" y="-190" width="120" height="190" fill="#2a241f" stroke="#5a5048" stroke-width="5"/></g>`;
+const supermarket=(h=1,t=0)=>`<g><rect x="-330" y="${-560*h}" width="660" height="${560*h}" fill="#45484f"/>${h>.5?`<rect x="-300" y="${-560*h+30}" width="600" height="90" rx="14" fill="${BK0}" stroke="${Math.sin(t*10)>0?'#5ee0ff':'#2d8aa0'}" stroke-width="6"/><text x="0" y="${-560*h+92}" text-anchor="middle" font-size="58" fill="${Math.sin(t*10)>0?'#5ee0ff':'#2d8aa0'}" ${FT}>SUPER MARKET</text>`:''}
+ ${[...Array(Math.floor(h*4))].map((_,r)=>[...Array(5)].map((_,c)=>`<rect x="${-280+c*115}" y="${-380+r*100+ (1-h)*0}" width="80" height="60" fill="#f3d38a" opacity=".8"/>`).join('')).join('')}
+ <rect x="-90" y="-150" width="180" height="150" fill="#9fd5e6" opacity=".7"/></g>`;
+const board=(txt='',p=1,octo=0)=>`<g><path d="M-250 -380 L-290 120 M250 -380 L290 120" stroke="#6b4a2b" stroke-width="18"/><rect x="-260" y="-400" width="520" height="400" rx="14" fill="#2e4a3a" stroke="#8a6a44" stroke-width="16"/>
+ <text x="0" y="-320" text-anchor="middle" font-size="44" fill="${WH}" ${FT} opacity=".9">معلومة اليوم</text>
+ ${txt?`<foreignObject x="-230" y="-290" width="460" height="160"><div xmlns="http://www.w3.org/1999/xhtml" style="direction:rtl;text-align:right;color:#F2F2F0;font:800 40px Alm;line-height:1.35;clip-path:inset(0 0 0 ${100-100*p}%)">${txt}</div></foreignObject>`:''}
+ ${octo?g(-20,-60,1,`<ellipse cx="0" cy="-20" rx="60" ry="50" fill="none" stroke="${WH}" stroke-width="6"/>${[...Array(6)].map((_,i)=>`<path d="M${-50+i*20} 20 q${-10+i*4} 40 ${8} 60" stroke="${WH}" stroke-width="6" fill="none"/>`).join('')}${[[-80,-50],[80,-50],[0,-110]].map(([x,y],i)=>`<g transform="translate(${x} ${y}) scale(${Math.max(0,PB(octo,i*.25,.4))})"><path d="M0 14 C-26 -4 -18 -28 0 -16 C18 -28 26 -4 0 14Z" fill="${CU}"/></g>`).join('')}`,cl(octo*3)):''}</g>`;
+const phone=(inner='',rec=0)=>`<g><rect x="-170" y="-320" width="340" height="640" rx="44" fill="#111" stroke="#55555b" stroke-width="8"/><rect x="-150" y="-290" width="300" height="580" rx="28" fill="${C2}"/>${inner}${rec?`<circle cx="110" cy="-250" r="14" fill="#e33" opacity="${rec}"/>`:''}</g>`;
+const heart=(s=1,f=CU)=>`<g transform="scale(${s})"><path d="M0 40 C-90 -20 -60 -100 0 -60 C60 -100 90 -20 0 40Z" fill="${f}"/></g>`;
+const ground=()=>`<rect x="0" y="880" width="1080" height="140" fill="#2a2a2e"/><path d="M0 880 H1080" stroke="#3a3a3e" stroke-width="6"/>`;
+const bigtxt=(x,y,txt,s,col=WH,size=110)=>`<g transform="translate(${x} ${y}) scale(${Math.max(0,s)})"><text text-anchor="middle" font-size="${size}" fill="${col}" ${FT} direction="rtl">${txt}</text></g>`;
+const fmt=n=>Math.round(n).toLocaleString('en');
+// ================= EP10: صورة بصورة (story) =================
+const VB='<svg width="1080" height="1920" viewBox="0 0 1080 1920">';
+const rnd=i=>{const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)};
+const BT=(x,y,txt,s,col=WH,size=110)=>`<g transform="translate(${x} ${y}) scale(${Math.max(0,s)})"><text text-anchor="middle" font-size="${size}" fill="${col}" stroke="#1C1C1E" stroke-width="${size*.12}" paint-order="stroke" stroke-linejoin="round" ${FT} direction="rtl">${txt}</text></g>`;
+const PCOL=['#C23B30','#2F6BFF','#22B07D','#E3B341','#D9622B','#9b59b6','#F2F2F0','#1fa3a3'];
+const product=(k,w=60,h=90)=>{const c=PCOL[k%8],ty=k%3;return ty===0?`<rect x="${-w/2}" y="${-h}" width="${w}" height="${h}" rx="6" fill="${c}"/><rect x="${-w/2+6}" y="${-h*.65}" width="${w-12}" height="${h*.3}" rx="4" fill="#fff" opacity=".8"/>`:ty===1?`<rect x="${-w*.32}" y="${-h}" width="${w*.64}" height="${h}" rx="${w*.3}" fill="${c}"/><rect x="${-w*.14}" y="${-h-16}" width="${w*.28}" height="20" rx="4" fill="#444"/><rect x="${-w*.32}" y="${-h*.6}" width="${w*.64}" height="${h*.22}" fill="#fff" opacity=".75"/>`:`<rect x="${-w*.4}" y="${-h*.7}" width="${w*.8}" height="${h*.7}" rx="8" fill="${c}"/><ellipse cx="0" cy="${-h*.7}" rx="${w*.4}" ry="8" fill="#ddd"/><rect x="${-w*.4}" y="${-h*.45}" width="${w*.8}" height="${h*.16}" fill="#fff" opacity=".7"/>`};
+const shelves=(x0=40,x1=1040,y0=330,rows=4,gap=190,seed=0)=>[...Array(rows)].map((_,r)=>{const y=y0+r*gap;let s=`<rect x="${x0}" y="${y}" width="${x1-x0}" height="18" rx="4" fill="#8a5a33"/><rect x="${x0}" y="${y+18}" width="${x1-x0}" height="10" fill="#5e3b20" opacity=".6"/>`;let x=x0+40,k=r*5+seed;while(x<x1-40){s+=g(x,y,1,product(k,58+rnd(k)*20,80+rnd(k+3)*50));x+=78+rnd(k+7)*20;k++}return s}).join('');
+const store=(t,dim=0)=>`<defs><linearGradient id="wl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6e6c8"/><stop offset="1" stop-color="#e3c391"/></linearGradient></defs>
+ <rect width="1080" height="1920" fill="url(#wl)"/>
+ <rect x="0" y="170" width="1080" height="110" fill="#2A2A2E"/><text x="540" y="246" text-anchor="middle" font-size="62" fill="${CU}" ${FT} direction="rtl">بقالة أبو صالح</text>
+ ${[...Array(4)].map((_,i)=>`<circle cx="${160+i*250}" cy="300" r="14" fill="#ffe7a8" opacity="${.7+.3*Math.sin(t*3+i)}"/>`).join('')}
+ ${shelves(30,1050,470,4,200)}
+ <rect y="1290" width="1080" height="630" fill="#cfc4b4"/>${[...Array(7)].map((_,i)=>`<path d="M${i*180} 1290 L${i*180-260} 1920" stroke="#b9ad9c" stroke-width="5"/>`).join('')}<path d="M0 1500 H1080 M0 1760 H1080" stroke="#b9ad9c" stroke-width="5"/>
+ ${dim?`<rect width="1080" height="1920" fill="#000" opacity="${dim}"/>`:''}`;
+const counter=(x=-20,w=600)=>`<g><rect x="${x}" y="1230" width="${w}" height="700" fill="#7a4a2a"/><rect x="${x-10}" y="1200" width="${w+20}" height="44" rx="10" fill="#a8693a"/>${[...Array(4)].map((_,i)=>`<rect x="${x+30+i*(w/4)}" y="1290" width="${w/4-60}" height="420" rx="10" fill="#6a3f23"/>`).join('')}</g>`;
+const register=()=>`<g><rect x="-110" y="-120" width="220" height="120" rx="14" fill="#3a3d44"/><rect x="-90" y="-180" width="150" height="70" rx="8" fill="#22324a"/><text x="-15" y="-132" text-anchor="middle" font-size="34" fill="#5ee08a" ${FT}>0.00</text>${[...Array(6)].map((_,i)=>`<rect x="${-90+(i%3)*58}" y="${-95+Math.floor(i/3)*40}" width="46" height="28" rx="5" fill="#cfcfca"/>`).join('')}</g>`;
+const carton=(full=1)=>`<g>${full?`<rect x="-120" y="-150" width="60" height="120" rx="6" fill="#F2F2F0"/><rect x="-115" y="-120" width="50" height="40" fill="#2F6BFF"/>
+ <ellipse cx="-10" cy="-120" rx="70" ry="40" fill="#d9a35b"/><path d="M-60 -125 Q-10 -150 40 -125" stroke="#b27a3a" stroke-width="6" fill="none"/>
+ <rect x="60" y="-170" width="44" height="140" rx="20" fill="#C23B30"/><rect x="72" y="-186" width="20" height="20" rx="4" fill="#444"/>
+ <rect x="100" y="-130" width="60" height="100" rx="6" fill="#E3B341"/><rect x="-170" y="-110" width="56" height="80" rx="8" fill="#22B07D"/>`:''}
+ <path d="M-200 -60 H200 L180 120 H-180Z" fill="#c8915a"/><path d="M-200 -60 H200 L210 -20 H-210Z" fill="#a8743f"/><path d="M-60 10 H60" stroke="#8a5a33" stroke-width="8"/></g>`;
+const cap=()=>`<path d="M-50 -66 Q0 -110 50 -66 L54 -54 H-54Z" fill="${CU}"/><path d="M-54 -56 H-100 Q-96 -46 -54 -46Z" fill="#a84a1f"/>`;
+function cust(t,mood='neutral',talk=0){return `<g>${thobe(.95)}<g transform="translate(0 -50)"><ellipse cx="0" cy="0" rx="46" ry="54" fill="${SKIN2}"/><path d="M-48 -10 Q-52 -66 0 -62 Q52 -66 48 -10 Q40 -40 0 -42 Q-40 -40 -48 -10Z" fill="#161412"/>${face(mood,t,talk,'#2b2622',2.1)}${cap()}</g></g>`}
+const scr=(inner,bg='#F2F2F0')=>phone(`<rect x="-150" y="-290" width="300" height="580" rx="28" fill="${bg}"/>${inner}`);
+const ok=(s=1,c='#22B07D')=>`<g transform="scale(${s})"><circle r="22" fill="${c}"/><path d="M-10 0 L-3 8 L11 -8" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/></g>`;
+const receipt=(t)=>`<rect x="-150" y="-290" width="300" height="160" rx="28" fill="#22B07D"/><rect x="-150" y="-160" width="300" height="30" fill="#22B07D"/>
+ ${g(0,-215,1.6,ok(1,'#fff').replace('fill="#fff"/><path','fill="#fff"/><path').replace('stroke="#fff"','stroke="#22B07D"'))}
+ <text x="0" y="-150" text-anchor="middle" font-size="26" fill="#fff" ${FT} direction="rtl">تم التحويل بنجاح</text>
+ ${[['المستفيد','أبو صالح',.3],['المبلغ','500 ر.س',1.2],['الوقت','قبل دقيقة',2.1]].map(([a,b,s],i)=>{const y=-70+i*95;const on=t>s;return `<rect x="-130" y="${y-40}" width="260" height="78" rx="12" fill="${on?'#e5f7ee':'#fff'}" stroke="${on?'#22B07D':'#ddd'}" stroke-width="3"/><text x="115" y="${y-10}" text-anchor="start" font-size="20" fill="#777" ${FT} direction="rtl">${a}</text><text x="115" y="${y+22}" text-anchor="start" font-size="28" fill="${BK0}" ${FT} direction="rtl">${b}</text>${on?g(-95,y,Math.max(0,PB(t,s,.35)),ok(1)):''}`}).join('')}
+ <rect x="-110" y="225" width="220" height="40" rx="20" fill="#e9e9e6"/><text x="0" y="252" text-anchor="middle" font-size="20" fill="#555" ${FT} direction="rtl">مشاركة الإيصال</text>`;
+const bubble=(txt,w=520,size=50,flip=0)=>`<g><rect x="${-w/2}" y="-70" width="${w}" height="130" rx="40" fill="#fff" stroke="${BK0}" stroke-width="6"/><path d="M${flip?60:-60} 56 L${flip?100:-100} 120 L${flip?10:-10} 56Z" fill="#fff" stroke="${BK0}" stroke-width="6"/><rect x="${flip?0:-70}" y="44" width="80" height="16" fill="#fff"/><text y="16" text-anchor="middle" font-size="${size}" fill="${BK0}" ${FT} direction="rtl">${txt}</text></g>`;
+// ===== ep11 — حيل البقالة | الحلقة ٢: حيلة الفكّة =====
+const NOTE={100:['#c4506e','#f3c3cf'],50:['#3f9a5a','#c9ecd3'],10:['#8a5a3a','#ead2bd'],5:['#7a5aa8','#ddd0f0']};
+const note=(v,s=1,r=0)=>`<g transform="rotate(${r}) scale(${s})"><rect x="-120" y="-56" width="240" height="112" rx="10" fill="${NOTE[v][0]}" stroke="#1C1C1E" stroke-width="5"/><rect x="-104" y="-42" width="208" height="84" rx="6" fill="none" stroke="${NOTE[v][1]}" stroke-width="4"/><circle cx="-62" cy="0" r="26" fill="${NOTE[v][1]}" opacity=".7"/><text x="40" y="20" text-anchor="middle" font-size="58" fill="#fff" ${FT}>${v}</text></g>`;
+const water=(s=1)=>`<g transform="scale(${s})"><rect x="-30" y="-150" width="60" height="150" rx="16" fill="#9fd6ff" opacity=".85" stroke="#4a8ab8" stroke-width="4"/><rect x="-20" y="-178" width="40" height="30" rx="6" fill="#2F6BFF"/><rect x="-30" y="-100" width="60" height="44" fill="#2F6BFF"/><text y="-70" text-anchor="middle" font-size="20" fill="#fff" ${FT}>موية</text></g>`;
+const flyNote=(t,t0,x0,y0,x1,y1,v,s=.6,arc=160)=>{const k=EIO((t-t0)/.55);if(t<t0)return '';return g(lerp(x0,x1,k),lerp(y0,y1,k)-Math.sin(k*Math.PI)*arc,s,note(v),1,lerp(-30,10,k)+Math.sin(t*8)*4)};
+const queue=(t,n=3,mood='neutral')=>[...Array(n)].map((_,i)=>g(1000-i*120+Math.sin(t*3+i)*4,1250-i*30,1.05-i*.12,cust(t+i,i===0?'angry':mood),1)).join('');
+const clockI=(t,s=1)=>g(0,0,s,`<circle r="80" fill="#fff" stroke="#1C1C1E" stroke-width="8"/><path d="M0 0 L0 -52" stroke="#1C1C1E" stroke-width="8" stroke-linecap="round" transform="rotate(${t*360})"/><path d="M0 0 L36 0" stroke="${CU}" stroke-width="8" stroke-linecap="round" transform="rotate(${t*30})"/><circle r="8" fill="#1C1C1E"/>`);
+// ===== ep13 — وش صاير بالسعودية؟ | إنذار أحمر: أمطار الجموم =====
+const rain=(t,n=90,op=.55,sp=1)=>[...Array(n)].map((_,i)=>{const x=(rnd(i)*1180+t*60*sp)%1180-50,y=((rnd(i+7)*1920)+t*2200*sp)%2000-60;return `<path d="M${x} ${y} l-14 46" stroke="#cfe3ff" stroke-width="4" stroke-linecap="round" opacity="${op}"/>`}).join('');
+const sky=(t,flash=0)=>`<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b3550"/><stop offset="1" stop-color="#4a5670"/></linearGradient></defs><rect width="1080" height="1920" fill="url(#sk)"/>
+ ${[...Array(7)].map((_,i)=>`<ellipse cx="${(i*190+t*30)%1300-100}" cy="${260+(i%3)*90}" rx="260" ry="110" fill="#1f2638" opacity=".85"/>`).join('')}
+ ${flash?`<rect width="1080" height="1920" fill="#fff" opacity="${flash}"/>`:''}`;
+const bolt=(s=1)=>`<path d="M30 -200 L-40 -20 H10 L-30 180 L70 -60 H20 L60 -200Z" fill="#ffe58a" stroke="#fff" stroke-width="6" transform="scale(${s})"/>`;
+const hills=(c1='#8a6a4a',c2='#6e5238')=>`<path d="M0 1080 Q200 860 420 1000 Q640 820 860 980 Q980 900 1080 960 V1920 H0Z" fill="${c1}"/><path d="M0 1200 Q260 1080 540 1180 Q820 1060 1080 1160 V1920 H0Z" fill="${c2}"/>`;
+const flow=(t,y0=1300,h=300,col='#7a5a3a')=>`<path d="M0 ${y0} ${[...Array(12)].map((_,i)=>`Q${i*100+50} ${y0-20+Math.sin(t*6+i)*14} ${i*100+100} ${y0}`).join(' ')} V${y0+h} H0Z" fill="${col}" opacity=".95"/>${[...Array(14)].map((_,i)=>`<path d="M${(i*120+t*420)%1200-100} ${y0+30+(i%4)*60} q40 -14 80 0" stroke="#d8c3a0" stroke-width="6" fill="none" opacity=".7"/>`).join('')}`;
+const car=(s=1,r=0,c='#2F6BFF')=>`<g transform="rotate(${r}) scale(${s})"><path d="M-170 0 V-60 Q-160 -80 -120 -84 L-80 -140 Q-70 -150 -50 -150 H60 Q80 -150 95 -136 L140 -84 Q170 -80 175 -50 V0Z" fill="${c}" stroke="#1C1C1E" stroke-width="6"/><path d="M-66 -134 H-10 V-88 H-104Z M6 -134 H70 L110 -88 H6Z" fill="#bfe3ff" stroke="#1C1C1E" stroke-width="4"/><circle cx="-100" cy="0" r="38" fill="#1C1C1E"/><circle cx="-100" cy="0" r="16" fill="#888"/><circle cx="105" cy="0" r="38" fill="#1C1C1E"/><circle cx="105" cy="0" r="16" fill="#888"/></g>`;
+const levels=(t,act=3)=>{const L=[['#E3B341','أصفر'],['#E8812C','برتقالي'],['#D63B30','أحمر']];return L.map(([c,n],i)=>{const on=i<act;const k=Math.max(0,PB(t,.2+i*.35,.35));const big=i===2&&t>1.4?1+.08*Math.sin(t*14):1;return g(220+i*320,1180,k*big,`<rect x="-140" y="${-90-i*70}" width="280" height="${180+i*140}" rx="26" fill="${c}" stroke="#1C1C1E" stroke-width="6" opacity="${on?1:.35}"/><text y="${60+i*20}" text-anchor="middle" font-size="54" fill="#fff" ${FT} direction="rtl">${n}</text>`)}).join('')};
+const ticket=(t)=>`<g><rect x="-240" y="-170" width="480" height="340" rx="20" fill="#fff" stroke="#1C1C1E" stroke-width="6"/><rect x="-240" y="-170" width="480" height="80" rx="20" fill="${RED}"/><rect x="-240" y="-110" width="480" height="20" fill="${RED}"/><text y="-116" text-anchor="middle" font-size="40" fill="#fff" ${FT} direction="rtl">مخالفة مرورية</text><text y="-30" text-anchor="middle" font-size="34" fill="#555" ${FT} direction="rtl">قطع وادي أثناء جريانه</text><text y="80" text-anchor="middle" font-size="96" fill="${RED}" ${FT} direction="rtl">${fmt(10000*E(cl(t/1.4)))}</text><text y="140" text-anchor="middle" font-size="34" fill="#1C1C1E" ${FT} direction="rtl">ريال (حتى)</text></g>`;
+const SC=[];
+// 0 HOOK: RED ALERT… today! (phone alert + lightning)
+SC[0]=(t,d,T)=>{const fl=(t>.9&&t<1.0)?.6:0;return `${VB}${sky(t,fl)}${rain(t,110,.6,1.2)}${hills('#5a4a3a','#463a2e')}
+ ${t%.5<.25?g(820,520,.9,bolt(1)):''}
+ ${g(540,1260,.92+.04*Math.sin(t*20),phone(`<rect x="-150" y="-290" width="300" height="580" rx="28" fill="#1C1C1E"/><rect x="-130" y="-200" width="260" height="300" rx="22" fill="${RED}"/><text y="-120" text-anchor="middle" font-size="90" fill="#fff" ${FT}>⚠️</text><text y="-20" text-anchor="middle" font-size="40" fill="#fff" ${FT} direction="rtl">إنذار أحمر</text><text y="40" text-anchor="middle" font-size="26" fill="#ffd9d4" ${FT} direction="rtl">أمطار غزيرة</text>`),1,Math.sin(t*40)*2)}
+ ${BT(540,520,'إنذار أحمر…',.85+.15*E(t/.25),RED,150)}${BT(540,720,'اليوم!',PB(t,.7,.3),WH,150)}</svg>`};
+// 1 highest level on Al-Jumum (Makkah) + rain on many regions
+SC[1]=(t,d,T)=>`${VB}${sky(t)}${rain(t,70,.4)}
+ <rect x="0" y="0" width="1080" height="1920" fill="#1C1C1E" opacity=".35"/>
+ ${levels(t)}
+ ${t>1.4?g(860,820,Math.max(0,PB(t,1.4,.35)),`<rect x="-150" y="-50" width="300" height="100" rx="50" fill="#fff"/><text y="18" text-anchor="middle" font-size="46" fill="${RED}" ${FT} direction="rtl">أعلى درجة</text>`):''}
+ ${BT(540,520,'أعلى درجة تحذير',PB(t,.05,.35),WH,96)}
+ ${t>1.9?g(540,1560,Math.max(0,PB(t,1.9,.4)),`<rect x="-380" y="-80" width="760" height="160" rx="40" fill="${C2}" stroke="${RED}" stroke-width="6"/><circle cx="270" cy="0" r="40" fill="${RED}"/><path d="M270 -26 a26 26 0 1 1 -.1 0Z M270 40 L250 6 H290Z" fill="#fff"/><text x="210" y="20" text-anchor="start" font-size="60" fill="#fff" ${FT} direction="rtl">الجموم — مكة</text>`):''}
+ ${t>3.2?BT(540,1780,'+ أمطار على مناطق كثيرة',PB(t,3.2,.35),'#bfe3ff',64):''}</svg>`;
+// 2 heavy rain… floods can flow any moment (dry wadi fills)
+SC[2]=(t,d,T)=>{const fill=EIO((t-1.2)/1.8);return `${VB}${sky(t)}${rain(t,140,.7,1.4)}${hills()}
+ <path d="M0 1500 Q540 1380 1080 1500 V1920 H0Z" fill="#c9a77a"/>
+ ${fill>0?flow(t,lerp(1600,1360,fill),600):''}
+ ${BT(540,560,'أمطار غزيرة 🌧️',PB(t,.05,.35),WH,110)}${t>1.3?BT(540,760,'وسيول بأي لحظة!',PB(t,1.3,.35),'#ffb36b',100):''}</svg>`};
+// 3 RE-HOOK: one mistake… could cost you 10,000 riyals
+SC[3]=(t,d,T)=>`${VB}<rect width="1080" height="1920" fill="#1C1C1E"/>${[...Array(8)].map((_,i)=>`<circle cx="540" cy="1000" r="${180+i*120}" fill="none" stroke="${RED}" stroke-width="3" opacity="${.22-i*.025}"/>`).join('')}
+ ${BT(540,560,'غلطة وحدة…',PB(t,.05,.3),WH,130)}
+ ${t>.9?g(540,1040,Math.max(0,PB(t,.9,.4))*(1+.03*Math.sin(t*18)),ticket(t-.9)):''}
+ ${t>1.7?BT(540,1500,'تكلفك ١٠ آلاف!',PB(t,1.7,.3),RED,120):''}</svg>`;
+// 4 crossing the flowing wadi = violation up to 10,000
+SC[4]=(t,d,T)=>{const k=EIO(t/2.4);return `${VB}${sky(t)}${rain(t,80,.5)}${hills()}
+ ${flow(t,1260,700)}
+ ${g(lerp(-150,560,k),1300+Math.sin(t*5)*6,1.1,car(1,Math.sin(t*4)*3))}
+ ${t>2.2?g(540,1000,Math.max(0,PB(t,2.2,.35)),`<circle r="200" fill="none" stroke="${RED}" stroke-width="30"/><path d="M-140 -140 L140 140" stroke="${RED}" stroke-width="30"/>`):''}
+ ${BT(540,520,'تقطع الوادي وهو يجري؟',PB(t,.05,.35),WH,86)}
+ ${t>2.3?BT(540,1720,'مخالفة تصل ١٠,٠٠٠ ريال',PB(t,2.3,.3),'#ffd36b',74):''}</svg>`};
+// 5 30 cm of flowing water can sweep your car
+SC[5]=(t,d,T)=>{const lift=EIO((t-1.4)/1.6);return `${VB}${sky(t)}${rain(t,60,.4)}
+ <rect x="0" y="1100" width="1080" height="820" fill="#6e5238"/>
+ ${flow(t,lerp(1500,1330,EIO(t/1.2)),600)}
+ ${g(lerp(560,820,lift),1440-lerp(0,110,lift)+Math.sin(t*5)*8,1.15,car(1,lerp(0,-12,lift),'#E3B341'))}
+ ${g(160,1430,1,`<rect x="-26" y="-260" width="52" height="300" fill="#fff" stroke="#1C1C1E" stroke-width="5"/>${[...Array(7)].map((_,i)=>`<path d="M-26 ${-250+i*40} h${i%2?20:34}" stroke="#1C1C1E" stroke-width="5"/>`).join('')}`)}
+ ${g(160,1080,Math.max(0,PB(t,.5,.35)),`<rect x="-120" y="-50" width="240" height="100" rx="30" fill="${CU}"/><text y="18" text-anchor="middle" font-size="54" fill="#fff" ${FT}>٣٠ سم</text>`)}
+ ${BT(540,520,'٣٠ سانتي بس!',PB(t,.05,.35),'#bfe3ff',130)}${t>1.6?BT(540,720,'تشيل سيارتك 😳',PB(t,1.6,.35),WH,104):''}</svg>`};
+// 6 what to do: stay away from wadis + follow Civil Defense alerts
+SC[6]=(t,d,T)=>{const it=[['🚫','ابعد عن الأودية ومجاري السيول'],['🚗','لا تقطع أي وادي جاري'],['📲','تابع تنبيهات الدفاع المدني']];return `${VB}<rect width="1080" height="1920" fill="#1C1C1E"/>${rain(t,50,.25)}
+ ${BT(540,520,'وش تسوي؟ ✅',PB(t,.05,.35),'#5ee08a',110)}
+ ${it.map(([e,s],i)=>g(540,800+i*260,Math.max(0,PB(t,.4+i*.7,.35)),`<rect x="-460" y="-100" width="920" height="200" rx="40" fill="${C2}" stroke="${i===2?CU:'#3a3a3e'}" stroke-width="6"/><text x="380" y="24" text-anchor="middle" font-size="80" ${FT}>${e}</text><text x="300" y="22" text-anchor="start" font-size="50" fill="#fff" ${FT} direction="rtl">${s}</text>`)).join('')}</svg>`};
+// 7 share + question; loops back to the hook frame
+SC[7]=(t,d,T)=>{const back=cl((t-(d-.45))/.4);return `${VB}${sky(t)}${rain(t,80,.45)}${hills('#5a4a3a','#463a2e')}
+ <rect width="1080" height="1920" fill="#1C1C1E" opacity=".45"/>
+ ${g(540,560,Math.max(0,PB(t,.05,.4)),`<rect x="-440" y="-90" width="880" height="170" rx="40" fill="#fff" stroke="#1C1C1E" stroke-width="6"/>${BT(0,26,'شاركه مع أهلك 📤',1,'#1C1C1E',78)}`)}
+ ${g(540,1000,Math.max(0,PB(t,1.1,.45)),`<rect x="-440" y="-170" width="880" height="340" rx="36" fill="#1C1C1E" stroke="${CU}" stroke-width="8"/><text y="-50" text-anchor="middle" font-size="58" fill="#fff" ${FT} direction="rtl">لو شفت الوادي يجري…</text><text y="60" text-anchor="middle" font-size="70" fill="${CU}" ${FT} direction="rtl">وش بتسوي؟ 👇</text>`)}
+ ${g(540,1440,Math.max(0,PB(t,2.2,.35)),`<rect x="-220" y="-60" width="440" height="120" rx="60" fill="${CU}"/><text y="20" text-anchor="middle" font-size="56" fill="#1C1C1E" ${FT} direction="rtl">تابع سَرد</text>`)}
+ ${back>0?`<g opacity="${back}">${SC[0](0.02,1,0).replace(VB,'').replace('</svg>','')}</g>`:''}</svg>`};
+const TR=['none','flash','wipeR','zoomIn','barsV','iris','slideDown','blurZoom'];
+// series badge (top, under the watermark)
+function seriesBadge(T){return `<div class="a" style="right:40px;top:296px;display:flex;align-items:center;gap:10px;background:#1C1C1Ecc;border:3px solid #D9622B;border-radius:30px;padding:8px 20px;direction:rtl;font-weight:800;font-size:34px;color:#F2F2F0"><span>وش صاير</span><span style="color:#D9622B">بالسعودية؟</span></div>`}
+
+function init(tl){TL=tl;AMP=tl.amp;window.TOTAL=tl.total}
+function render(T){
+ const S=TL.sent;let si=0;for(let i=0;i<S.length;i++)if(T>=S[i].s-.1)si=i;
+ const st=si===0?0:S[si].s-.1,en=si<S.length-1?S[si+1].s-.1:TL.total,lt=T-st,d=en-st;
+ const p=EIO(lt/.4),tr=TR[si],sc=document.getElementById('S');let tf='',clip='none',fil='none',opv=1;
+ if(tr==='wipeR')clip=`inset(0 0 0 ${(1-p)*100}%)`;
+ else if(tr==='iris')clip=`circle(${p*120}% at 60% 50%)`;
+ else if(tr==='blurZoom'){fil=`blur(${(1-p)*24}px)`;tf=`scale(${1.25-.25*p})`}
+ else if(tr==='slideDown')tf=`translateY(${-(1-p)*1920}px)`;
+ else if(tr==='flash'){fil=lt<.15?`brightness(${3-lt*13})`:'none';tf=`scale(${1.1-.1*p})`}
+ else if(tr==='zoomIn'){tf=`scale(${1.7-.7*p})`;opv=p}
+ else if(tr==='spin2')tf=`rotate(${(1-p)*90}deg) scale(${.4+.6*p})`;
+ sc.style.transform=tf+` scale(${1+.03*cl(lt/d)})`;sc.style.clipPath=clip;sc.style.filter=fil;sc.style.opacity=opv;sc.style.transformOrigin='540px 960px';
+ sc.innerHTML=SC[si](lt,d,T);
+ document.getElementById('O').innerHTML=tr==='barsV'&&lt<.5?[...Array(6)].map((_,i)=>`<div class="a" style="top:0;bottom:0;left:${i*180}px;width:${180*(1-EIO((lt-i*.04)/.4))}px;background:#1C1C1E"></div>`).join(''):'';
+ document.getElementById('T').innerHTML='';
+ document.getElementById('W').innerHTML=`${seriesBadge(T)}<div class="a" style="left:60px;top:300px;display:flex;align-items:center;gap:10px;direction:ltr;opacity:.92;text-shadow:0 2px 8px #000"><span style="font-weight:800;font-size:40px">سَرد</span><span style="width:8px;height:40px;border-radius:4px;background:#D9622B"></span></div>
+ <div class="a" style="left:0;top:1912px;height:8px;width:${1080*T/TL.total}px;background:#D9622B"></div>`;
+ const mid=TL.total*.45,k=T-mid;
+ document.getElementById('X').innerHTML=(k>0&&k<2.2)?`<div class="a" style="left:60px;top:1450px;display:flex;align-items:center;gap:12px;background:#2A2A2E;border:3px solid #D9622B;border-radius:40px;padding:10px 22px;direction:rtl;opacity:${Math.min(cl(k/.25),cl((2.2-k)/.3))};transform:scale(${.7+.3*PB(k,0,.35)})"><svg width="40" height="40" viewBox="-60 -70 120 120"><path d="M0 40 C-90 -20 -60 -100 0 -60 C60 -100 90 -20 0 40Z" fill="#D9622B"/></svg><span style="font-weight:800;font-size:34px">لايك؟</span></div>`:'';
+}
+</script></body></html>
