@@ -74,6 +74,14 @@ One office card per video (or one card listing both); same 10-min auto-publish r
 Long videos: NONE for now (owner will discuss later). Shorts only.
 ElevenLabs: warn the owner via ntfy when credits < 5,000.
 
+## 🔥 SERIES FORMAT v2 (owner, 2026-12-01) — overrides older episode rules
+Goal of every episode = SUBSCRIBE + COMMENT A NAME. Total length ≤ 20 s (the 18 s names announcement 6bBcpMfGWv8 is our best video: most views/likes/comments, 40+ subs).
+- 0.0–2 s: a direct request on screen + voice: «اكتب اسمك!» then the reason «…عشان يطلع في الحلقة الجاية». Bright, moving first frame.
+- 2–8 s: THE DRAW at the START: a neat, ordered, readable list titled «قائمة متابعينا» (alphabetical grid, big font), a highlight that spins slowly through the names, slows down with suspense (tick sounds), stops on the winner → big card «بطل الحلقة: @handle» styled like their comment.
+- Then a SHORT, fast trick story (≤ 8 s) with a strong hook — attractive to kids/teens (bright colours, fast cuts, funny moment). No slow intros, no dull objects (e.g. a broken charger).
+- Last 2–3 s: «اشترك واكتب اسمك… يمكن تكون البطل الجاي!»
+- Still: caption «برعاية @handle» + YouTube reply to the winner's comment. Never repeat a previous video's exact layout/text (algorithm).
+
 ## 📣 MARKETING PLAN (owner approved 2026-11-30) — applies to every daily run
 ### Two alternating formats (still one per day)
 - STORY day = the series «حيل البقالة» (Abu Saleh's baqala). Every episode = one REAL con/trick that happens in Saudi shops (fake transfer screenshot, quick-change «الفكة», fake bill, "I paid already", wrong-item return, etc.) and how Abu Saleh beats it smartly. Same cast and same store every time (reuse scripts/sard_ep10_v.html / sard_ep11_v.html: store(), counter(), register(), abuSaad() = Abu Saleh, cust()). Episode 1 = ep10 (صورة التحويل), episode 2 = ep11 (الفكة). Number every episode: badge «حيل البقالة | الحلقة N» on the video top-left (y≈300) AND on the TikTok cover, and "الحلقة N" in the title/caption. End with a cliffhanger for the next one ("الحلقة الجاية: حيلة أذكى…") — never promise a date.
