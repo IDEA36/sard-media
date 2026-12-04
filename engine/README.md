@@ -74,6 +74,14 @@ One office card per video (or one card listing both); same 10-min auto-publish r
 Long videos: NONE for now (owner will discuss later). Shorts only.
 ElevenLabs: warn the owner via ntfy when credits < 5,000.
 
+## 🎯 COMMAND + REWARD RULE (owner, 2026-12-04) — EVERY video, both series
+Every short = TWO videos per day (series «حيل البقالة» + daily «وش صاير بالسعودية؟»), both YouTube only.
+The FIRST 2 seconds must give a COMMAND with a REWARD (never ask "write your opinion" — nobody cares). Never ask without a reward.
+- Series: «اكتب اسمك واشترك… واسمك يطلع في الحلقة الجاية» + draw at start (see SERIES FORMAT v2). Names list must be NEAT: ordered grid, big font, title «قائمة متابعينا».
+- Daily Saudi-now = «سؤال اليوم»: 0–2 s «جاوب صح بالتعليقات واشترك… وأول 5 أسماء تطلع بكرة في «لوحة الأذكياء»!» Then the news/info (the answer is hidden inside it → they watch to the end). Last 2 s: repeat the question + «اكتب الجواب واسمك». Next day's daily video opens with «لوحة الأذكياء» = first 5 real correct commenters from yesterday (read comments with vidiq_video_comments), then today's question.
+- No money/Robux/gift giveaways (YouTube contest rules + minors). Rewards = name/feature on screen only.
+- Never mark videos "made for kids" (comments would be disabled). Content stays family-friendly for all ages.
+
 ## 🔥 SERIES FORMAT v2 (owner, 2026-12-01) — overrides older episode rules
 Goal of every episode = SUBSCRIBE + COMMENT A NAME. Total length ≤ 20 s (the 18 s names announcement 6bBcpMfGWv8 is our best video: most views/likes/comments, 40+ subs).
 - 0.0–2 s: a direct request on screen + voice: «اكتب اسمك!» then the reason «…عشان يطلع في الحلقة الجاية». Bright, moving first frame.
