@@ -83,6 +83,9 @@ The FIRST 2 seconds must give a COMMAND with a REWARD (never ask "write your opi
 - Never mark videos "made for kids" (comments would be disabled). Content stays family-friendly for all ages.
 
 ## 🔥 SERIES FORMAT v2 (owner, 2026-12-01) — overrides older episode rules
+- DRAW GRID (owner 2026-12-06): use scripts/sard_template_baqala_v.html. Grid is CENTERED (5 columns, big cards with shadow, max 60 names incl. the winner, sorted). Never the old left-shifted 6-column grid.
+- Quiz videos: use scripts/sard_template_quiz_v.html (opens with «لوحة الأذكياء» = first 5 correct answers by time from yesterday's quiz, then empty slots «بكرة دورك», question, 3 options, hint, CTA).
+- NO VIDEO FILES ON GITHUB (account was flagged for hosting videos). Keep only code/scripts here.
 Goal of every episode = SUBSCRIBE + COMMENT A NAME. Total length ≤ 20 s (the 18 s names announcement 6bBcpMfGWv8 is our best video: most views/likes/comments, 40+ subs).
 - 0.0–2 s: a direct request on screen + voice: «اكتب اسمك!» then the reason «…عشان يطلع في الحلقة الجاية». Bright, moving first frame.
 - 2–8 s: THE DRAW at the START: a neat, ordered, readable list titled «قائمة متابعينا» (alphabetical grid, big font), a highlight that spins slowly through the names, slows down with suspense (tick sounds), stops on the winner → big card «بطل الحلقة: @handle» styled like their comment.
