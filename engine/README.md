@@ -82,6 +82,17 @@ The FIRST 2 seconds must give a COMMAND with a REWARD (never ask "write your opi
 - No money/Robux/gift giveaways (YouTube contest rules + minors). Rewards = name/feature on screen only.
 - Never mark videos "made for kids" (comments would be disabled). Content stays family-friendly for all ages.
 
+## 🚀 DAILY PIPELINE v3 (owner, 2026-12-08) — overrides everything older below
+Every day, fully automatic, NO approval card, NO waiting, NO TikTok. Owner must not be asked anything.
+1. Read comments in the built-in browser (YouTube innertube JS, see below) — vidIQ credits may be 0 (free tools still work: video_upload, social_post_*).
+   - Yesterday's quiz video: walk ALL comments "newest first", reverse, take the FIRST 5 different authors whose FIRST comment is correct → «لوحة الأذكياء» (use @handle if no name given). Skip @SARD14 and anyone whose first answer was wrong.
+   - Yesterday's series episode: collect top-level comments, random winner (not drawn before, see data/names.json drawnWinners), names list ≤60 (winner included, sorted).
+2. Two shorts, ~21 s each, Mansour voice (ElevenLabs v4, __gen helper), templates:
+   - scripts/sard_template_baqala_v.html  → «حيل البقالة» next episode (centered draw grid, winner card, short funny story, CTA). Change colours + story each day.
+   - scripts/sard_template_quiz_v.html    → «وش صاير بالسعودية؟ | سؤال اليوم» (board of yesterday's 5, empty slots, question, 3 options, hint, CTA). Questions: Saudi, fun, verifiable, kid-friendly, no politics.
+3. Commit ONLY the 2 final mp4 to videos/ (owner accepted the GitHub risk), push, vidiq_video_upload raw URL, vidiq_social_post_draft_create YouTube public (series now, quiz publishAt +2h), vidiq_social_post_publish at once (owner pre-approved all daily posts). Free plan = 3 uploads/day.
+4. After both are completed: git rm the 2 mp4 and push (keep the repo light). Update data/names.json (drawnWinners). ntfy owner with both links. Reply to the winner's comment via built-in browser if possible.
+
 ## 🔥 SERIES FORMAT v2 (owner, 2026-12-01) — overrides older episode rules
 - DRAW GRID (owner 2026-12-06): use scripts/sard_template_baqala_v.html. Grid is CENTERED (5 columns, big cards with shadow, max 60 names incl. the winner, sorted). Never the old left-shifted 6-column grid.
 - Quiz videos: use scripts/sard_template_quiz_v.html (opens with «لوحة الأذكياء» = first 5 correct answers by time from yesterday's quiz, then empty slots «بكرة دورك», question, 3 options, hint, CTA).
