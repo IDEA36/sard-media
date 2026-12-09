@@ -82,6 +82,15 @@ The FIRST 2 seconds must give a COMMAND with a REWARD (never ask "write your opi
 - No money/Robux/gift giveaways (YouTube contest rules + minors). Rewards = name/feature on screen only.
 - Never mark videos "made for kids" (comments would be disabled). Content stays family-friendly for all ages.
 
+## 🔥 LONG-VIDEO STYLE v5 (owner, 2026-12-09) — overrides the style part of PLAN v4
+Model channel: «سردو | Sardo» (UCI7JmDnOHVAgu7Pe4ye6Z6g, 42k subs in ~17 videos; e.g. «ماذا لو تدربت في جاذبية 100 ضعف الأرض؟!» 949k, «ماذا لو اختفى التعب من حياتك؟» 815k, «ماذا لو اصبح جسمك حديدي!» 526k). Learn the FORMAT, never copy their stories, character or thumbnails.
+- TOPIC: «ماذا لو…» + a superpower / body change / extreme rule that happens to YOU (جسمك صار…، ما تتعب، كل دقيقة أسرع، جاذبية ١٠٠ ضعف، تكبر عملاق…). Kids/teens love power fantasies.
+- NARRATION: second person in Saudi dialect («تصحى الصبح وتكتشف إن…»), fast, funny, escalating: tiny test → everyday chaos → bigger challenges (race a car, lift a bus, a gym/arena) → one huge final challenge → twist/ending + question to comments. No filler, a new event every 10–15 s. 3–5 min for now (they do 10–15; grow later).
+- CHARACTER (ours, distinct): simple stick-figure hero with a big round head (dark navy, glossy highlight) + big white expressive eyes, Saudi touch (white thobe OR teal hoodie with a small red-white shmagh pattern), white sneakers. Same hero in every video = brand. Side characters = same style, different colours.
+- LOOK: vivid 3D-ish cartoon scenes (strong gradients, rim light, motion lines, dust/sparks), saturated blue/orange/cyan, dynamic camera (push-ins, shakes on impacts), sound effects on every action, upbeat music bed.
+- THUMBNAIL (most important): hero big in the centre doing the power, 2–3 other figures reacting (tired/fallen/shocked) for contrast, background bright gym/street/sky; 2 HUGE words top-left/right in Arabic with "!" (cyan or yellow fill, thick black outline), e.g. «جسمي صار حديد!»، «محد يقدر!»، «كلهم تعبوا!». No small text. Check it at small size.
+- TITLE: «ماذا لو …!» or «ماذا لو …؟!» short and clear. First 3 s of the video = exactly the title's promise.
+
 ## 📅 FROM 2027-01-01 (owner): daily 1 long + 1 short only (short type to be agreed later). Until then keep PLAN v4. ElevenLabs stays Starter ($6) — if credits run out, ntfy the owner and pause voice work (don't switch models without asking).
 
 ## 🎬 PLAN v4 (owner, 2026-12-09) — LONG VIDEOS FIRST — overrides v3 schedule
