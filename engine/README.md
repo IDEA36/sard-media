@@ -82,6 +82,8 @@ The FIRST 2 seconds must give a COMMAND with a REWARD (never ask "write your opi
 - No money/Robux/gift giveaways (YouTube contest rules + minors). Rewards = name/feature on screen only.
 - Never mark videos "made for kids" (comments would be disabled). Content stays family-friendly for all ages.
 
+## 📅 FROM 2027-01-01 (owner): daily 1 long + 1 short only (short type to be agreed later). Until then keep PLAN v4. ElevenLabs stays Starter ($6) — if credits run out, ntfy the owner and pause voice work (don't switch models without asking).
+
 ## 🎬 PLAN v4 (owner, 2026-12-09) — LONG VIDEOS FIRST — overrides v3 schedule
 Channel is ~1000 subs. Focus = LONG videos (watch hours). Audience now: kids/teens (views first); later adults.
 DAILY:
