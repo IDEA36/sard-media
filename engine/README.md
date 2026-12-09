@@ -82,6 +82,17 @@ The FIRST 2 seconds must give a COMMAND with a REWARD (never ask "write your opi
 - No money/Robux/gift giveaways (YouTube contest rules + minors). Rewards = name/feature on screen only.
 - Never mark videos "made for kids" (comments would be disabled). Content stays family-friendly for all ages.
 
+## 🎬 PLAN v4 (owner, 2026-12-09) — LONG VIDEOS FIRST — overrides v3 schedule
+Channel is ~1000 subs. Focus = LONG videos (watch hours). Audience now: kids/teens (views first); later adults.
+DAILY:
+- ONE long video, 5–8 min (max 10), every day. Style reference = our own fvEICCwTPwk «ماذا لو كان العالم كله مبنى واحداً» (5,510 views): «ماذا لو…» / سرد قبل النوم fantasy stories; a cute Saudi kid character (white thobe, round head, simple face) in rich, glowing, colourful, cinematic AI-style scenes (deep night blues + warm gold lights, clouds, moon, epic scale); calm warm narrator (Mansour, ElevenLabs v4); 16:9 1920x1080.
+  - First 20–30 s = a strong event (the strangest moment of the story first), first 3 s match title+thumbnail. No stretching/filler. Every shot different (no looping shot), slow push-ins/parallax, sound design, music bed.
+  - Title: «ماذا لو…» + strange idea. Thumbnail: the kid small in front of a huge glowing strange thing + 2–3 big bold words (yellow/white, black outline) e.g. «وُلدت في مبنى عملاق». Description like fvEICCwTPwk (question for comments, #ماذا_لو #قصص_قبل_النوم #سرد).
+  - Images: try Canva generate-image (LANDSCAPE_16_9) or vidIQ image tools if credits exist; otherwise our SVG engine with rich gradients/glow. Same character in every scene.
+  - Not "made for kids" (keep comments). Family-friendly, no politics, nothing scary/violent.
+- SHORTS: every OTHER day (odd day-of-month = shorts day): the two shorts of v3 (حيل البقالة + سؤال اليوم). PLUS every day 1 extra short = the most shocking 20–40 s moment cut from today's long video, vertical crop/re-layout, ending «القصة كاملة في القناة 👆», long-video link in the description. vidIQ free plan = 3 YouTube uploads/day → long + clip (+1). On shorts day: long + series + quiz (clip next day).
+- 24 h after each long video: check CTR/views in YouTube Studio (built-in browser). If CTR low vs impressions, change thumbnail or title once and log it.
+
 ## 🚀 DAILY PIPELINE v3 (owner, 2026-12-08) — overrides everything older below
 Every day, fully automatic, NO approval card, NO waiting, NO TikTok. Owner must not be asked anything.
 1. Read comments in the built-in browser (YouTube innertube JS, see below) — vidIQ credits may be 0 (free tools still work: video_upload, social_post_*).
