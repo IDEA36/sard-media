@@ -82,6 +82,13 @@ The FIRST 2 seconds must give a COMMAND with a REWARD (never ask "write your opi
 - No money/Robux/gift giveaways (YouTube contest rules + minors). Rewards = name/feature on screen only.
 - Never mark videos "made for kids" (comments would be disabled). Content stays family-friendly for all ages.
 
+## 🧲 SHORTS → LONG BRIDGE (owner, 2026-12-10) — first long video got only 5–7 views in 4 h
+- NEVER buy views (fake engagement policy; risk to the channel and to YPP).
+- Every Short published from now on: in YouTube Studio (built-in browser) → the Short → «Related video» = today's long video; pinned/first comment «القصة كاملة هنا 👇» + link. Also set it on the top-performing recent Shorts (e.g. 3yyAhVMgSxo, Mo-R6ZadQXs) to point at the newest long video.
+- Long video: end screen (subscribe + another video) and the clip-short daily.
+- Thumbnail quality is the bottleneck: try Canva generate-image (LANDSCAPE_16_9) for a vivid 3D-style background with the golden hero, then add the 2 big words; compare with Sardo thumbnails at small size before upload. Flat 2D thumbnails are not enough.
+- Check impressions/CTR in Studio after 48 h before judging a video.
+
 ## 🔥 LONG-VIDEO STYLE v5 (owner, 2026-12-09) — overrides the style part of PLAN v4
 Model channel: «سردو | Sardo» (UCI7JmDnOHVAgu7Pe4ye6Z6g, 42k subs in ~17 videos; e.g. «ماذا لو تدربت في جاذبية 100 ضعف الأرض؟!» 949k, «ماذا لو اختفى التعب من حياتك؟» 815k, «ماذا لو اصبح جسمك حديدي!» 526k). Learn the FORMAT, never copy their stories, character or thumbnails.
 - TOPIC: «ماذا لو…» + a superpower / body change / extreme rule that happens to YOU (جسمك صار…، ما تتعب، كل دقيقة أسرع، جاذبية ١٠٠ ضعف، تكبر عملاق…). Kids/teens love power fantasies.
