@@ -98,7 +98,9 @@ The FIRST 2 seconds must give a COMMAND with a REWARD (never ask "write your opi
 7. Hands: always gently moving while explaining (no frozen raised hand); fewer big gestures, more continuous small natural motion; count with fingers when counting.
 8. Round thumbnail-icons/illustrations must be CLEAR and complete (not cropped).
 9. Each episode: same idea/format, but its own look (different accent colour, scene designs) — not a carbon copy.
-10. Own review notes (Claude): hook frame at 0:15 was a dull dark tint — keep the hook bright and full-screen; the subscribe button text was covered by the cursor; end screen needs a clear designed layout (next video + subscribe) on the white theme.
+10. END SCREEN (owner): keep the last ~20 s with the empty areas for YouTube's end-screen elements (previous video + logo, he places them in Studio) in the SAME positions as long5; add a neat designed row at the BOTTOM with Like + Subscribe buttons (tidy, centered, white theme).
+11. Description: chapters/timestamps (00:00 …) for every item; a mid-video comment question.
+12. Own review notes (Claude): hook frame at 0:15 was a dull dark tint — keep the hook bright and full-screen; the subscribe button text was covered by the cursor; end screen needs a clear designed layout (next video + subscribe) on the white theme.
 
 ## ⭐ PLAN v6 (owner, 2026-12-11) — overrides PLAN v4/v5 for long videos
 - 2026-12-12 DAILY RUN: owner order = make NOTHING new (no voice). Only publish the pending clip draft from data/names.json longVideos['2026-12-11'].clipDraft after 08:00Z, then stop. The 10-min special video is made separately.
