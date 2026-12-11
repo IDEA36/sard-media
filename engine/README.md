@@ -82,6 +82,12 @@ The FIRST 2 seconds must give a COMMAND with a REWARD (never ask "write your opi
 - No money/Robux/gift giveaways (YouTube contest rules + minors). Rewards = name/feature on screen only.
 - Never mark videos "made for kids" (comments would be disabled). Content stays family-friendly for all ages.
 
+## ⭐ PLAN v6 (owner, 2026-12-11) — overrides PLAN v4/v5 for long videos
+- 2026-12-12 DAILY RUN: owner order = make NOTHING new (no voice). Only publish the pending clip draft from data/names.json longVideos['2026-12-11'].clipDraft after 08:00Z, then stop. The 10-min special video is made separately.
+- OUR CHARACTER «سرّود» (approved): brand/sarood_character.html + brand/sarood_final.png — slim, tall, tailored navy blazer over black tee, dark pants, white sneakers, glossy SILVER round head, big white eyes, curly dark hair, sunglasses hooked vertically in the blazer breast pocket, white cartoon hands with fingers (normal size). Mouth shapes: smile / talk / laugh — switch with the voice (lip-sync by audio loudness). Arms built as shoulder→elbow→wrist joints so they can move; fingers can count (show 1, 2, 3… when the script counts).
+- LONG FORMAT = like Bendia (@BendiaIlyes, 1.37M subs): «شرح كل…» / «مستويات…» list videos, ~10 min, 10–15 items, each item: big label/number, illustration, سرّود explaining with gestures, a surprising fact. White/clean bright backgrounds with bold coloured illustrations, black outlines (not dark/boring). Hook in the first 10 s, curiosity before every item («والرقم ٧… ما راح تصدق»), mid-video CTA (like/subscribe), end CTA + question for comments.
+- VOICE: Mansour ElevenLabs v4 with emotion tags ([excited], [whispers], [sad], [laughs], [curious]) so the voice rises and falls with each moment — never one flat rhythm.
+
 ## 🧲 SHORTS → LONG BRIDGE (owner, 2026-12-10) — first long video got only 5–7 views in 4 h
 - NEVER buy views (fake engagement policy; risk to the channel and to YPP).
 - Every Short published from now on: in YouTube Studio (built-in browser) → the Short → «Related video» = today's long video; pinned/first comment «القصة كاملة هنا 👇» + link. Also set it on the top-performing recent Shorts (e.g. 3yyAhVMgSxo, Mo-R6ZadQXs) to point at the newest long video.

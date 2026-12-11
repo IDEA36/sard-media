@@ -1,0 +1,61 @@
+<html><body style="margin:0;background:#111"><svg width="1600" height="900" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialGradient id="sil" cx="36%" cy="28%" r="80%"><stop offset="0" stop-color="#fff"/><stop offset=".22" stop-color="#eef2f6"/><stop offset=".58" stop-color="#b3bdc7"/><stop offset=".84" stop-color="#6d7985"/><stop offset="1" stop-color="#3e4851"/></radialGradient>
+<linearGradient id="hw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".7" stop-color="#e9edf1"/><stop offset="1" stop-color="#b7c0c9"/></linearGradient>
+<linearGradient id="jk" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#253660"/><stop offset=".45" stop-color="#34497e"/><stop offset="1" stop-color="#1b2848"/></linearGradient>
+<linearGradient id="pt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1c1e24"/><stop offset=".5" stop-color="#2e323c"/><stop offset="1" stop-color="#16181d"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2f6e"/><stop offset="1" stop-color="#121433"/></linearGradient>
+<radialGradient id="spot" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#7fd3ff" stop-opacity=".25"/><stop offset="1" stop-color="#7fd3ff" stop-opacity="0"/></radialGradient>
+</defs>
+<g id="root"></g></svg>
+<script>
+const R=document.getElementById('root'),L='#14161a';const add=h=>R.insertAdjacentHTML('beforeend',h);
+const cx=1150;
+function limb(pts,w,fill){const d='M'+pts.map(p=>p.join(' ')).join(' L');add(`<path d="${d}" stroke="${L}" stroke-width="${w+8}" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" stroke="${fill}" stroke-width="${w}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`)}
+// hand: wrist at x,y; angle a (0 = fingers pointing up); s scale; open palm
+function hand(x,y,a,s,curl=0){let h=`<g transform="translate(${x} ${y}) rotate(${a}) scale(${s})" fill="url(#hw)" stroke="${L}" stroke-width="3" stroke-linejoin="round">`;
+ const F=[[-13,34,-8],[-3,40,-2],[8,38,4],[18,31,10]];
+ F.forEach(([fx,len,ang])=>{const l=len*(1-curl*.45);h+=`<g transform="translate(${fx} -30) rotate(${ang})"><rect x="-5.5" y="${-l}" width="11" height="${l+8}" rx="5.5"/></g>`});
+ h+=`<path d="M-20 -34 Q-24 -6 -14 6 Q2 14 16 6 Q26 -6 24 -34 Q2 -40 -20 -34Z"/>`;
+ h+=`<g transform="translate(-19 -12) rotate(-48)"><rect x="-5.5" y="-30" width="11.5" height="34" rx="5.75"/></g>`;
+ h+=`<rect x="-15" y="4" width="30" height="12" rx="4" fill="#253660"/></g>`;add(h)}
+function mouth(m){if(m==='talk')return `<path d="M-26 50 Q0 53 26 50 Q22 82 0 84 Q-22 82 -26 50Z" fill="#3a0d12" stroke="${L}" stroke-width="5"/><path d="M-14 74 Q0 68 14 74 Q8 82 0 82 Q-8 82 -14 74Z" fill="#e2556a"/><path d="M-22 53 L22 53 L19 60 L-19 60Z" fill="#fff"/>`;
+ if(m==='laugh')return `<path d="M-34 46 Q0 49 34 46 Q30 94 0 96 Q-30 94 -34 46Z" fill="#3a0d12" stroke="${L}" stroke-width="5"/><path d="M-18 82 Q0 74 18 82 Q10 94 0 94 Q-10 94 -18 82Z" fill="#e2556a"/><path d="M-30 50 L30 50 L27 59 L-27 59Z" fill="#fff"/>`;
+ return `<path d="M-30 52 Q0 78 30 52" stroke="${L}" stroke-width="6" fill="none" stroke-linecap="round"/>`}
+function head(x,y,s,m){return `<g transform="translate(${x} ${y}) scale(${s})">
+ <circle r="95" fill="url(#sil)" stroke="${L}" stroke-width="5"/><ellipse cx="-36" cy="-40" rx="30" ry="14" fill="#fff" opacity=".9" transform="rotate(-30 -36 -40)"/>
+ <path d="M-95 -6 Q-110 -44 -94 -72 Q-104 -96 -74 -104 Q-66 -128 -33 -121 Q-15 -142 15 -126 Q40 -142 62 -121 Q92 -124 94 -95 Q117 -81 101 -52 Q110 -30 97 -14 Q88 -40 70 -51 Q73 -33 58 -29 Q57 -55 37 -64 Q33 -45 15 -42 Q16 -64 -4 -69 Q-9 -47 -29 -45 Q-26 -66 -45 -67 Q-51 -45 -69 -40 Q-67 -57 -79 -58 Q-86 -33 -95 -6Z" fill="#221c18" stroke="${L}" stroke-width="4" stroke-linejoin="round"/>
+ <path d="M-58 -88 Q-44 -102 -22 -98 M8 -110 Q30 -117 51 -102" stroke="#56493f" stroke-width="5" fill="none" stroke-linecap="round"/>
+ <ellipse cx="-31" cy="2" rx="23" ry="29" fill="#fff" stroke="${L}" stroke-width="4"/><ellipse cx="31" cy="2" rx="23" ry="29" fill="#fff" stroke="${L}" stroke-width="4"/>
+ <circle cx="-27" cy="8" r="11" fill="${L}"/><circle cx="35" cy="8" r="11" fill="${L}"/><circle cx="-23" cy="4" r="4" fill="#fff"/><circle cx="39" cy="4" r="4" fill="#fff"/>
+ <path d="M-50 -36 Q-32 -44 -14 -38" stroke="${L}" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M14 -38 Q32 -44 50 -36" stroke="${L}" stroke-width="6" fill="none" stroke-linecap="round"/>
+ ${mouth(m)}</g>`}
+// background
+add(`<rect width="1600" height="900" fill="url(#bg)"/><ellipse cx="1150" cy="500" rx="420" ry="420" fill="url(#spot)"/>`);
+add(`<rect x="90" y="150" width="620" height="380" rx="26" fill="#0b1020" stroke="#7fd3ff" stroke-width="6"/><text x="400" y="300" text-anchor="middle" font-size="70" font-weight="900" fill="#FFD23F" font-family="sans-serif">شرح كل مستوى</text><text x="400" y="400" text-anchor="middle" font-size="60" font-weight="900" fill="#fff" font-family="sans-serif">١ ← ٧</text>`);
+add(`<ellipse cx="${cx}" cy="868" rx="150" ry="18" fill="#000" opacity=".35"/>`);
+// legs
+add(`<path d="M${cx-78} 585 L${cx-6} 585 L${cx-14} 845 L${cx-66} 845Z" fill="url(#pt)" stroke="${L}" stroke-width="5"/><path d="M${cx+6} 585 L${cx+78} 585 L${cx+66} 845 L${cx+14} 845Z" fill="url(#pt)" stroke="${L}" stroke-width="5"/>`);
+add(`<path d="M${cx-82} 862 Q${cx-84} 838 ${cx-56} 836 L${cx-14} 836 Q${cx-8} 850 ${cx-10} 866 Z" fill="#fff" stroke="${L}" stroke-width="5"/><path d="M${cx+10} 866 Q${cx+8} 850 ${cx+14} 836 L${cx+56} 836 Q${cx+84} 838 ${cx+82} 862 Z" fill="#fff" stroke="${L}" stroke-width="5"/>`);
+// back arm (viewer left, relaxed)
+limb([[cx-112,350],[cx-138,470],[cx-140,575]],42,'url(#jk)');
+hand(cx-140,585,180,.95,.4);
+// neck + tee
+add(`<path d="M${cx-20} 285 L${cx+20} 285 L${cx+22} 335 L${cx-22} 335Z" fill="url(#sil)" stroke="${L}" stroke-width="4"/>`);
+add(`<path d="M${cx-110} 345 Q${cx-60} 320 ${cx} 322 Q${cx+60} 320 ${cx+110} 345 L${cx+92} 600 L${cx-92} 600Z" fill="#1d1f26" stroke="${L}" stroke-width="5"/>`);
+add(`<path d="M${cx-26} 324 Q${cx} 344 ${cx+26} 324" fill="none" stroke="${L}" stroke-width="4"/>`);
+// jacket (straight, tailored)
+add(`<path d="M${cx-118} 348 Q${cx-80} 326 ${cx-30} 324 L${cx-38} 470 L${cx-60} 610 L${cx-100} 610 Q${cx-104} 470 ${cx-118} 348Z" fill="url(#jk)" stroke="${L}" stroke-width="5"/>`);
+add(`<path d="M${cx+118} 348 Q${cx+80} 326 ${cx+30} 324 L${cx+38} 470 L${cx+60} 610 L${cx+100} 610 Q${cx+104} 470 ${cx+118} 348Z" fill="url(#jk)" stroke="${L}" stroke-width="5"/>`);
+add(`<path d="M${cx-30} 324 L${cx-58} 400 L${cx-38} 470 M${cx+30} 324 L${cx+58} 400 L${cx+38} 470" fill="none" stroke="${L}" stroke-width="4"/>`);
+add(`<path d="M${cx+52} 420 L${cx+92} 420" stroke="${L}" stroke-width="3"/>`);
+// sunglasses hooked VERTICALLY into the jacket breast pocket (left chest = viewer right)
+add(`<g transform="translate(${cx+72} 398)"><path d="M-3 0 L-3 -14 Q0 -20 3 -14 L3 0" fill="none" stroke="${L}" stroke-width="3"/><ellipse cx="0" cy="-30" rx="10" ry="15" fill="#2c3346" stroke="${L}" stroke-width="3"/><ellipse cx="0" cy="2" rx="0" ry="0"/><rect x="-3" y="-16" width="6" height="6" fill="#2c3346" stroke="${L}" stroke-width="2"/><ellipse cx="0" cy="34" rx="0" ry="0"/></g>`);
+add(`<g transform="translate(${cx+72} 420)"><ellipse cx="0" cy="-40" rx="10" ry="15" fill="#2c3346" stroke="${L}" stroke-width="3"/><ellipse cx="-3" cy="-46" rx="3" ry="5" fill="#fff" opacity=".5"/><path d="M0 -25 L0 -18" stroke="${L}" stroke-width="3"/><ellipse cx="0" cy="-4" rx="10" ry="14" fill="#2c3346" stroke="${L}" stroke-width="3"/><ellipse cx="-3" cy="-9" rx="3" ry="5" fill="#fff" opacity=".5"/><path d="M-22 0 L22 0" stroke="${L}" stroke-width="4"/></g>`);
+// front arm (viewer right) raised, open palm
+limb([[cx+112,350],[cx+170,450],[cx+225,360]],42,'url(#jk)');
+hand(cx+232,346,20,1.0,0);
+add(head(cx,195,1,'smile'));
+// mouth row
+[[220,'smile','ساكت'],[400,'talk','يتكلم'],[580,'laugh','يضحك']].forEach(([x,m,t])=>{add(head(x,730,.6,m));add(`<text x="${x}" y="880" text-anchor="middle" font-size="26" fill="#fff" font-family="sans-serif">${t}</text>`)});
+</script></body></html>
