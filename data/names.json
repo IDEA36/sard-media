@@ -48,6 +48,14 @@
    "ep24",
    "2026-12-09",
    "q2LrYgJJm4Q"
+  ],
+  [
+   "احمد",
+   "@AhmedAlhusona",
+   "UgxC9538xjYY4Y2iUgB4AaABAg",
+   "ep26",
+   "2026-12-11",
+   "rKV28-H-KIw"
   ]
  ],
  "real": [
@@ -1145,6 +1153,19 @@
     "@ashrafghoniemcuriosman3374"
    ],
    "drawSeed": 1796809810
+  },
+  "2026-12-11": {
+   "quizVideo": "NiNpTpRzuds",
+   "answer": "الربع الخالي",
+   "board": [
+    "سفانة",
+    "عبدالعزيز",
+    "محمد",
+    "نايف",
+    "عبدالملك"
+   ],
+   "boardFrom": "EGFivULtOnY",
+   "drawSeed": 1796983364
   }
  },
  "longVideos": {
@@ -1155,6 +1176,21 @@
    "clipShort": "oXiiVcOgBls",
    "src": "long/long3_src",
    "published": "2026-12-10T10:16Z",
+   "ctrCheck": null
+  },
+  "2026-12-11": {
+   "id": "gWIvO3UGKjE",
+   "title": "ماذا لو صرت أسرع إنسان في العالم؟!",
+   "thumb": "أسرع من الكل!",
+   "clipShort": null,
+   "clipDraft": {
+    "postId": "4edb2896-a74e-4bbd-9a09-b3b8765147e7",
+    "revision": "3a6d73ab",
+    "publishAt": "2026-12-12T09:00Z",
+    "note": "upload limit hit; next run: vidiq_social_post_publish this draft after 08:00Z"
+   },
+   "src": "long/long4_src",
+   "published": "2026-12-11T11:0xZ",
    "ctrCheck": null
   }
  }
