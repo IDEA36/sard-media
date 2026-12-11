@@ -1176,7 +1176,14 @@
    "clipShort": "oXiiVcOgBls",
    "src": "long/long3_src",
    "published": "2026-12-10T10:16Z",
-   "ctrCheck": null
+   "ctrCheck": {
+    "at": "2026-12-11T10:20Z",
+    "impressions": 4400,
+    "ctr": "1.7%",
+    "views": 112,
+    "avgView": "0:39",
+    "action": "title change to «ماذا لو وقّفت الوقت بطقّة إصبع؟! ⏸️» attempted in Studio but Save stayed disabled — NOT applied; next run retry once (title or thumbnail)"
+   }
   },
   "2026-12-11": {
    "id": "gWIvO3UGKjE",
@@ -1190,7 +1197,7 @@
     "note": "upload limit hit; next run: vidiq_social_post_publish this draft after 08:00Z"
    },
    "src": "long/long4_src",
-   "published": "2026-12-11T11:0xZ",
+   "published": "2026-12-11T10:05Z",
    "ctrCheck": null
   }
  }
