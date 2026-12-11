@@ -88,6 +88,18 @@ The FIRST 2 seconds must give a COMMAND with a REWARD (never ask "write your opi
 - Alternate A/B every day. Even day-of-month (Riyadh) = A, odd = B.
 - ElevenLabs budget: generate long narration in chunks (~1,200 chars each) so a mistake only costs one chunk; stop and ntfy the owner if credits < chunk size.
 
+## 🛠️ OWNER FEEDBACK on long5 (2026-12-11) — MUST apply to every long video
+1. ONE fixed clean background: WHITE (or very light grey) for the whole video. No pink/green/yellow/sky backgrounds. Variety comes from MOTION, not colours. Section transitions = one accent colour that matches the palette, smooth and premium (wipe/zoom), not random colours.
+2. NO "teacher next to a box" layout. Each item takes the FULL SCREEN: the number appears, zooms in, and we "enter the world" of that item. سرّود moves around: half-body bottom corner in one shot, full body in another, INSIDE the scene in another (e.g. standing in the wedding hall), then returns.
+3. Scenes must look more REAL and rich (e.g. a wedding = a luxurious hall with chandeliers, guests, stage) — in our cartoon line style, middle ground between realistic and simple (like Bendia).
+4. NO emoji glyphs (they look cheap). Draw every face/object yourself in the same style.
+5. Numbers in SAUDI DIALECT in the voice script: ثلطعش، أربعطعش، خمسطعش، إحدعش، اثنعش… never فصحى «ثلاثة عشر». Write numbers as words in the script.
+6. Face animation: mouth not a repeating loop — vary mouth shapes by the actual sound (open/closed/wide/round), pauses = mouth closed, expressions (surprised, smiling, thinking) follow the meaning of the sentence; blinking irregular.
+7. Hands: always gently moving while explaining (no frozen raised hand); fewer big gestures, more continuous small natural motion; count with fingers when counting.
+8. Round thumbnail-icons/illustrations must be CLEAR and complete (not cropped).
+9. Each episode: same idea/format, but its own look (different accent colour, scene designs) — not a carbon copy.
+10. Own review notes (Claude): hook frame at 0:15 was a dull dark tint — keep the hook bright and full-screen; the subscribe button text was covered by the cursor; end screen needs a clear designed layout (next video + subscribe) on the white theme.
+
 ## ⭐ PLAN v6 (owner, 2026-12-11) — overrides PLAN v4/v5 for long videos
 - 2026-12-12 DAILY RUN: owner order = make NOTHING new (no voice). Only publish the pending clip draft from data/names.json longVideos['2026-12-11'].clipDraft after 08:00Z, then stop. The 10-min special video is made separately.
 - 2026-12-12 also: the 10-min special «شرح كل خدعة يسويها مخك عليك كل يوم» (videos/sard_long5_brain_tricks.mp4) was sent to the owner to upload himself. After 08:10Z check the channel (vidiq_user_videos / Studio): if it is NOT there, publish the fallback draft longVideos['2026-12-12'].fallbackDraft (vidiq_social_post_publish); if it IS there, leave the draft unpublished. Remove the mp4 from GitHub only after it is live on YouTube.
