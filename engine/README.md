@@ -82,6 +82,12 @@ The FIRST 2 seconds must give a COMMAND with a REWARD (never ask "write your opi
 - No money/Robux/gift giveaways (YouTube contest rules + minors). Rewards = name/feature on screen only.
 - Never mark videos "made for kids" (comments would be disabled). Content stays family-friendly for all ages.
 
+## 📆 SCHEDULE v7 (owner, 2026-12-11) — overrides earlier schedules
+- Day A (long day): 1 long video (~10 min, PLAN v6 Bendia-style with سرّود) + 1 promo Short cut from it (link to the long video). NO حيل البقالة that day.
+- Day B (next day): 1 «حيل البقالة» Short (SERIES FORMAT v2, centered draw). No long video.
+- Alternate A/B every day. Even day-of-month (Riyadh) = A, odd = B.
+- ElevenLabs budget: generate long narration in chunks (~1,200 chars each) so a mistake only costs one chunk; stop and ntfy the owner if credits < chunk size.
+
 ## ⭐ PLAN v6 (owner, 2026-12-11) — overrides PLAN v4/v5 for long videos
 - 2026-12-12 DAILY RUN: owner order = make NOTHING new (no voice). Only publish the pending clip draft from data/names.json longVideos['2026-12-11'].clipDraft after 08:00Z, then stop. The 10-min special video is made separately.
 - OUR CHARACTER «سرّود» (approved): brand/sarood_character.html + brand/sarood_final.png — slim, tall, tailored navy blazer over black tee, dark pants, white sneakers, glossy SILVER round head, big white eyes, curly dark hair, sunglasses hooked vertically in the blazer breast pocket, white cartoon hands with fingers (normal size). Mouth shapes: smile / talk / laugh — switch with the voice (lip-sync by audio loudness). Arms built as shoulder→elbow→wrist joints so they can move; fingers can count (show 1, 2, 3… when the script counts).
