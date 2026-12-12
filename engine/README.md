@@ -224,3 +224,8 @@ Before producing anything, read office/state. If it has `dailyDone` equal to tod
 7. Mix:
    ffmpeg -i voice.wav -i music.wav -i sfx.wav -filter_complex "[1]volume=0.6[mu];[0]asplit[v][sc];[mu][sc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[m];[2]volume=0.85[s];[v][m][s]amix=inputs=3:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100" -ac 2 mix.wav
    then mux with vid.mp4 (-c:v copy, aac) → sard_epN_<slug>.mp4.
+
+## 🎬 long6 (2026-12-12 evening) — DONE, do not remake
+- «شرح كل شي يصير لجسمك وأنت نايم» JTj2gMzPlm0, public 2026-12-12 18:30Z; promo short zSWOn1qCJpQ (jerk item, 9:16) public 19:00Z. vidIQ 3/3 uploads used today.
+- Engine for all future long videos: long/long6_src (white base, full-screen scenes, سرّود side/in/off modes, mood per sentence from voice tags, endscreen zones kept + like/sub row).
+- Voice was Google AI Studio (Daro) for THIS episode only — owner has NOT adopted it as the channel voice. Ask before using again.
