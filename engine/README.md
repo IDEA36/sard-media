@@ -243,3 +243,4 @@ Before producing anything, read office/state. If it has `dailyDone` equal to tod
 - Cards show a body/journey mini-map when the topic allows.
 - THUMBNAILS: different template every episode (Bendia: tile grid / ranked columns / one big object + 2–3 words / A→B arrow). Max 3–4 words, one word red.
 - Engine for long videos: long/long7_src (items7.js/main7.js). long7 = «شرح كل شي يصير لجسمك لما تاكل».
+- 2026-12-14 DONE: baqala 11 DXl4MwgF8_A (winner ليان, public 13:00Z), long7 ZTUz0lG3dzs (public 17:00Z), promo OUgsJY_28tw (17:30Z). vidIQ 3/3 used. Next baqala = الحلقة ١٢ (names from DXl4MwgF8_A comments).
