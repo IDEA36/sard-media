@@ -246,3 +246,18 @@ Before producing anything, read office/state. If it has `dailyDone` equal to tod
 - 2026-12-14 DONE: baqala 11 DXl4MwgF8_A (winner ليان, public 13:00Z), long7 ZTUz0lG3dzs (public 17:00Z), promo OUgsJY_28tw (17:30Z). vidIQ 3/3 used. Next baqala = الحلقة ١٢ (names from DXl4MwgF8_A comments).
 - THUMBNAIL v3 (owner 2026-12-14, LOVED IT): background picture made with Canva generate-image (semi-realistic, rich, glossy objects like Bendia; no text, no people), then our own Arabic text on top: yellow pill title with black + one red word, and a diagonal red corner ribbon (e.g. «١٥ سر!») bottom-right. Grab the 1600px image from the canva.com/M/<id> page (built-in browser, signed in) → OffscreenCanvas JPEG → pull. Upload to Studio via #file-loader + DataTransfer in page JS (vidIQ credits = 0). Drawn-by-code thumbnails were rejected.
 - Studio: vidIQ uploads leave «made for kids» unanswered → in Studio set VIDEO_MADE_FOR_KIDS_NOT_MFK before changing visibility.
+
+## 🧭 OWNER FEEDBACK 2026-12-14 (evening) — apply from the NEXT episode
+VOICE (not approved yet; tomorrow's episode is the test):
+- Laughs far too often and too long → max 1–2 short laughs per 10 min, NO <laugh>/[laughing] tags otherwise; never in shorts except one tiny chuckle.
+- Too deep/heavy ("gang boss") → lighter, younger, friendly, kid-appeal, light humour but no silly jokes. Try a medium / medium-high pitch male voice (test Enzo "crisp, eager", Zeno "medium-high", Gero "clear, friendly") with style: "friendly young Saudi big-brother talking to 10–15 year olds, light and warm, energetic but not shouting, smiling, Najdi dialect". Drop atempo/heavy compression that thickens the voice; keep loudnorm only.
+THUMBNAIL = most important thing:
+- Canva-generated realistic picture + our Arabic text; must look tidy: NO grey/white seams or tilted background panels — the background must fill the full frame edge to edge (generate full-bleed, or fill with the image's own colour), everything framed and aligned.
+- Curiosity / slightly scary-mysterious hooks that make kids ask "what is this story?!" (no horror/gore).
+FORMAT VARIETY (viewer must NOT predict the episode):
+- Stop doing "15 things about X" every time. Rotate formats: real stories (e.g. a famous case told as a story), "12 problems you ignore", rankings/levels, A→B evolution, "what if", mysteries, comparisons, one-topic deep dive. Change the whole structure, not just the topic. Study Bendia's catalogue for variety.
+- Avoid religious rulings (fatwa topics) — tell stories/facts, not "حكم".
+VISUALS / MOTION:
+- Hand-drawn props look fake (brain = chewing gum, lungs = bananas, throat "door" unclear). Use REAL-looking images: generate key scene pictures with Canva generate-image (semi-realistic, consistent style) and animate them (zoom/pan/parallax, arrows, highlights); keep code drawing for UI, text, سرّود.
+- Processes (chewing, swallowing, epiglottis) must look like reality: anatomical cutaways that are clear.
+- Opening hook was good; keep strong openings.
