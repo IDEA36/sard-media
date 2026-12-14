@@ -229,3 +229,17 @@ Before producing anything, read office/state. If it has `dailyDone` equal to tod
 - «شرح كل شي يصير لجسمك وأنت نايم» JTj2gMzPlm0, public 2026-12-12 18:30Z; promo short zSWOn1qCJpQ (jerk item, 9:16) public 19:00Z. vidIQ 3/3 uploads used today.
 - Engine for all future long videos: long/long6_src (white base, full-screen scenes, سرّود side/in/off modes, mood per sentence from voice tags, endscreen zones kept + like/sub row).
 - Voice was Google AI Studio (Daro) for THIS episode only — owner has NOT adopted it as the channel voice. Ask before using again.
+
+## 🎙️ VOICE v2 — Google AI Studio (owner 2026-12-14: adopted, NO ElevenLabs subscription)
+- aistudio.google.com/generate-speech (signed in hheemmoozaid@gmail.com, built-in browser). Model Gemini 3.8 Flash TTS. Voice = **Mako** (masculine, "Energetic and colorful"). Style (block "Style" box): "Charismatic young Saudi YouTuber from Riyadh, pure Najdi Saudi dialect (never fusha). HIGH energy hype storyteller: fast lively pace, big dramatic swings, loud excited peaks, sudden whispers, real anger, real sadness, explosive laughs, punchy emphasis on key words, smiling voice. Never flat, never calm narrator."
+- Script tags: emotions in [brackets] ([excited] [whispers] [sad] [angry] [laughing] [curious] [surprised] [calm] [happy]); sounds in <angle> from the Expression list (<laugh> <gasp> <sigh> <shout> <cough> <yawn> <cheer> <short pause> <long pause>).
+- Capture: window.__job(text) in the page (fills textarea, clicks Run, waits, re-encodes data:audio/wav to opus via MediaRecorder in real time) → read window.__b → scr/pullm.py masters it (atempo 1.06, presence EQ, compressor, loudnorm). Free tier ≈ 10+ requests/day; a 10-min episode = 7 chunks of ~1,200 chars.
+- Voice Design / Replication are paid → not used.
+
+## 🎨 LAYOUT RULES v2 (owner 2026-12-14 — overlapping text = unacceptable)
+- ONE text layer at a time: the yellow KW pill at the bottom carries the message; scenes have NO big captions (only short labels inside objects). Speech bubbles only in the upper-middle, never under the chapter tag.
+- Chapter tag = compact pill TOP-RIGHT. Scene focal content stays in local x 60–860 (left ¾); سرّود only at the RIGHT (half body) or off — never between scene characters, never small on the left.
+- People stand BEHIND tables (draw person, then table, then food) — never on plates.
+- Cards show a body/journey mini-map when the topic allows.
+- THUMBNAILS: different template every episode (Bendia: tile grid / ranked columns / one big object + 2–3 words / A→B arrow). Max 3–4 words, one word red.
+- Engine for long videos: long/long7_src (items7.js/main7.js). long7 = «شرح كل شي يصير لجسمك لما تاكل».
