@@ -261,3 +261,8 @@ VISUALS / MOTION:
 - Hand-drawn props look fake (brain = chewing gum, lungs = bananas, throat "door" unclear). Use REAL-looking images: generate key scene pictures with Canva generate-image (semi-realistic, consistent style) and animate them (zoom/pan/parallax, arrows, highlights); keep code drawing for UI, text, سرّود.
 - Processes (chewing, swallowing, epiglottis) must look like reality: anatomical cutaways that are clear.
 - Opening hook was good; keep strong openings.
+
+## 🗓️ 2026-12-15 run notes
+- DONE: long8 «ماذا لو صحيت وأنت بحجم نملة؟!» oSqtHY8907g (4:26, engine long/long8_src: Canva photos + Ken-Burns + tiny سرّود inside the scene + side mode for facts), baqala 12 M3h3XZ8OFg0 (winner غدي @غديالعون), quiz pNj2sssvQjs (answer السروات, public 13:00Z). Clip short = vidIQ draft 327eea4d… → publish after 2026-12-16T08:00Z (see names.json longVideos['2026-12-15'].clipShort). Next baqala = الحلقة ١٣.
+- Canva: generate-image works only ~4 times/run (AI credits), create-design = no credits. Full-res grab: put media ids as page backgrounds of scratch design DAHdyWFaF0U (edit-design-v2 set_background), open its edit URL in the built-in browser, grab the 1599px images from the editor DOM (OffscreenCanvas→JPEG→base64, ≤250k chars per JS result).
+- AI Studio TTS capture: the finished wav appears as <audio src=data:…> only after playback ends; re-encode in page with MediaRecorder (opus 96k) and pull in 250k-char slices. Voice used today: Zeno + friendly big-brother style (owner to judge).

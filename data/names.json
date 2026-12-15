@@ -64,6 +64,14 @@
    "ep28-baqala11",
    "2026-12-14",
    "pending"
+  ],
+  [
+   "غدي",
+   "@غديالعون",
+   "",
+   "ep30",
+   "2026-12-15",
+   "M3h3XZ8OFg0"
   ]
  ],
  "real": [
@@ -1081,6 +1089,51 @@
    "ديم",
    "@Deem4432m",
    "UgxH15jBXAygtYsKEBh4AaABAg"
+  ],
+  [
+   "رافي",
+   "@رافيالهندي",
+   ""
+  ],
+  [
+   "حبيبة",
+   "@TolayWrea",
+   ""
+  ],
+  [
+   "غدي",
+   "@غديالعون",
+   ""
+  ],
+  [
+   "مرتضى",
+   "@BshsyBh",
+   ""
+  ],
+  [
+   "سلمى",
+   "@سلمىالجعمل",
+   ""
+  ],
+  [
+   "إيلاء",
+   "@ايلياءيحيى-ص6غ",
+   ""
+  ],
+  [
+   "غلا",
+   "@عودهسليمانالبلوي",
+   ""
+  ],
+  [
+   "إيلاف",
+   "@EilafAB",
+   ""
+  ],
+  [
+   "مزون",
+   "@MHa-g8x8o",
+   ""
   ]
  ],
  "texts": {
@@ -1174,6 +1227,12 @@
    ],
    "boardFrom": "EGFivULtOnY",
    "drawSeed": 1796983364
+  },
+  "2026-12-15": {
+   "quizVideo": "pNj2sssvQjs",
+   "answer": "جبال السروات",
+   "board": [],
+   "boardFrom": "NiNpTpRzuds (no comments found in Studio)"
   }
  },
  "longVideos": {
@@ -1243,6 +1302,27 @@
    "voice": "Google Mako",
    "promoShort": "OUgsJY_28tw",
    "baqala11": "DXl4MwgF8_A"
+  },
+  "2026-12-15": {
+   "id": "oSqtHY8907g",
+   "title": "ماذا لو صحيت وأنت بحجم نملة؟! 🐜",
+   "duration": "4:26",
+   "src": "long/long8_src",
+   "thumb": "صرت نملة! + ribbon شافتني! (Canva bg cat eye)",
+   "voice": "Google AI Studio Zeno (owner test of lighter voice)",
+   "published": "2026-12-15 ~10:45Z public",
+   "audienceNotSet": "made-for-kids still unanswered in Studio (Save blocked by permission guard) — owner should set 'not made for kids'",
+   "clipShort": {
+    "status": "draft — vidIQ 3/3 used today; PUBLISH after 2026-12-16T08:00Z",
+    "postId": "327eea4d-4cd8-46a2-97e9-d47e48f69515",
+    "revision": "f448e12b",
+    "publicationId": "c8960049-4bea-4e8a-b337-9d3f735a9afc",
+    "publishAt": "2026-12-16T08:30:00Z",
+    "uploadId": "a936e511-3105-4023-9364-9b9ef5627e2d"
+   },
+   "baqala12": "M3h3XZ8OFg0",
+   "quiz": "pNj2sssvQjs (public at 13:00Z)",
+   "ctrCheck": "ZTUz0lG3dzs not yet 24h at run time (published 12-14 17:00Z) — check next run"
   }
  }
 }
