@@ -1,0 +1,23 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:AX;src:url(fonts/Almarai-ExtraBold.ttf)}html,body{margin:0}</style></head><body>
+<canvas id="c" width="1920" height="1080"></canvas><div style="font-family:AX;position:absolute;opacity:0">ا</div>
+<img id="i" src="img/cat.jpg" style="display:none">
+<script src="base.js"></script><script>
+function draw(){C=document.getElementById('c');X=C.getContext('2d');const im=document.getElementById('i');
+ // crop: cat eye+paw upper right, carpet bottom
+ const z=1.25,sw=1599/z,sh=903/z,sx=1599*.6-sw/2,sy=0;X.drawImage(im,Math.max(0,Math.min(1599-sw,sx)),sy,sw,sh,0,0,1920,1080);
+ // boost saturation/contrast
+ X.globalCompositeOperation='overlay';X.fillStyle='rgba(255,170,60,.18)';X.fillRect(0,0,1920,1080);X.globalCompositeOperation='source-over';
+ const g=X.createRadialGradient(560,640,100,560,640,1100);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,0,0,.45)');X.fillStyle=g;X.fillRect(0,0,1920,1080);
+ // hero glow + tiny sarood on carpet
+ X.fillStyle=rg(560,760,330,[[0,'rgba(255,235,170,.7)'],[1,'rgba(255,235,170,0)']]);X.fillRect(0,0,1920,1080);
+ sarood(560,930,.42,{m:'o',open:1,blink:false,lx:0,ly:0,brow:12,back:POSE.open2.back,front:POSE.open2.front,tilt:0,bob:0,htilt:-6});
+ // arrow from eye to hero? keep clean. Title pill top-left
+ X.direction='rtl';const t1='صرت ',t2='نملة!';X.font='170px AX';const w1=X.measureText(t1).width,w2=X.measureText(t2).width;const W0=w1+w2+110;
+ const x0=60,y0=50;X.shadowColor='rgba(0,0,0,.5)';X.shadowBlur=30;box(x0,y0,W0,230,60,'#fde047',0);X.shadowBlur=0;box(x0,y0,W0,230,60,null,10,'#111');
+ X.textBaseline='middle';X.textAlign='right';X.fillStyle='#111';X.fillText(t1,x0+W0-55,y0+122);X.fillStyle='#dc2626';X.fillText(t2,x0+W0-55-w1,y0+122);
+ // red corner ribbon bottom-right
+ X.save();X.translate(1920,1080);X.rotate(-Math.PI/4);X.fillStyle='#dc2626';X.shadowColor='rgba(0,0,0,.5)';X.shadowBlur=20;X.fillRect(-700,-400,1400,170);X.shadowBlur=0;X.fillStyle='#fff';X.fillRect(-700,-400,1400,8);X.fillRect(-700,-238,1400,8);
+ X.fillStyle='#fff';X.font='86px AX';X.textAlign='center';X.fillText('شافتني!',0,-312);X.restore();
+}
+</script></body></html>
