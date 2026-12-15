@@ -281,3 +281,13 @@ VOICE: test a different voice each day until the owner approves one. Must be: cl
 THUMBNAILS: compare with reference channels; bright, full-bleed, curiosity, clean framing.
 GOAL: at least one long video ≥ 1,000 views.
 REFERENCE VIDEOS (study camera/editing): _RZacypQOxE, GAybZ7Ph4TU, 6EGqV6Jr7iA — see engine/STYLE_GUIDE_v3.md (analysis) once written.
+
+## 📌 EDITORIAL PLAN (owner 2026-12-15: «أنت اختار كل شيء… اللي يضرب معانا»)
+- Follow engine/STYLE_GUIDE_v3.md for EVERY long video (pacing 14–17 shots/min, 22+ in minute one, camera always moving, impact every 8–12 s, warm saturated lighting, depth from split Canva layers, almost no on-screen text).
+- Order of long episodes (verify every fact against the guide's sources before voicing):
+  1. 2026-12-16 «نيزك وبار — حجر نزل من السما!» (real Saudi story, mysterious, no real-person likeness issues).
+  2. «البئر رقم ٧» (1938, Dammam No.7).
+  3. a «ماذا لو» second-person story in Sardo style (warm family, escalating stakes).
+  4. «السعودية ٢ – الأرجنتين ١» — NO drawn/generated likeness of real players; show crowd, ball, scoreboard, fans, stadium.
+  then rotate: real story → comparison → ماذا لو → real story…
+- Live progress for the owner: at each stage (script ready, voice done, render done, uploaded) send a short ntfy (topic sard-ibrahim-5pm) so he can follow the "company" live.
