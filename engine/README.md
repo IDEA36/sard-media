@@ -272,3 +272,12 @@ VISUALS / MOTION:
 - Every long video: script ≥ 6,500 clean chars (no tags) → 7 voice chunks → final 9–11 min. Check `len(clean text)` BEFORE any voice generation; if < 6,500, keep writing.
 - Canva images are limited (~4/run): reuse each image across several beats (different crops/zooms, highlights, arrows) and fill the rest with code scenes + سرّود — never shorten the script to fit the images.
 - If the run can't reach 9 min (quota/time), DO NOT publish a short "long" video: publish the shorts, save the long as a draft for the next run, and notify the owner via ntfy.
+
+## 🎬 OWNER DIRECTION 2026-12-15 (MANDATORY from 2026-12-16) — "cinematic real stories"
+CONTENT: channel = stories & curiosities told like real life. Rotate: (1) REAL true stories, especially Saudi (historical events, a real Saudi person/soldier/pilot/captain incident that was published in news) — fact-checked with sources; (2) comparisons; (3) "ماذا لو"; (4) curiosities lists only sometimes. Never predictable. NOT gloomy, NOT dark backgrounds, NOT boring premises (e.g. "run from the cat" = rejected). Warm, close to kids' hearts, fun, surprising.
+LENGTH: 9–11 min (up to 15). Never shorter.
+VISUALS: everything moves — background AND foreground: constant camera motion (push-in, pull-out, pan from top/side, whip transitions, punch-zoom on the strong moment: something breaks/falls/explodes), small kinetic details kids love (a clock shatters, glass cracks, paper flies), infographic overlays, maps, numbers. Cinematic, like real footage. NOT "one still picture + سرّود talking in the middle".
+VOICE: test a different voice each day until the owner approves one. Must be: close to kids, warm, a bit fast, energetic, natural like a real person talking (not a radio announcer, not slow, not one flat rhythm, not "fakhm"). ZERO English words anywhere in the script (no English terms, no brand names in English, no "REM", no "OK"); write numbers/terms in Arabic. Check pronunciation glitches (e.g. extra letters like «أفكارس»).
+THUMBNAILS: compare with reference channels; bright, full-bleed, curiosity, clean framing.
+GOAL: at least one long video ≥ 1,000 views.
+REFERENCE VIDEOS (study camera/editing): _RZacypQOxE, GAybZ7Ph4TU, 6EGqV6Jr7iA — see engine/STYLE_GUIDE_v3.md (analysis) once written.
