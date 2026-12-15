@@ -266,3 +266,9 @@ VISUALS / MOTION:
 - DONE: long8 «ماذا لو صحيت وأنت بحجم نملة؟!» oSqtHY8907g (4:26, engine long/long8_src: Canva photos + Ken-Burns + tiny سرّود inside the scene + side mode for facts), baqala 12 M3h3XZ8OFg0 (winner غدي @غديالعون), quiz pNj2sssvQjs (answer السروات, public 13:00Z). Clip short = vidIQ draft 327eea4d… → publish after 2026-12-16T08:00Z (see names.json longVideos['2026-12-15'].clipShort). Next baqala = الحلقة ١٣.
 - Canva: generate-image works only ~4 times/run (AI credits), create-design = no credits. Full-res grab: put media ids as page backgrounds of scratch design DAHdyWFaF0U (edit-design-v2 set_background), open its edit URL in the built-in browser, grab the 1599px images from the editor DOM (OffscreenCanvas→JPEG→base64, ≤250k chars per JS result).
 - AI Studio TTS capture: the finished wav appears as <audio src=data:…> only after playback ends; re-encode in page with MediaRecorder (opus 96k) and pull in 250k-char slices. Voice used today: Zeno + friendly big-brother style (owner to judge).
+
+## ⛔ HARD RULE — LONG VIDEO LENGTH (owner 2026-12-15: «ليه الطويل 4 دقايق بس؟»)
+- long8 came out 4:26 because the run wrote only ~2,300 chars (3 voice chunks). NEVER again.
+- Every long video: script ≥ 6,500 clean chars (no tags) → 7 voice chunks → final 9–11 min. Check `len(clean text)` BEFORE any voice generation; if < 6,500, keep writing.
+- Canva images are limited (~4/run): reuse each image across several beats (different crops/zooms, highlights, arrows) and fill the rest with code scenes + سرّود — never shorten the script to fit the images.
+- If the run can't reach 9 min (quota/time), DO NOT publish a short "long" video: publish the shorts, save the long as a draft for the next run, and notify the owner via ntfy.
