@@ -47,7 +47,7 @@ function camFor(sh,bi,t){const k=eio(bi.bp);let cx=lerp(sh[1][0],sh[2][0],k),cy=
   // handheld drift
   cx+=sin(t*.9)*.004+sin(t*2.3)*.002;cy+=cos(t*.7)*.004;
   return [cx,cy,z]}
-function drawPhoto(key,cam){const [iw,ih]=IMD[key];const cover=max(W/iw,H/ih);const s=cover*max(1,cam[2]);const vw=W/s,vh=H/s;let sx=cam[0]*iw-vw/2,sy=cam[1]*ih-vh/2;sx=cl(sx,0,iw-vw);sy=cl(sy,0,ih-vh);CAM={sx,sy,s,iw,ih};X.drawImage(IM[key],sx,sy,vw,vh,0,0,W,H)}
+function drawPhoto(key,cam){if(key==='ironmet'){cam=[.58+(cam[0]-.5)*.3,.8+(cam[1]-.5)*.25,cam[2]]}const [iw,ih]=IMD[key];const cover=max(W/iw,H/ih);const s=cover*max(1,cam[2]);const vw=W/s,vh=H/s;let sx=cam[0]*iw-vw/2,sy=cam[1]*ih-vh/2;sx=cl(sx,0,iw-vw);sy=cl(sy,0,ih-vh);CAM={sx,sy,s,iw,ih};X.drawImage(IM[key],sx,sy,vw,vh,0,0,W,H)}
 function toScr(ix,iy){return [(ix*CAM.iw-CAM.sx)*CAM.s,(iy*CAM.ih-CAM.sy)*CAM.s]}
 function drawCard(key,cam,t,bi){X.drawImage(BLUR[key],-20,-20,W+40,H+40);S();X.fillStyle='rgba(20,10,0,.25)';X.fillRect(0,0,W,H);RS();
   const [iw,ih]=IMD[key];const fit=min(1240/iw,780/ih)*cam[2];const w=iw*fit,h=ih*fit;const rot=(R(key.length)-.5)*.05+sin(t*.6)*.004;
