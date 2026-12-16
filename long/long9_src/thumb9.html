@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:AX;src:url(fonts/Almarai-ExtraBold.ttf)}body{margin:0}</style></head><body>
+<canvas id="c" width="1280" height="720"></canvas><img id="d" src="img/dunes1.jpg" style="display:none"><div style="font-family:AX;position:absolute;opacity:0">ا</div>
+<script>
+function draw(){const C=document.getElementById('c'),X=C.getContext('2d'),W=1280,H=720,im=document.getElementById('d');
+const s=W/1920*1.12;X.drawImage(im,0,-260,1920*s,1440*s);
+// warm grade
+X.globalCompositeOperation='soft-light';X.fillStyle='rgba(255,150,60,.45)';X.fillRect(0,0,W,H);X.globalCompositeOperation='source-over';
+// sky darken top a bit for contrast
+let g=X.createLinearGradient(0,0,0,H*.5);g.addColorStop(0,'rgba(40,20,60,.55)');g.addColorStop(1,'rgba(40,20,60,0)');X.fillStyle=g;X.fillRect(0,0,W,H*.5);
+// fireball
+const hx=560,hy=300,tx=hx+620,ty=hy-420;X.globalCompositeOperation='lighter';
+g=X.createLinearGradient(tx,ty,hx,hy);g.addColorStop(0,'rgba(255,110,20,0)');g.addColorStop(.65,'rgba(255,160,50,.8)');g.addColorStop(1,'rgba(255,250,220,1)');
+const ang=Math.atan2(ty-hy,tx-hx),L=Math.hypot(tx-hx,ty-hy);
+function tail(wd,blur,a){X.save();X.filter=blur?`blur(${blur}px)`:'none';X.globalAlpha=a;X.translate(hx,hy);X.rotate(ang);const q=X.createLinearGradient(0,0,L,0);q.addColorStop(0,'rgba(255,250,225,1)');q.addColorStop(.25,'rgba(255,190,80,.9)');q.addColorStop(1,'rgba(255,90,20,0)');X.fillStyle=q;X.beginPath();X.moveTo(0,-wd);X.quadraticCurveTo(L*.3,-wd*.6,L,0);X.quadraticCurveTo(L*.3,wd*.6,0,wd);X.arc(0,0,wd,Math.PI/2,-Math.PI/2);X.fill();X.restore()}
+tail(110,30,.7);tail(55,8,.9);tail(24,0,1);
+for(const [r,c] of [[380,'rgba(255,140,40,.5)'],[160,'rgba(255,210,120,.7)'],[50,'rgba(255,255,255,1)']]){const q=X.createRadialGradient(hx,hy,0,hx,hy,r);q.addColorStop(0,c);q.addColorStop(1,'rgba(0,0,0,0)');X.fillStyle=q;X.fillRect(hx-r,hy-r,2*r,2*r)}
+for(let i=0;i<30;i++){const k=Math.random();X.globalAlpha=1-k;X.fillStyle='#ffc46b';X.beginPath();X.arc(hx+(tx-hx)*k*.8+(Math.random()-.5)*80,hy+(ty-hy)*k*.8+(Math.random()-.5)*80,3+Math.random()*6,0,7);X.fill()}
+X.globalAlpha=1;X.globalCompositeOperation='source-over';
+// vignette
+g=X.createRadialGradient(W/2,H/2,H*.35,W/2,H/2,H);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(30,10,0,.45)');X.fillStyle=g;X.fillRect(0,0,W,H);
+// title pill
+X.direction='rtl';X.textAlign='center';X.textBaseline='middle';X.font='112px AX';
+const p1='حجر نزل من ',p2='السما!';const w1=X.measureText(p1).width,w2=X.measureText(p2).width,tw=w1+w2;
+const px=W/2,py=585,pw=tw+90,ph=170;X.shadowColor='rgba(0,0,0,.5)';X.shadowBlur=30;X.fillStyle='#FFD23F';X.beginPath();X.roundRect(px-pw/2,py-ph/2,pw,ph,40);X.fill();X.shadowBlur=0;X.lineWidth=8;X.strokeStyle='#14161a';X.stroke();
+X.textAlign='right';X.fillStyle='#14161a';X.fillText(p1,px+tw/2,py+8);X.fillStyle='#e11d1d';X.fillText(p2,px+tw/2-w1,py+8);
+// corner ribbon (top-left)
+X.save();X.translate(0,0);X.rotate(-Math.PI/4);X.fillStyle='#e11d1d';X.shadowColor='rgba(0,0,0,.45)';X.shadowBlur=16;X.fillRect(-260,150,520,76);X.shadowBlur=0;X.fillStyle='#fff';X.font='42px AX';X.textAlign='center';X.fillText('قصة حقيقية',0,190);X.restore();
+return C.toDataURL('image/jpeg',.92).split(',')[1]}
+</script></body></html>
