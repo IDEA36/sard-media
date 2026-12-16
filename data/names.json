@@ -1313,16 +1313,18 @@
    "published": "2026-12-15 ~10:45Z public",
    "audienceNotSet": "made-for-kids still unanswered in Studio (Save blocked by permission guard) — owner should set 'not made for kids'",
    "clipShort": {
-    "status": "draft — vidIQ 3/3 used today; PUBLISH after 2026-12-16T08:00Z",
+    "status": "published 2026-12-16 ~14:40Z (publishAt had passed, sent now)",
     "postId": "327eea4d-4cd8-46a2-97e9-d47e48f69515",
     "revision": "f448e12b",
     "publicationId": "c8960049-4bea-4e8a-b337-9d3f735a9afc",
     "publishAt": "2026-12-16T08:30:00Z",
-    "uploadId": "a936e511-3105-4023-9364-9b9ef5627e2d"
+    "uploadId": "a936e511-3105-4023-9364-9b9ef5627e2d",
+    "id": "95BcJGEs4qo"
    },
    "baqala12": "M3h3XZ8OFg0",
    "quiz": "pNj2sssvQjs (public at 13:00Z)",
-   "ctrCheck": "ZTUz0lG3dzs not yet 24h at run time (published 12-14 17:00Z) — check next run"
+   "ctrCheck": "ZTUz0lG3dzs not yet 24h at run time (published 12-14 17:00Z) — check next run",
+   "run1216note": "scheduled run (fired 14:35Z) found long9 Wabar already in production by another session (commits 14:06Z/14:27Z) — did not duplicate; only published long8 clip."
   }
  }
 }
