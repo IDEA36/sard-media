@@ -291,3 +291,7 @@ REFERENCE VIDEOS (study camera/editing): _RZacypQOxE, GAybZ7Ph4TU, 6EGqV6Jr7iA �
   4. «السعودية ٢ – الأرجنتين ١» — NO drawn/generated likeness of real players; show crowd, ball, scoreboard, fans, stadium.
   then rotate: real story → comparison → ماذا لو → real story…
 - Live progress for the owner: at each stage (script ready, voice done, render done, uploaded) send a short ntfy (topic sard-ibrahim-5pm) so he can follow the "company" live.
+
+- 2026-12-16 DONE (owner's PC was off, morning run missed; manual session): long9 «نيزك وبار» mJ-xo_ul77o (9:42, public ~15:10Z, NEW engine long/long9_src/main9.js = cinematic photo engine: Wikimedia Commons real photos, angle-cut every ≤3.6 s, punch-in, handheld drift, warm grade+grain, map routes/pins on Arabic satellite map, counters, date stamps, stickers, fireball/impact/shatter/sand/stars micro-events, synth SFX bed9.py; ONE text layer at a time). Voice = Puck + custom kid-friendly Najdi style (owner to judge). Promo short gN0BJiBV7i8 scheduled 15:40Z (+30 min, owner asked shorts spaced 30 min). long8 ant clip 95BcJGEs4qo was published by the scheduled run. vidIQ 3/3 used today. Both set NOT made for kids; long thumbnail uploaded in Studio. Next: 12-17 = baqala الحلقة ١٣ (names from M3h3XZ8OFg0) + quiz; next long = «البئر رقم ٧».
+- Canva AI credits EXHAUSTED → use Wikimedia Commons (credit in description) for real photos.
+- Upload size: GitHub raw limit 100 MB → final long encode 2-pass ~1180k video + 96k AAC (≈93 MB for 9.7 min).

@@ -1325,6 +1325,19 @@
    "quiz": "pNj2sssvQjs (public at 13:00Z)",
    "ctrCheck": "ZTUz0lG3dzs not yet 24h at run time (published 12-14 17:00Z) — check next run",
    "run1216note": "scheduled run (fired 14:35Z) found long9 Wabar already in production by another session (commits 14:06Z/14:27Z) — did not duplicate; only published long8 clip."
+  },
+  "2026-12-16": {
+   "id": "mJ-xo_ul77o",
+   "title": "حجر نزل من السما على السعودية! قصة نيزك وبار الحقيقية",
+   "len": "9:42",
+   "engine": "long/long9_src (main9.js cinematic photo engine)",
+   "voice": "Google AI Studio Puck + kid-friendly Najdi style",
+   "clipShort": {
+    "id": "gN0BJiBV7i8",
+    "publishAt": "2026-12-16T15:40:00Z"
+   },
+   "notMFK": true,
+   "thumb": "set in Studio"
   }
  }
 }
