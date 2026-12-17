@@ -311,3 +311,12 @@ REFERENCE VIDEOS (study camera/editing): _RZacypQOxE, GAybZ7Ph4TU, 6EGqV6Jr7iA �
 - 2026-12-17 DONE: long10 «البئر اللي غيّر السعودية!» VK34GLown5M (10:11) + baqala 14 2wodnYi33z4 (winner شيهانة, 60 names, Google Puck voice; ElevenLabs Mansour credits exhausted). Owner said long9 (Wabar) HIT → keep that storytelling pattern.
 - IMAGES NOW: Canva Dream Lab in built-in browser (owner's Canva Pro account «التميز بلس», signed in). Method: tab at canva.com/dream-lab/create, resize_window 5000x3000 so grid thumbnails load at 1811px; submit prompt = focus textarea[aria-label="تعليمات نصية للصورة"] + execCommand insertText + real Return key; read via window.__groups()/__find (scroll document) and encode to 1600x900 JPEG in-page. Never click download buttons.
 - NEXT long: السعودية ٢–١ الأرجنتين (owner request). Avoid real player likeness; use jersey backs/silhouettes/crowd.
+
+## 🛑 OWNER FEEDBACK 2026-12-17 on long10 (MANDATORY from 2026-12-18)
+- MOTION, not stills: every AI scene must MOVE inside the frame (image-to-video clips): drillers working + rig running; cars and camels driving; ship sailing with crew moving; city with moving cars; students walking to school; camp people waking/walking; sea creatures swimming; wind turbines spinning; oil gushing up then falling back. Camera pans alone are NOT enough. Real archival shots («لقطة حقيقية») may stay still.
+- AMBIENT SOUND per scene (no music): drilling machines, desert wind, crickets at night camp, car engines on sand, school bell + kids chatter, sea waves/gulls, crowd cheering, turbine hum. Voice stays on top.
+- On-screen text = short KEY POINTS (رؤوس أقلام), NOT subtitles of what is said; must appear EXACTLY when the word is spoken (not one shot late); vary position (not always bottom-center).
+- Remove the repeated "pop/زط" sound on every text; keep only strong hits (like «يفور!» which he liked).
+- Sticker/text colours that clash looked bad; keep clean palette (yellow/white/black + one accent).
+- Don't reuse the identical image repeatedly; if a place repeats, show a different moment/angle with movement.
+- Goal: viewer never bored — something moves and sounds every second.
