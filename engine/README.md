@@ -320,3 +320,4 @@ REFERENCE VIDEOS (study camera/editing): _RZacypQOxE, GAybZ7Ph4TU, 6EGqV6Jr7iA �
 - Sticker/text colours that clash looked bad; keep clean palette (yellow/white/black + one accent).
 - Don't reuse the identical image repeatedly; if a place repeats, show a different moment/angle with movement.
 - Goal: viewer never bored — something moves and sounds every second.
+- Owner 2026-12-17: don't depend on Canva/external sites — build motion in our OWN engine; pull useful skills/tools/CC0 sound packs from GitHub (git clone works; pip/npm blocked). Plan: depth/parallax 2.5D on AI stills (split layers), procedural motion (smoke, oil, water ripples, wheels, turbines, dust, crowds sway, walking via mesh warp), CC0 ambience from GitHub sound repos; AI video only as a supplement.
