@@ -307,3 +307,7 @@ REFERENCE VIDEOS (study camera/editing): _RZacypQOxE, GAybZ7Ph4TU, 6EGqV6Jr7iA �
 - Shorts spaced 30 min apart. Baqala voice = Mansour (ElevenLabs, only ~330 credits/month free → keep script ≤330 chars incl. tags).
 - vidIQ 3/day exhausted → upload via YouTube Studio in the built-in browser: open /videos/upload?d=ud, set input[type=file] with DataTransfer of a fetched raw-GitHub blob, fill #textbox via execCommand insertText, NOT_MFK radio, next×3, schedule (date via calendar click, time field type "7:10 ص").
 - 2026-12-16: baqala 13 jZ8eoj8y0FQ (winner سما @ماجدالمالكيماجدالمالكي, 60-name full grid) scheduled 16:10Z; Mansour voice.
+
+- 2026-12-17 DONE: long10 «البئر اللي غيّر السعودية!» VK34GLown5M (10:11) + baqala 14 2wodnYi33z4 (winner شيهانة, 60 names, Google Puck voice; ElevenLabs Mansour credits exhausted). Owner said long9 (Wabar) HIT → keep that storytelling pattern.
+- IMAGES NOW: Canva Dream Lab in built-in browser (owner's Canva Pro account «التميز بلس», signed in). Method: tab at canva.com/dream-lab/create, resize_window 5000x3000 so grid thumbnails load at 1811px; submit prompt = focus textarea[aria-label="تعليمات نصية للصورة"] + execCommand insertText + real Return key; read via window.__groups()/__find (scroll document) and encode to 1600x900 JPEG in-page. Never click download buttons.
+- NEXT long: السعودية ٢–١ الأرجنتين (owner request). Avoid real player likeness; use jersey backs/silhouettes/crowd.

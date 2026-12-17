@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:AX;src:url(fonts/Almarai-ExtraBold.ttf)}body{margin:0}</style></head><body>
+<canvas id="c" width="1280" height="720"></canvas><img id="d" src="img/gush1.jpg" style="display:none"><div style="font-family:AX;position:absolute;opacity:0">ا</div>
+<script>
+function draw(){const C=document.getElementById('c'),X=C.getContext('2d'),W=1280,H=720,im=document.getElementById('d');
+const s=Math.max(W/im.width,H/im.height)*1.08;X.drawImage(im,(W-im.width*s)/2+40,(H-im.height*s)/2-30,im.width*s,im.height*s);
+X.globalCompositeOperation='soft-light';X.fillStyle='rgba(255,150,60,.35)';X.fillRect(0,0,W,H);X.globalCompositeOperation='source-over';
+let g=X.createRadialGradient(W/2,H/2,H*.35,W/2,H/2,H);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(30,10,0,.45)');X.fillStyle=g;X.fillRect(0,0,W,H);
+// big 7 badge
+X.save();X.translate(1110,150);X.rotate(.08);X.shadowColor='rgba(0,0,0,.5)';X.shadowBlur=24;X.fillStyle='#FFD23F';X.beginPath();X.arc(0,0,110,0,7);X.fill();X.shadowBlur=0;X.lineWidth=9;X.strokeStyle='#14161a';X.stroke();X.fillStyle='#e11d1d';X.font='170px AX';X.textAlign='center';X.textBaseline='middle';X.fillText('٧',0,14);X.restore();
+X.direction='rtl';X.textAlign='center';X.textBaseline='middle';X.font='100px AX';
+const p1='البئر اللي غيّر ',p2='السعودية!';const w1=X.measureText(p1).width,w2=X.measureText(p2).width,tw=w1+w2;
+const px=W/2,py=595,pw=tw+90,ph=160;X.shadowColor='rgba(0,0,0,.5)';X.shadowBlur=30;X.fillStyle='#FFD23F';X.beginPath();X.roundRect(px-pw/2,py-ph/2,pw,ph,40);X.fill();X.shadowBlur=0;X.lineWidth=8;X.strokeStyle='#14161a';X.stroke();
+X.textAlign='right';X.fillStyle='#14161a';X.fillText(p1,px+tw/2,py+8);X.fillStyle='#e11d1d';X.fillText(p2,px+tw/2-w1,py+8);
+X.save();X.rotate(-Math.PI/4);X.fillStyle='#e11d1d';X.shadowColor='rgba(0,0,0,.45)';X.shadowBlur=16;X.fillRect(-260,150,520,76);X.shadowBlur=0;X.fillStyle='#fff';X.font='42px AX';X.textAlign='center';X.fillText('قصة حقيقية',0,190);X.restore();
+return C.toDataURL('image/jpeg',.92).split(',')[1]}
+</script></body></html>

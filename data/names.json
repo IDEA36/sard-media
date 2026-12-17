@@ -80,6 +80,14 @@
    "baqala13",
    "2026-12-16",
    0
+  ],
+  [
+   "شيهانة",
+   "@Shihana-f6l",
+   "UgwkDYIRwbB4wfGkI-14AaABAg",
+   "baqala14",
+   "2026-12-17",
+   0
   ]
  ],
  "real": [
@@ -1346,6 +1354,12 @@
    },
    "notMFK": true,
    "thumb": "set in Studio"
+  },
+  "2026-12-17": {
+   "id": "VK34GLown5M",
+   "title": "البئر اللي غيّر السعودية!",
+   "len": "10:11",
+   "engine": "long/long10_src main10.js (Canva Dream Lab AI images + real archival «لقطة حقيقية», calm camera, no music)"
   }
  }
 }
