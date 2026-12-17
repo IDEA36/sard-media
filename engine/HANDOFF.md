@@ -19,3 +19,15 @@ All rules: engine/README.md (read the 🛑 OWNER FEEDBACK sections at the bottom
 ## Published log
 - 12-16: long9 Wabar mJ-xo_ul77o (HIT), promo gN0BJiBV7i8, baqala13 jZ8eoj8y0FQ (winner سما).
 - 12-17: long10 Well 7 VK34GLown5M, baqala14 2wodnYi33z4 (winner شيهانة).
+
+## Full history & owner preferences (everything important from the long chat)
+- Owner talks Saudi colloquial; hates long replies (token budget); wants everything automatic ("خلص لي كل شيء"), Arabic only, no English in replies or video.
+- Character سرّود (silver/white Bendia-style kid presenter, glasses in pocket) lives in long/long6_src/base.js (sarood()). Only at the right side or off; owner prefers story scenes over presenter.
+- Voice history: Zeno (rejected: radio/slow/English words), Mako (rejected: deep, laughs too much), Puck + kid-friendly Najdi style (current). Baqala used Mansour (ElevenLabs, credits gone) — owner likes Mansour.
+- Content history: ant/"what if" fantasy rejected ("احترم عقولنا"); 14-things listicles rejected; drawn organs rejected (brain=gum, lungs=bananas). REAL stories win (Wabar meteor hit, Well 7). Length 9–11 min, never 4 min.
+- Thumbnails matter most: realistic full-bleed, yellow pill title black text + one red word, diagonal red corner ribbon, tidy, no grey seams, curiosity for kids 10–15.
+- Text rules: one text layer at a time, no emoji drawn, Saudi/Arabic-Indic numbers, end-screen zones clear.
+- Safety rules: never buy views/comments, no money prizes, no fake giveaways, never "made for kids", no politics/religion rulings, kid-safe, don't promote other channels.
+- Watch-hours: Shorts never count; Studio Earn page lags. Long videos are what count.
+- Upcoming ideas list: السعودية ٢–١ الأرجنتين (next), Chile miners rescue, Hudson river landing, more Saudi true stories (pilot/soldier/captain), ماذا لو comparisons.
+- Owner wants to SEE progress: send ntfy pings per stage + a short Arabic status.
