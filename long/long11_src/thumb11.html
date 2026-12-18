@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:AX;src:url(fonts/Almarai-ExtraBold.ttf)}body{margin:0}</style></head><body>
+<canvas id="c" width="1280" height="720"></canvas><img id="d" src="img/stadium2.jpg" style="display:none"><div style="font-family:AX;position:absolute;opacity:0">ا</div>
+<script>
+function flag(X,x,y,s,ksa){X.save();X.translate(x,y);X.scale(s,s);X.shadowColor='rgba(0,0,0,.5)';X.shadowBlur=20;if(ksa){X.fillStyle='#127a3e';X.fillRect(-90,-60,180,120);X.shadowBlur=0;X.fillStyle='#fff';X.fillRect(-50,22,100,7)}else{X.fillStyle='#74b9e8';X.fillRect(-90,-60,180,120);X.shadowBlur=0;X.fillStyle='#fff';X.fillRect(-90,-20,180,40);X.fillStyle='#f6b40e';X.beginPath();X.arc(0,0,12,0,7);X.fill()}X.lineWidth=5;X.strokeStyle='#14161a';X.strokeRect(-90,-60,180,120);X.restore()}
+function draw(){const C=document.getElementById('c'),X=C.getContext('2d'),W=1280,H=720,im=document.getElementById('d');
+const s=Math.max(W/im.width,H/im.height)*1.05;X.drawImage(im,(W-im.width*s)/2,(H-im.height*s)/2,im.width*s,im.height*s);
+let g=X.createRadialGradient(W/2,H*.42,H*.2,W/2,H/2,H);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(10,20,10,.55)');X.fillStyle=g;X.fillRect(0,0,W,H);
+// scoreboard
+X.save();X.translate(W/2,250);X.shadowColor='rgba(0,0,0,.6)';X.shadowBlur=40;X.fillStyle='rgba(10,18,28,.92)';X.beginPath();X.roundRect(-430,-125,860,250,40);X.fill();X.shadowBlur=0;X.lineWidth=8;X.strokeStyle='#FFD23F';X.stroke();
+flag(X,300,-10,1,true);flag(X,-300,-10,1,false);
+X.font='220px AX';X.textAlign='center';X.textBaseline='middle';X.fillStyle='#fff';X.fillText('٢',120,10);X.fillText('١',-120,10);X.fillStyle='#FFD23F';X.fillText('-',0,0);X.restore();
+X.direction='rtl';X.textAlign='center';X.textBaseline='middle';X.font='104px AX';
+const p1='صدمنا ',p2='العالم!';const w1=X.measureText(p1).width,w2=X.measureText(p2).width,tw=w1+w2;
+const px=W/2,py=575,pw=tw+100,ph=165;X.shadowColor='rgba(0,0,0,.5)';X.shadowBlur=30;X.fillStyle='#FFD23F';X.beginPath();X.roundRect(px-pw/2,py-ph/2,pw,ph,40);X.fill();X.shadowBlur=0;X.lineWidth=8;X.strokeStyle='#14161a';X.stroke();
+X.textAlign='right';X.fillStyle='#14161a';X.fillText(p1,px+tw/2,py+8);X.fillStyle='#e11d1d';X.fillText(p2,px+tw/2-w1,py+8);
+X.save();X.rotate(-Math.PI/4);X.fillStyle='#e11d1d';X.shadowColor='rgba(0,0,0,.45)';X.shadowBlur=16;X.fillRect(-260,150,520,76);X.shadowBlur=0;X.fillStyle='#fff';X.font='42px AX';X.textAlign='center';X.fillText('قصة حقيقية',0,190);X.restore();
+return C.toDataURL('image/jpeg',.92).split(',')[1]}
+</script></body></html>
