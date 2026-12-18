@@ -1359,7 +1359,29 @@
    "id": "VK34GLown5M",
    "title": "البئر اللي غيّر السعودية!",
    "len": "10:11",
-   "engine": "long/long10_src main10.js (Canva Dream Lab AI images + real archival «لقطة حقيقية», calm camera, no music)"
+   "engine": "long/long10_src main10.js (Canva Dream Lab AI images + real archival «لقطة حقيقية», calm camera, no music)",
+   "ctrCheck": {
+    "at": "2026-12-18 ~10:25Z (~23.7h)",
+    "impressions": 1300,
+    "ctr": "1.9%",
+    "views": 59,
+    "action": "title changed once: «٦ آبار فشلت… والسابعة غيّرت السعودية كلها! (قصة حقيقية)» (old: «البئر اللي غيّر السعودية! قصة البئر رقم ٧ الحقيقية 🛢️»)"
+   }
+  },
+  "2026-12-18": {
+   "id": "QaT9vFBg0pk",
+   "title": "السعودية ٢–١ الأرجنتين… اليوم اللي صدم العالم! (قصة حقيقية)",
+   "len": "9:31",
+   "published": "2026-12-18 ~11:00Z public",
+   "engine": "long/long11_src main11.js (drawn pitch re-enactments + Canva Dream Lab stills with in-scene motion + procedural ambient bed, no music)",
+   "voice": "Google AI Studio Puck + friendly big-brother Najdi style",
+   "thumb": "set in Studio (scoreboard ٢-١ + «صدمنا العالم!»)",
+   "notMFK": true,
+   "clipShort": {
+    "id": "IiU1M_-6m18",
+    "publishAt": "2026-12-18T11:30:00Z",
+    "postId": "ad8dd954-c5e2-4da7-954b-e1fcc33d3f8f"
+   }
   }
  }
 }
