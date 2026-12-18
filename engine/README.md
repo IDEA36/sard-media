@@ -331,3 +331,12 @@ REFERENCE VIDEOS (study camera/editing): _RZacypQOxE, GAybZ7Ph4TU, 6EGqV6Jr7iA �
 - Voice fixes (owner: Google voice sounds mic-muffled, pauses, low energy, says English like «سيريس»): trim every silence to ≤0.25 s, +8% tempo, presence EQ + compression, and run ASR (faster-whisper) on every chunk to catch English/garbled words and regenerate that line. Scripts: zero English words or Latin letters. Preferred long-term: ElevenLabs Mansour if owner buys a plan.
 - 🎵 OWNER 2026-12-18 (overrides "no music"): LONG videos get strong, energetic/epic background MUSIC (different track per video, low under voice, ducked) PLUS scene ambience SFX. Shorts unchanged.
 - OWNER 2026-12-18: tomorrow's long must be produced and delivered in chat FIRST (not uploaded); publish next day after approval. Liked the 12-18 Argentina voice.
+
+## 🛑🛑 2026-12-18 (owner, angry): ZERO English words — ever
+- The TTS READ OUT the emotion tags ([excited]→«اكسايتد», [serious]→«سيريس», [warm]→«ورم»). NEVER put [english tags] in TTS text again. Put tone only in the Style box, in plain words.
+- Before delivering: ASR every chunk and search for transliterated English too (اكسا/سيريس/ورم/كيوري/سربرايز/ويسبر/لافس), not just Latin letters. Cut or regenerate.
+- No English words in my replies either.
+
+## ⚽ Next long (day after 12-19): FOOTBALL in the «الدقيقة 91» style (ref 25VuNlMqtxE)
+- Many bright team colours, striped backgrounds, big keyword per shot, numbered reasons, scoreboards/contracts/timelines, generic players (no real likeness).
+- Background music: match the type of music that channel uses (energetic sports-explainer beat), unique track.
