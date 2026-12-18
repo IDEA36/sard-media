@@ -1,0 +1,1 @@
+ffmpeg -v error -y -i voice.wav -i music.wav -i amb.wav -filter_complex "[0]aformat=channel_layouts=mono,asplit[v][sc];[1]volume=0.5[m];[m][sc]sidechaincompress=threshold=0.02:ratio=10:attack=15:release=450:makeup=1[md];[v][md][2]amix=inputs=3:weights=1 0.55 0.9:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11" -ar 44100 -ac 2 -c:a aac -b:a 160k mix.m4a
