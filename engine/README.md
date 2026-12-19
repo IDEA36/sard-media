@@ -340,3 +340,6 @@ REFERENCE VIDEOS (study camera/editing): _RZacypQOxE, GAybZ7Ph4TU, 6EGqV6Jr7iA �
 ## ⚽ Next long (day after 12-19): FOOTBALL in the «الدقيقة 91» style (ref 25VuNlMqtxE)
 - Many bright team colours, striped backgrounds, big keyword per shot, numbered reasons, scoreboards/contracts/timelines, generic players (no real likeness).
 - Background music: match the type of music that channel uses (energetic sports-explainer beat), unique track.
+
+- 2026-12-19 DONE (scheduled run): baqala 16 ZK_3ExpolwE (winner ضي @ضيالنمري, replied in Studio), quiz XvJrpSKyjgI (answer النفود; board from pNj2sssvQjs). long12 «فرس نهر بالسعودية؟!» rendered 9:10 → videos/sard_long12_green_arabia.mp4 + long/sard_long12_thumbnail.jpg + long/long12_src/meta_final.txt, NOT published (owner order: approval first). On «نزله»: upload raw URL, publish public, set thumbnail + NOT_MFK in Studio, cut clip short, then git rm the mp4. 12-18 long CTR 1.6%/7.9k → title changed once. vidIQ 2/3 used.
+- AI Studio TTS (new UI 12-19): Audio → «Create new dialog», speaker Puck, Style box text (no [tags] in text). In page: window.__job/__bg + WebCodecs opus encode (__enc) → slices __sl(i) padded to ≥130k chars → long/long12_src/oggmux.py. Dream Lab history keeps old generations: resize 5000x3000, read img.currentSrc (/v2/files/ signed) and curl them.
