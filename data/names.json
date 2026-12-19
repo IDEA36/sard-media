@@ -95,6 +95,17 @@
    "handle": "@rcawac9680",
    "video": "3NkPPvvWx98",
    "date": "2026-12-18"
+  },
+  {
+   "ep": 16,
+   "name": "ضي",
+   "handle": "@ضيالنمري",
+   "commentId": "UgxTjjxC7rADbJ-JGpB4AaABAg",
+   "video": "ZK_3ExpolwE",
+   "from": "3NkPPvvWx98",
+   "date": "2026-12-19",
+   "seed": 1797674942,
+   "reply": "pending (vidIQ needs owner YouTube permission)"
   }
  ],
  "real": [
@@ -1256,6 +1267,18 @@
    "answer": "جبال السروات",
    "board": [],
    "boardFrom": "NiNpTpRzuds (no comments found in Studio)"
+  },
+  "2026-12-19": {
+   "quizVideo": "XvJrpSKyjgI",
+   "answer": "النفود",
+   "board": [
+    "سندس",
+    "شيماء",
+    "إيلاف",
+    "علا",
+    "إسراء"
+   ],
+   "boardFrom": "pNj2sssvQjs"
   }
  },
  "longVideos": {
