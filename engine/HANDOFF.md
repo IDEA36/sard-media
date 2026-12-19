@@ -31,3 +31,4 @@ All rules: engine/README.md (read the 🛑 OWNER FEEDBACK sections at the bottom
 - Watch-hours: Shorts never count; Studio Earn page lags. Long videos are what count.
 - Upcoming ideas list: السعودية ٢–١ الأرجنتين (next), Chile miners rescue, Hudson river landing, more Saudi true stories (pilot/soldier/captain), ماذا لو comparisons.
 - Owner wants to SEE progress: send ntfy pings per stage + a short Arabic status.
+- 12-19 long12 green Arabia published _K9_a0y9vvA (NOT_MFK set).
