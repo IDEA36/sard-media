@@ -1411,7 +1411,25 @@
     "id": "IiU1M_-6m18",
     "publishAt": "2026-12-18T11:30:00Z",
     "postId": "ad8dd954-c5e2-4da7-954b-e1fcc33d3f8f"
+   },
+   "ctrCheck": {
+    "at": "2026-12-19 ~10:30Z (~23.5h)",
+    "impressions": 7900,
+    "ctr": "1.6%",
+    "views": 190,
+    "action": "title changed once: «كيف هزمت السعودية ميسي؟! أكبر مفاجأة في تاريخ كأس العالم» (old: «السعودية ٢–١ الأرجنتين… اليوم اللي صدم العالم! (قصة حقيقية)»)"
    }
+  },
+  "2026-12-19": {
+   "status": "awaiting owner approval (README 12-18: deliver long in chat first, publish after approval)",
+   "title": "السعودية ما فيها نهر… طيب ليش لقوا فيها فرس نهر؟! 🦛",
+   "len": "9:10",
+   "file": "videos/sard_long12_green_arabia.mp4 (temp, remove after publish)",
+   "thumb": "long/sard_long12_thumbnail.jpg",
+   "meta": "long/long12_src/meta_final.txt",
+   "engine": "long/long12_src (flat motion-graphics + Dream Lab stills, music+ambience)",
+   "voice": "Google AI Studio Puck + friendly big-brother Najdi style, no tags",
+   "clipShort": "not made yet (wait for long approval; vidIQ 1 upload left today)"
   }
  }
 }

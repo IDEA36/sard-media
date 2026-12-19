@@ -76,7 +76,7 @@ TPL.quiz=(t,lt,kt,A)=>{paper(t);at(0,W/2,H/2-150,pp(lt,0,.4),()=>{box(-700,-120,
 TPL.cycle=(t,lt,kt,A)=>{const ph=Math.floor(lt/.9)%2;stripes(ph?'green':'sand',t);const M={x:W/2,y:H/2+30,s:45};mapBase(M,ph?'#7BCB6B':'#F2D19A');
   big(ph?'خضرا':'صحرا',W/2,140,120,'#fff',1);const cnt=Math.min(A.n||12,1+Math.floor(lt/0.9));pill('دورة رقم '+AR(cnt),W/2,H-110,pp(kt,0,.3))};
 TPL.cta=(t,lt,kt,A)=>{rays('red',t);at(0,W/2-260,H/2,pp(lt,0,.4),()=>{box(-230,-80,460,160,80,'#E2513C',7,'#14161a');T('اشترك',0,8,80,'#fff')});
-  at(0,W/2+260,H/2,pp(lt,.25,.4),()=>{box(-200,-80,400,160,80,'#fff',7,'#14161a');T('لايك 👍'.replace('👍',''),0,8,80,'#14161a')});
+  at(0,W/2+260,H/2,pp(lt,.25,.4),()=>{box(-200,-80,400,160,80,'#fff',7,'#14161a');T('إعجاب',0,8,80,'#14161a')});
   if(A.w)pill(A.w,W/2,H-150,pp(kt,.3,.35),'#FFD23F',undefined,54)};
 TPL.endcard=(t,lt,kt,A)=>{rays('purple',t);big('سرد',W/2,H/2-60,260,'#fff',pp(lt,0,.5));pill('قصص حقيقية… أغرب من الخيال',W/2,H/2+140,pp(lt,.4,.35));
   const fo=cl((lt-(A.dur-1))/1);if(fo>0){X.fillStyle=`rgba(0,0,0,${fo})`;X.fillRect(0,0,W,H)}};
