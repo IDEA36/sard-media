@@ -345,3 +345,8 @@ REFERENCE VIDEOS (study camera/editing): _RZacypQOxE, GAybZ7Ph4TU, 6EGqV6Jr7iA �
 - AI Studio TTS (new UI 12-19): Audio → «Create new dialog», speaker Puck, Style box text (no [tags] in text). In page: window.__job/__bg + WebCodecs opus encode (__enc) → slices __sl(i) padded to ≥130k chars → long/long12_src/oggmux.py. Dream Lab history keeps old generations: resize 5000x3000, read img.currentSrc (/v2/files/ signed) and curl them.
 
 - 2026-12-20 DONE (scheduled run, even day = long + clip): long13 «هدف العويران ١٩٩٤» XwwZ7Esj8BI (9:19, engine long/long13_src: flat motion-graphics + pseudo-3D pitch re-enactments (solo run/header/penalty/long shot/save), scoreboards, flags, group tables, music + crowd ambience; voice Puck via AI Studio, helpers __job/__full/__enc/__sl now saved in long13_src notes) + clip short q1GUEHDrXnQ (publishAt 11:20Z). Both NOT_MFK in Studio. long12 _K9_a0y9vvA CTR check due after 12-20 19:45Z → next run. vidIQ 2/3 used.
+
+## 🌠 2026-12-20 OWNER DECISION: next longs copy the WABAR hit (mJ-xo_ul77o, 13.4K views, breakout 114)
+- Formula: real Saudi place + sky/space/nature mystery + "حجر نزل من السما على السعودية!" style title (shock statement + emoji), realistic thumbnail, same storytelling/visual style as Wabar (long9/long10 engine).
+- Overrides the football-91 plan for now. Green-Arabia (_K9_a0y9vvA) got 23 views day 1; Messi 297.
+- Next topic candidate: فوهة الوعبة (giant crater in Saudi — meteor or volcano?).
