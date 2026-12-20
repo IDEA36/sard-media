@@ -1421,7 +1421,7 @@
    }
   },
   "2026-12-19": {
-   "status": "awaiting owner approval (README 12-18: deliver long in chat first, publish after approval)",
+   "status": "published",
    "title": "السعودية ما فيها نهر… طيب ليش لقوا فيها فرس نهر؟! 🦛",
    "len": "9:10",
    "file": "videos/sard_long12_green_arabia.mp4 (temp, remove after publish)",
@@ -1429,7 +1429,26 @@
    "meta": "long/long12_src/meta_final.txt",
    "engine": "long/long12_src (flat motion-graphics + Dream Lab stills, music+ambience)",
    "voice": "Google AI Studio Puck + friendly big-brother Najdi style, no tags",
-   "clipShort": "not made yet (wait for long approval; vidIQ 1 upload left today)"
+   "clipShort": "not made yet (wait for long approval; vidIQ 1 upload left today)",
+   "id": "_K9_a0y9vvA",
+   "published": "2026-12-19 19:45Z public",
+   "notMFK": true,
+   "ctrCheck": "due after 2026-12-20 19:45Z (next run)"
+  },
+  "2026-12-20": {
+   "id": "XwwZ7Esj8BI",
+   "title": "هدف من نص الملعب… اللي خلّى العالم يعرف السعودية! (قصة حقيقية)",
+   "len": "9:19",
+   "published": "2026-12-20 ~10:50Z public",
+   "engine": "long/long13_src (flat motion-graphics + pseudo-3D pitch re-enactment, music+crowd ambience)",
+   "voice": "Google AI Studio Puck + friendly big-brother Najdi style, no tags",
+   "thumb": "long/sard_long13_thumbnail.jpg (set via vidIQ)",
+   "notMFK": true,
+   "clipShort": {
+    "id": "q1GUEHDrXnQ",
+    "publishAt": "2026-12-20T11:20:00Z",
+    "notMFK": true
+   }
   }
  }
 }
