@@ -132,7 +132,7 @@ SC[2]=(t,d,T)=>`${VB}${rays(t,'#2F6BFF','#7FD3FF')}
 SC[3]=(t,d,T)=>`${VB}${rays(t,'#0B6E4F','#22B07D')}
  ${g(540,470,Math.max(0,PB(t,.05,.4)),`<rect x="-300" y="-65" width="600" height="130" rx="65" fill="#C23B30"/><text y="24" text-anchor="middle" font-size="64" fill="#fff" ${FT} direction="rtl">سؤال اليوم</text>`)}
  ${g(540,900,Math.max(0,PB(t,.9,.45)),card(940,420,'#fff')+`<text y="-80" text-anchor="middle" font-size="70" fill="#1C1C1E" ${FT} direction="rtl">وش اسم الحرة اللي فيها</text><text y="10" text-anchor="middle" font-size="70" fill="#1C1C1E" ${FT} direction="rtl">فوهة الوعبة العملاقة؟</text><text y="110" text-anchor="middle" font-size="76" fill="#2F6BFF" ${FT} direction="rtl">اكتب الجواب!</text>`)}
- ${g(540,1420,Math.max(0,PB(t,1.8,.4)),[0,1,2].map(i=>`<g transform="translate(${(i-1)*190} ${i%2?-30:30}) rotate(${-15+i*12})"><ellipse rx="52" ry="78" fill="#7a4a2a"/>${[0,1,2,3].map(k=>`<circle cx="${-30+k*20}" cy="-92" r="13" fill="#7a4a2a"/>`).join("")}</g>`).join(""))}</svg>`;
+ ${g(540,1450,Math.max(0,PB(t,1.8,.4)),`<ellipse rx="380" ry="150" fill="#3a2f28" stroke="#1C1C1E" stroke-width="8"/><ellipse rx="300" ry="110" fill="#6b5442"/><ellipse cy="20" rx="200" ry="70" fill="#F4F1EA"/>`)}</svg>`;
 // 3 options
 const opt=(L,name,ic,col,t,t0)=>g(540,0,Math.max(0,PB(t,t0,.35)),`<rect x="-440" y="-90" width="880" height="180" rx="40" fill="${col}" stroke="#1C1C1E" stroke-width="8"/><circle cx="360" cy="0" r="58" fill="#fff"/><text x="360" y="22" text-anchor="middle" font-size="62" fill="#1C1C1E" ${FT}>${L}</text><text x="40" y="28" text-anchor="middle" font-size="86" fill="#fff" ${FT} direction="rtl">${name} ${ic}</text>`);
 SC[4]=(t,d,T)=>`${VB}${rays(t,'#0B6E4F','#22B07D')}
@@ -144,7 +144,7 @@ SC[4]=(t,d,T)=>`${VB}${rays(t,'#0B6E4F','#22B07D')}
 SC[5]=(t,d,T)=>`${VB}${rays(t,'#FFD23F','#FFE98A')}
  ${g(540,470,Math.max(0,PB(t,.05,.4)),`<rect x="-260" y="-65" width="520" height="130" rx="65" fill="#1C1C1E"/><text y="24" text-anchor="middle" font-size="64" fill="#FFD23F" ${FT} direction="rtl">تلميح</text>`)}
  ${g(540,900,Math.max(0,PB(t,.3,.45)),`<circle r="230" fill="#fff" stroke="#1C1C1E" stroke-width="12"/><g transform="rotate(${45+Math.sin(t*6)*12*Math.max(0,1-t/1.5)})"><path d="M0 -190 L46 0 L-46 0Z" fill="#C23B30"/><path d="M0 190 L46 0 L-46 0Z" fill="#9aa0a6"/></g><circle r="22" fill="#1C1C1E"/><text y="-200" text-anchor="middle" font-size="60" fill="#C23B30" ${FT}>ش</text>`)}
- ${t>1.2?BT(540,1330,'شمال شرق الطائف… وتبدا بالكاف!',PB(t,1.2,.35),'#C23B30',76):''}</svg>`;
+ ${t>1.2?BT(540,1330,'تبدا بحرف الكاف!',PB(t,1.2,.35),'#C23B30',76):''}</svg>`;
 // 6 CTA + loop
 SC[6]=(t,d,T)=>{const back=cl((t-(d-.45))/.4);return `${VB}${rays(t,'#2F6BFF','#7FD3FF')}
  ${g(540,620,Math.max(0,PB(t,.05,.4)),card(940,360,'#1C1C1E','#fff')+`<text y="-40" text-anchor="middle" font-size="72" fill="#FFD23F" ${FT} direction="rtl">اكتب الجواب</text><text y="70" text-anchor="middle" font-size="66" fill="#fff" ${FT} direction="rtl">+ اسمك بالتعليقات</text>`)}
