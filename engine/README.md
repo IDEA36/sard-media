@@ -360,3 +360,4 @@ REFERENCE VIDEOS (study camera/editing): _RZacypQOxE, GAybZ7Ph4TU, 6EGqV6Jr7iA �
 - Many kids watch on adult accounts: keep everything kid-safe, but channel stays NOT made for kids.
 - Monetization: YouTube «inauthentic content» (mass-produced / template with little variation). Baqala must vary: new story, new trick, real voice/commentary, different scenes each episode; never the same template with only a name swap.
 - Series proposal: «أشياء تسويها كل يوم… وما تدري ليش!» (everyday objects/habits secrets).
+- 12-22: Baqala template must change: new look/scenes/structure each episode. Before applying for YPP (only when ~4K hrs): set the most identical/weak shorts (early سؤال اليوم + look-alike baqala) to PRIVATE (not delete). Shorts watch time doesn't count to 4K anyway.
