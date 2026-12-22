@@ -352,3 +352,11 @@ REFERENCE VIDEOS (study camera/editing): _RZacypQOxE, GAybZ7Ph4TU, 6EGqV6Jr7iA �
 - Next topic candidate: فوهة الوعبة (giant crater in Saudi — meteor or volcano?).
 
 - 2026-12-21 DONE (scheduled run, odd day): long14 «حفرة عملاقة في السعودية… مين سوّاها؟!» UytVFG4pq5o (9:29, فوهة الوعبة, engine long/long14_src) + baqala 17 LnB0bzsWovA (winner راكان @Sal-c5n3v, reply posted) + quiz WGCuURbVGWg (answer حرة كشب, publishAt 11:50Z, board حور/آية/حبيبة). All NOT_MFK. Clip short = vidIQ draft 5768949d… → next run publishes it after 08:00Z (names.json longVideos['2026-12-21'].clipShort). XwwZ7Esj8BI CTR 3.2%/62 → title changed once. Canva Dream Lab credits used up until 31 Dec (4th prompt refused). Comments: read in Studio comments page (public watch page hides comments: restricted mode). Next baqala = الحلقة ١٨ (names from LnB0bzsWovA).
+
+## 🧭 2026-12-22 OWNER NEW DIRECTION (overrides Wabar/football plans)
+- Daily output = ONE long + ONE baqala names short. Nothing else.
+- Long topics: NOT dry science/geography. Everyday-life info that touches everyone, light & funny, credible, short per fact, every shot grabs.
+- Model: «شرح خفيف» (UCmlZS8rACiEuiqoWa9VnE6w, Saudi, 10K subs) — «أشياء نستخدمها كل يوم… لكنها صُنعت لشيء آخر!» 291K views, 8 min.
+- Many kids watch on adult accounts: keep everything kid-safe, but channel stays NOT made for kids.
+- Monetization: YouTube «inauthentic content» (mass-produced / template with little variation). Baqala must vary: new story, new trick, real voice/commentary, different scenes each episode; never the same template with only a name swap.
+- Series proposal: «أشياء تسويها كل يوم… وما تدري ليش!» (everyday objects/habits secrets).
