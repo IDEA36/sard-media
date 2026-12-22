@@ -1548,6 +1548,15 @@
     "quiz": "WGCuURbVGWg"
    },
    "ctrCheckDue": "2026-12-22 after 11:00Z"
+  },
+  "2026-12-22": {
+   "id": "OS20OVhhoSo",
+   "title": "١٢ شي تسويها كل يوم… وما تدري ليش!",
+   "len": "7:20",
+   "published": "2026-12-22 manual session (~08:55Z)",
+   "engine": "long/long15_src",
+   "notMFK": true,
+   "note": "logged by scheduled run; baqala18 XU7MP_1JtUU same day"
   }
  }
 }
