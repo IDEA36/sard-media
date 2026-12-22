@@ -1,1540 +1,1553 @@
 {
-"source": "YouTube 6bBcpMfGWv8 (announcement) — collected 2026-11-30 16:40Z; one entry per account; first name only | +YouTube channel comments to 2026-12-01 15:08Z",
-"drawnWinners": [
-[
-"عبدالله",
-"@امعلي-ف6ث5ح",
-"UgwMFNXoi9MivUhjJFB4AaABAg",
-"ep12",
-"2026-12-01",
-1796141007
-],
-[
-"ريتاج",
-"@AliAli-h7f6m",
-"UgzxsQxJ937cZAb39Kl4AaABAg",
-"ep15",
-"2026-12-04",
-0
-],
-[
-"سلاف",
-"@سلاف-ث4خ",
-"UgxfrDoiAe2GgnrEZOl4AaABAg",
-"ep16",
-"2026-12-05",
-0
-],
-[
-"هيا",
-"@ahmedhezam9838",
-"Ugz3cj4uZR7uW2_l9zF4AaABAg",
-"ep18",
-"2026-12-06",
-0
-],
-[
-"عمر",
-"@عمر-و8غ-ق",
-"UgxKFD5zzMoxPcsPzx14AaABAg",
-"ep22",
-"2026-12-08",
-"eAQOxTz1dmI"
-],
-[
-"حنين",
-"@حنينحنين-ر4ر5ط",
-"Ugz6M0exGo7_8AA-iBh4AaABAg",
-"ep24",
-"2026-12-09",
-"q2LrYgJJm4Q"
-],
-[
-"احمد",
-"@AhmedAlhusona",
-"UgxC9538xjYY4Y2iUgB4AaABAg",
-"ep26",
-"2026-12-11",
-"rKV28-H-KIw"
-],
-[
-"ليان",
-"@العاتقيوائل-خ3د",
-"",
-"ep28-baqala11",
-"2026-12-14",
-"pending"
-],
-[
-"غدي",
-"@غديالعون",
-"",
-"ep30",
-"2026-12-15",
-"M3h3XZ8OFg0"
-],
-[
-"سما",
-"@ماجدالمالكيماجدالمالكي",
-"UgwHC7Bf_cSEZrABH9N4AaABAg",
-"baqala13",
-"2026-12-16",
-0
-],
-[
-"شيهانة",
-"@Shihana-f6l",
-"UgwkDYIRwbB4wfGkI-14AaABAg",
-"baqala14",
-"2026-12-17",
-0
-],
-{
-"ep": 15,
-"name": "مريم",
-"handle": "@rcawac9680",
-"video": "3NkPPvvWx98",
-"date": "2026-12-18"
-},
-{
-"ep": 16,
-"name": "ضي",
-"handle": "@ضيالنمري",
-"commentId": "UgxTjjxC7rADbJ-JGpB4AaABAg",
-"video": "ZK_3ExpolwE",
-"from": "3NkPPvvWx98",
-"date": "2026-12-19",
-"seed": 1797674942,
-"reply": "pending (vidIQ needs owner YouTube permission)"
-},
-{
-"ep": 17,
-"name": "راكان",
-"handle": "@Sal-c5n3v",
-"video": "LnB0bzsWovA",
-"from": "ZK_3ExpolwE",
-"date": "2026-12-21",
-"seed": 1797846887,
-"reply": "posted in Studio (thread left the unanswered list)"
-}
-],
-"real": [
-[
-"رتيل",
-"@آياتزهوريالزهوري",
-"UgxYtxAGOGHq9fHNf1t4AaABAg"
-],
-[
-"آدم",
-"@SymanadouchShchou",
-"UgwHT8mKSfy5XOc4MSB4AaABAg"
-],
-[
-"ريم",
-"@سارةرعدكاظممصلح",
-"UgyIq8dzVFuRuleJD-h4AaABAg"
-],
-[
-"سنين",
-"@EeTt-c2h",
-"UgwgK7rTIiMfIhGOVOx4AaABAg"
-],
-[
-"منى",
-"@Ammo3az",
-"UgwEh39SDmY23QcI4W14AaABAg"
-],
-[
-"ريم",
-"@ريمسعيد-ج1خ",
-"UgwhehR8e6qwvQfxafJ4AaABAg"
-],
-[
-"علي",
-"@3liSabine",
-"UgyyArqprRYQgueaQll4AaABAg"
-],
-[
-"رهف",
-"@هديلعدنان-ب1ب",
-"UgxwaZL5xQX3UbB38iR4AaABAg"
-],
-[
-"تبارك",
-"@NoorAli-p9y",
-"UgzlQXd1wUwsFUVFXPR4AaABAg"
-],
-[
-"نرجس",
-"@محمدالكعبي-ج4ق6م",
-"Ugz03f8TdmQXpiKcAN14AaABAg"
-],
-[
-"رقية",
-"@رقيه-ت4ع5ش",
-"Ugzxfq34EbwAjz5eeu94AaABAg"
-],
-[
-"مريم",
-"@IntsarAlqaeer",
-"UgwyO929kKRUkO6UpjV4AaABAg"
-],
-[
-"عمر",
-"@عمر-و8غ-ق",
-"UgydTJbEg_4LtT4viFt4AaABAg"
-],
-[
-"ريم",
-"@Reem-w5p6g",
-"UgxKKvIhsnS-arhuxb54AaABAg"
-],
-[
-"هدى",
-"@عبداللطيفالسوقي",
-"Ugx8uBe3yIxJYAJMRDp4AaABAg"
-],
-[
-"ماسة",
-"@MasaMasa-t6z",
-"UgzcVShH00RkxbTj3xV4AaABAg"
-],
-[
-"عمر",
-"@عم-ح2ر",
-"UgybENqJVdaA9ixTmiN4AaABAg"
-],
-[
-"أسيل",
-"@mahfoudhianissa7740",
-"UgyabMB1uvXYMyrGUGp4AaABAg"
-],
-[
-"آيات",
-"@Hasanmahdi-q6j",
-"UgyEz2Y4J1Bojk5aNB14AaABAg"
-],
-[
-"نبراس",
-"@HabibaMaayoufa",
-"UgwVDrCAG2ihEIZutOx4AaABAg"
-],
-[
-"محمد",
-"@ayawaleed2007",
-"UgxgYsYA-Y17R6Zjv0N4AaABAg"
-],
-[
-"نور",
-"@NoorJolani-k2v",
-"UgxcWXicaqwoJUwQxF94AaABAg"
-],
-[
-"ليلان",
-"@mujtabaimran498",
-"UgxO2PJjwl7GzCFdL3x4AaABAg"
-],
-[
-"سلمان",
-"@سلمان-ظ1ف7ث",
-"UgzQZe5pIhGoaAg9Vfl4AaABAg"
-],
-[
-"جوليا",
-"@zinebahmed9196",
-"UgyqHJrQ_Nz7YI87q554AaABAg"
-],
-[
-"يحيى",
-"@tito201081",
-"UgyWctGkoA21da9foCh4AaABAg"
-],
-[
-"أحمد",
-"@GeziriTv",
-"UgzqQwIZ2-bNsllaxo54AaABAg"
-],
-[
-"لوجين",
-"@سيفهادي-خ2ص",
-"Ugz-OfN-DCvS_9PPBtx4AaABAg"
-],
-[
-"ديم",
-"@DeemDeem-q2c",
-"UgyDRUpdMZBdIdud6ip4AaABAg"
-],
-[
-"يمار",
-"@yamarkhadouj",
-"UgxxJZYUrSCvqdnnSAN4AaABAg"
-],
-[
-"يوسف",
-"@YousefTaib-n2m",
-"UgwtcRDqcouHqDXI8f54AaABAg"
-],
-[
-"تيا",
-"@NawrezAzamaf",
-"UgxH9n3vIiSHQhKkQu94AaABAg"
-],
-[
-"يوسف",
-"@يوسفمحمدأورفلي",
-"UgzysH8VlO7FD8bmX0Z4AaABAg"
-],
-[
-"كريم",
-"@YOUSSEFEBRAHIM-v2o",
-"UgwHKl3grBq-v5CpoIJ4AaABAg"
-],
-[
-"ڤيان",
-"@VianAhmed-e2c",
-"UgznlYtm9Gc39rkRcRp4AaABAg"
-],
-[
-"مروان",
-"@mar-x3q9p",
-"UgyTmTDi8iNB8Tn2rkp4AaABAg"
-],
-[
-"البتول",
-"@Toty1780-p5v",
-"UgxPlvvsQFvZ1Wvehsd4AaABAg"
-],
-[
-"زيد",
-"@ZiX792",
-"Ugzwzyn1k__7yoA75vJ4AaABAg"
-],
-[
-"عبدالله",
-"@1I_ZTRX",
-"Ugw1lpbXDWmMbV5CUvt4AaABAg"
-],
-[
-"أمونة",
-"@SagoutiSAGOUTI",
-"UgzhI8F-4cqKNP1uu-J4AaABAg"
-],
-[
-"سيلا",
-"@سيلاابوالتين",
-"Ugx6we-jsvuNEpfFPfN4AaABAg"
-],
-[
-"إبراهيم",
-"@MasaOmar-t8l",
-"UgxiA54zQP47Cp_JCwl4AaABAg"
-],
-[
-"بيسان",
-"@abdualazizalenazi",
-"UgyXOg5NJ9_7CmxtBpp4AaABAg"
-],
-[
-"عدنان",
-"@AdnanSaraj-p3z",
-"Ugze6D9pVUgZj8SFHBN4AaABAg"
-],
-[
-"نهى",
-"@GvfdgGvfvg",
-"Ugwn7cJH6HQSvli0W5B4AaABAg"
-],
-[
-"سلطان",
-"@sultan_d57",
-"UgzgxS6FipOXQ5s-JSh4AaABAg"
-],
-[
-"أسامة",
-"@OsamaYassen-j8w",
-"reply:Ugwv_V7sdaD_YSn6rGh4AaABAg"
-],
-[
-"زهراء",
-"@AmarMelhem-c1q",
-"reply:Ugwv_V7sdaD_YSn6rGh4AaABAg"
-],
-[
-"ماجد",
-"@yamenyousefAbutaleb",
-"reply:Ugwv_V7sdaD_YSn6rGh4AaABAg"
-],
-[
-"فواز",
-"@سبيدرامان-ث8ن",
-"Ugzh605GLoEwcYD0zk54AaABAg"
-],
-[
-"وسن",
-"@nadiaamer.888",
-"UgxtqIM9-sTwA2TtL3Z4AaABAg"
-],
-[
-"ماسة",
-"@ماساالقسيم",
-"UgxVXid3jW-ouXzg1gh4AaABAg"
-],
-[
-"غنى",
-"@AndR-h8q",
-"UgxJdqzAlUYgIRUwLzR4AaABAg"
-],
-[
-"شعيب",
-"@محمودشوبر-ن9ط",
-"UgzgvClyDqZjFF8wjJt4AaABAg"
-],
-[
-"هادي",
-"@HadiMatar-b6o",
-"Ugz6K15zPdXHHE8myjh4AaABAg"
-],
-[
-"نجمة",
-"@maisaamaisaa-b4f",
-"UgwjunYyLRvrZP1Dsdt4AaABAg"
-],
-[
-"سيفاكس",
-"@DiDine-p7f",
-"Ugz5ef4Ft1mWkVbhjgF4AaABAg"
-],
-[
-"ليا",
-"@TiaChahine-x7z",
-"UgyEl0fB-wnNOYfSAUt4AaABAg"
-],
-[
-"رسل",
-"@RosyMohammed-m9e",
-"UgwaM1uiseD-SoUpbJF4AaABAg"
-],
-[
-"فجر",
-"@عبيركريب",
-"Ugynb55Mflbn03aJq3x4AaABAg"
-],
-[
-"غزل",
-"@EtabEtab-qj7ux",
-"UgwiZ7txrN5zZq_xngl4AaABAg"
-],
-[
-"نبأ",
-"@امحيدر-د6ك7ن",
-"Ugw45Mmziw1Pk8dcn-N4AaABAg"
-],
-[
-"ملاك",
-"@SirinneRamdane",
-"Ugwk2rHI80s3g-PpMfl4AaABAg"
-],
-[
-"إكرام",
-"@ikram_err4",
-"UgyAA4aFOp8-s1vm9td4AaABAg"
-],
-[
-"نهاد",
-"@NohadAlmasre",
-"Ugx3NYtYw7zjfE93YEl4AaABAg"
-],
-[
-"عثمان",
-"@امجابرالخلايله",
-"UgwO9YhiPvqnQBnPWvZ4AaABAg"
-],
-[
-"غلا",
-"@غلا-ذ6ل5ذ",
-"UgykE3mKRFTfMwd05SN4AaABAg"
-],
-[
-"نادرة",
-"@MarwaMaher-fx5yz",
-"UgxrIv0F7ZYJyHyZouF4AaABAg"
-],
-[
-"سيف",
-"@SaeedAlmazrouei-w7o",
-"Ugz50eQaxnDD8xiwz0l4AaABAg"
-],
-[
-"محمد",
-"@محمد-ح7خ3ظ",
-"Ugz4sD7XNu6YW51km_R4AaABAg"
-],
-[
-"روان",
-"@CmwaterproofWhat",
-"UgzaPmBz6UWVGc1oHSZ4AaABAg"
-],
-[
-"هبة",
-"@MuhametMuhamet-l5s",
-"UgxtyP2_Djbl211KFvh4AaABAg"
-],
-[
-"ميثة",
-"@مريمالمزروعي-ل7ز",
-"UgxtfV3Ccn_I4jJzLDV4AaABAg"
-],
-[
-"ورد",
-"@Killua_yt_ff",
-"UgyMj8b2qxu-Qx0iO5R4AaABAg"
-],
-[
-"فهد",
-"@نبيلةمفتاح",
-"UgwMLOamAIRtP1w_B5J4AaABAg"
-],
-[
-"افراهيم",
-"@lofy-yz2iy",
-"Ugwumkmj0JSaYMAoTHh4AaABAg"
-],
-[
-"الياس",
-"@AboElyas-v9s",
-"UgzfMFI5yMVymtnVGrh4AaABAg"
-],
-[
-"غفران",
-"@DdGg-cq2nf",
-"UgzZVdqvqPh05U3t9iB4AaABAg"
-],
-[
-"أحمد",
-"@Dododaddy4530",
-"Ugx98-VyGiWbK_D2a0N4AaABAg"
-],
-[
-"أريام",
-"@ارياممحمد-غ8ث9س",
-"UgyCSsuP9aIV4lMjjU14AaABAg"
-],
-[
-"لانا",
-"@جميل-ض7ش4ث",
-"UgxWurEH6s-FiStcinZ4AaABAg"
-],
-[
-"عزام",
-"@Nawaf-x1w",
-"UgwybQiXqZsz2_HjNK54AaABAg"
-],
-[
-"غنى",
-"@Ghinas7j",
-"UgwmBrCst-qFZai2Zlh4AaABAg"
-],
-[
-"هتان",
-"@FgfZxz",
-"UgwYrUcwcdEhgq-cjCF4AaABAg"
-],
-[
-"أمل",
-"@فوفوعتيبي-د1ف",
-"UgyQ4XV1mY3QmWWWzpl4AaABAg"
-],
-[
-"عمر",
-"@عمرالشمري-ع9ه",
-"UgxLjwVm405Zp7FcGrJ4AaABAg"
-],
-[
-"عمر",
-"@الفالف-ض3ت",
-"Ugxx3QaiRNIHYRovxYZ4AaABAg"
-],
-[
-"أحمد",
-"@خالدجانودي-خ9ع",
-"UgwQOzZezELNIzLOYsR4AaABAg"
-],
-[
-"يوسف",
-"@Youssef-f6i2p",
-"UgxSOixW9EHyVWYcUYJ4AaABAg"
-],
-[
-"نورسين",
-"@K-cr8rr",
-"UgxSs3ttrCmp1nGqrvp4AaABAg"
-],
-[
-"أحمد",
-"@zincruz8059",
-"Ugxtb5IomoJto2O714x4AaABAg"
-],
-[
-"مريم",
-"@Meowghks",
-"UgyT96qpsBF9xGZGhMJ4AaABAg"
-],
-[
-"رقية",
-"@منتضرحسين-ق9ف",
-"Ugybzsp9KKlTQCBMump4AaABAg"
-],
-[
-"أحمد",
-"@الفرات7",
-"Ugy7ROZ-smQxB7MNK0h4AaABAg"
-],
-[
-"إبراهيم",
-"@محمدلا-ج9ر",
-"UgylWyQTU5P9BwJNgnB4AaABAg"
-],
-[
-"ربا",
-"@AsmaaHaj-w6b8r",
-"UgwHtr_xgb3qPrESvvV4AaABAg"
-],
-[
-"كرم",
-"@Nahed-d2w",
-"UgytxgvfBf_DLzi0fl54AaABAg"
-],
-[
-"ريتاج",
-"@AliAli-h7f6m",
-"UgzxsQxJ937cZAb39Kl4AaABAg"
-],
-[
-"بيان",
-"@MmmMmm-e5y8k",
-"UgyAPbnHm8CrlUGYHx54AaABAg"
-],
-[
-"تالا",
-"@TamaraTala-g1q",
-"UgwMgTQ7iHh3uxCXKnl4AaABAg"
-],
-[
-"عبدالله",
-"@امعلي-ف6ث5ح",
-"UgwMFNXoi9MivUhjJFB4AaABAg"
-],
-[
-"مرح",
-"@MohdAhmad-vt1ww",
-"UgxvCWfi75_HuEfcKcJ4AaABAg"
-],
-[
-"انفل",
-"@roufhamma",
-"UgwAx5_kMpZPcMtfDTN4AaABAg"
-],
-[
-"منتظر",
-"@naelAli-l6f",
-"UgzUW_wxdvX6Xmp3nPF4AaABAg"
-],
-[
-"وداد",
-"@WedadWedad-c5x",
-"UgzB0GA8qcEhNvBpXH94AaABAg"
-],
-[
-"خالد",
-"@سارهالسبيعي-غ6ت",
-"UgxfeTvagFPkanYHYEZ4AaABAg"
-],
-[
-"عبدالرحمن",
-"@عبدو-و2",
-"UgxNFm_QwUYxfb6NGmx4AaABAg"
-],
-[
-"بشار",
-"@بشارالادريسي-ض9ج",
-"UgxrjBDi4dI2mt4YU0N4AaABAg"
-],
-[
-"Roro",
-"@norr-r5s",
-"UgwH9VtOWxZ1CB8lgvJ4AaABAg"
-],
-[
-"سلاف",
-"@سلاف-ث4خ",
-"UgxfrDoiAe2GgnrEZOl4AaABAg"
-],
-[
-"عهد",
-"@عهدماجد-ذ9ن",
-"Ugz5EZz69eoIV_4L4-J4AaABAg"
-],
-[
-"راد",
-"@swsanzreek2163",
-"UgzvJYsNAxy0Ugac1ex4AaABAg"
-],
-[
-"مريم",
-"@1X2-dr7",
-"UgyfG4ffRJIhPWIw-j14AaABAg"
-],
-[
-"أنس",
-"@انسعبدالله-ل3ك",
-"UgyPa1GdPCG6MpqS2d94AaABAg"
-],
-[
-"أسماء",
-"@السمانيالصادقعبدالرحمن",
-"UgwuRsx5YUkkgVCr9r54AaABAg"
-],
-[
-"الوليد",
-"@الوليدبنطلالالرواحي",
-"Ugy-9haqPyPZgoNrJ7B4AaABAg"
-],
-[
-"أمين",
-"@remas8097",
-"Ugzcd4qFHRTbfqVNlD14AaABAg"
-],
-[
-"رقية",
-"@qweenmama131",
-"UgwrLVdvdCaLjimIWO94AaABAg"
-],
-[
-"عز",
-"@Zozoh-k6g",
-"UgwJPR9cXAY1YZJD1z14AaABAg"
-],
-[
-"سند",
-"@OmarAli-xd2el",
-"Ugz6G98TF3V9piMbc2p4AaABAg"
-],
-[
-"فاطمة",
-"@1025-v4v",
-"UgxJoteBXR3IhzAasJ94AaABAg"
-],
-[
-"كيان",
-"@KayanAlSubaie-q8u",
-"UgxMOe6T0lstuuKP9BN4AaABAg"
-],
-[
-"تسنيم",
-"@Djamel-ww4vh",
-"Ugw0qPbQpnIHokXev754AaABAg"
-],
-[
-"دحومي",
-"@AbdrhmanAl-e1p",
-"UgxHSaBankGXaZlb70d4AaABAg"
-],
-[
-"متعب",
-"@Mt3bifl",
-"UgwiY0qMIGyMjP-Spk94AaABAg"
-],
-[
-"حياة",
-"@DalalAlshammari-j7c",
-"UgysyIh3FGT0s49iMgt4AaABAg"
-],
-[
-"نايف",
-"@نايفالنايف-ت5ط",
-"UgzK4n8NsURpL-cK3MB4AaABAg"
-],
-[
-"حمدة",
-"@hamd-d3c",
-"UgzO-9IrJ-dIZCfbpM94AaABAg"
-],
-[
-"أمير",
-"@alhanoofalfaidy79",
-"UgwQW0AELAnr3AKmTpR4AaABAg"
-],
-[
-"عساف",
-"@عساف-د5ث",
-"UgyT1D8rVMohi-3DA614AaABAg"
-],
-[
-"محمود",
-"@محمودجوال-ث1ي",
-"Ugw808w-uJAz09-YSbt4AaABAg"
-],
-[
-"حنين",
-"@MwadaOmda-y9s",
-"UgyzOwrfZHCH1K2Hl-d4AaABAg"
-],
-[
-"رند",
-"@رندالحربي-ك1د",
-"Ugw5bcz4n-Dc8l3ECml4AaABAg"
-],
-[
-"وسام",
-"@AmjadAmjadAlqarni",
-"UgzHK_vlSX7m1srZjdh4AaABAg"
-],
-[
-"ذياب",
-"@SnadAlnahdi",
-"Ugwvq_3Pa3jVpozhMHZ4AaABAg"
-],
-[
-"خزامى",
-"@eliana0951_4",
-"UgxLEIveh_eDQG5Gn_94AaABAg"
-],
-[
-"هتان",
-"@هتان-ط6ي",
-"UgyRBfOwsQeJL7t6VYl4AaABAg"
-],
-[
-"نبأ",
-"@NabaAli-v7c",
-"UgwmpjNVwSB6m9InBnN4AaABAg"
-],
-[
-"بندر",
-"@بندرالمالكي-ج7ي",
-"Ugys_Gg63vfUa4dge0x4AaABAg"
-],
-[
-"ردينة",
-"@هشدليش",
-"Ugx8qWVo-4hDItqbqsN4AaABAg"
-],
-[
-"ميرا",
-"@magroh12-hq8ds",
-"UgyDYXBbjTYI3T_NeE94AaABAg"
-],
-[
-"ذكرى",
-"@eer57",
-"Ugx5AEicn-9jM4oo0W14AaABAg"
-],
-[
-"كادي",
-"@AsaaaA-jk1ni",
-"UgyKDpjlvxACxVF12O94AaABAg"
-],
-[
-"روان",
-"@روان-م3س7خ",
-"UgwbwSAOJ9TzfA1vV8V4AaABAg"
-],
-[
-"محمد",
-"@محمدخالدالضواحي",
-"Ugy9DFbEpJ_h2Z9StH54AaABAg"
-],
-[
-"الياس",
-"@Safee47",
-"UgzTIWJTkbpomU9r4UR4AaABAg"
-],
-[
-"حنان",
-"@HananHussin-sd1qp",
-"UgzpFkhweVkAqOTVStZ4AaABAg"
-],
-[
-"مهرة",
-"@Mahra-w5j",
-"Ugwo49ynJK8EIP-s77p4AaABAg"
-],
-[
-"رغد",
-"@نجاةمحمد-ظ5ه",
-"UgyaQa3F2qy_DTfRocF4AaABAg"
-],
-[
-"صبا",
-"@SebaAlotaibi-e2e",
-"UgzBmcIu7XgMUA6RoaZ4AaABAg"
-],
-[
-"حمد",
-"@FgFg-k1s",
-"UgwhJ5gwbSFiPrG_ZJ14AaABAg"
-],
-[
-"ريما",
-"@Reema-o4w2z",
-"UgyIlhumvSsvPTpuakt4AaABAg"
-],
-[
-"فرح",
-"@FarahKataya-b1n3w",
-"UgxQj8CWMURT8ub4Qwx4AaABAg"
-],
-[
-"أحمد",
-"@HussainMahmad-n5r",
-"UgwN3iPFHcDAOD4mzh94AaABAg"
-],
-[
-"عمر",
-"@عمرخلف-ذ5غ",
-"UgwyMO5Ut2TD8wGnqnl4AaABAg"
-],
-[
-"هيا",
-"@ahmedhezam9838",
-"Ugz3cj4uZR7uW2_l9zF4AaABAg"
-],
-[
-"سيما",
-"@HibaFakhori",
-"UgxytN1AQf_HuxWz1Bx4AaABAg"
-],
-[
-"لجين",
-"@عديقرين-م3ذ",
-"UgzHORqkzZ2Rsv6f_Kx4AaABAg"
-],
-[
-"مينا",
-"@Mina-t1g3c",
-"UgxIo7dBwTFyMBAVKkR4AaABAg"
-],
-[
-"جواهر",
-"@عبداللهمحمدالمعمري-ص4ه",
-"Ugyldy5kLhEGZW7elQZ4AaABAg"
-],
-[
-"ملاذ",
-"@abomalathashammary5723",
-"UgyufBdR-os54wVuMl14AaABAg"
-],
-[
-"عبدالواحد",
-"@ShamSham-k3u",
-"UgyBZ_8R_CVVNVyH7Tt4AaABAg"
-],
-[
-"مهند",
-"@مهندخليل-م2س",
-"Ugx4l4XCkcDkiEguqI54AaABAg"
-],
-[
-"حسين",
-"@حسينالقحطاني-ه7ه",
-"Ugxm_ND9PtcEYLrMshR4AaABAg"
-],
-[
-"ياسين",
-"@ياسينياسين-ص5ظ3ه",
-"UgyvW9iNBTHR3qOnYNB4AaABAg"
-],
-[
-"حنين",
-"@حنينحنين-ر4ر5ط",
-"Ugz6M0exGo7_8AA-iBh4AaABAg"
-],
-[
-"ليندا",
-"@ايوصالح-ذ8خ",
-"Ugw_GrLzxJd1Vujy8CF4AaABAg"
-],
-[
-"تبارك",
-"@toro-IRAQトロ",
-"UgwI9AcLv3stmoIMU5R4AaABAg"
-],
-[
-"مهيمن",
-"@ليثليث-ع7ك5و",
-"Ugxyb0xfD_MdVmGQng94AaABAg"
-],
-[
-"شهد",
-"@Queenshahad-t7l",
-"Ugy7BeUD1gH64SREzaV4AaABAg"
-],
-[
-"رائد",
-"@رائداحمدالنهدي",
-"UgzNJ3lNtOQXMDdbyAh4AaABAg"
-],
-[
-"وفاء",
-"@بطيالحبابي-ش4ر",
-"Ugwursabw3yp-WTa5cV4AaABAg"
-],
-[
-"أبوحميد",
-"@AboGazi-d8t",
-"UgwKwN5lQ9YBd7m7TFN4AaABAg"
-],
-[
-"فواز",
-"@Fwf16kw",
-"Ugy8oTuwknMOUFLf-R94AaABAg"
-],
-[
-"رواج",
-"@RitajAbid-p3u",
-"Ugw8hvCoal1b1sqeKs54AaABAg"
-],
-[
-"إلياس",
-"@AdlyElyas",
-"UgxeMYuthpxaVK90PUZ4AaABAg"
-],
-[
-"يسرى",
-"@MiliSarl-b6u",
-"UgxqAdyLKE14tDNj-854AaABAg"
-],
-[
-"نسرين",
-"@Nador-m1k",
-"UgyZYkDrRn8z-s0nvsV4AaABAg"
-],
-[
-"دانة",
-"@بدريهاليامي-ف6ي",
-"Ugx0jJNrJdgH-9uroGV4AaABAg"
-],
-[
-"ميار",
-"@FatimaIbrahim-f4s",
-"UgxZBiwpNN9amCtbljl4AaABAg"
-],
-[
-"نرجس",
-"@نرجسنصير-ي9ط",
-"Ugz7WZHhnFFWtQAdaiR4AaABAg"
-],
-[
-"رقية",
-"@KokyDhrgam",
-"UgytCq6w18RyCF17SUh4AaABAg"
-],
-[
-"يحيى",
-"@peashoter.wobbly.amoungus",
-"UgwBJZKmmghhkq-A5YN4AaABAg"
-],
-[
-"ملاك",
-"@ملاكحسين-ل6ث",
-"UgxQcDZkI7Y1XHT1heF4AaABAg"
-],
-[
-"ريف",
-"@amA-x2j7z",
-"Ugx8BRF1yesMj4ahEPF4AaABAg"
-],
-[
-"سيلا",
-"@سي-ت3ق",
-"Ugw5X2x9hhXE-oI6B9d4AaABAg"
-],
-[
-"دعاء",
-"@DoaaAiewe",
-"UgykuQQbhA4UEqT4IyZ4AaABAg"
-],
-[
-"فاطمة",
-"@درفاطمه-ح6ف",
-"UgzRYRjcPiwKqFlN1Ol4AaABAg"
-],
-[
-"رانيا",
-"@NasIri-zm8nr",
-"UgygbyI3-qjd_kLntA54AaABAg"
-],
-[
-"عبدالله",
-"@محمدفرج-ف7ص5و",
-"UgxFSaywVf2EMgLcGqt4AaABAg"
-],
-[
-"مازن",
-"@Alsmraty",
-"Ugwr1ZVaspBxxLUCAOl4AaABAg"
-],
-[
-"علي",
-"@عدنانالبقال-ت5غ",
-"Ugx9VjGJlMdcjEevNK54AaABAg"
-],
-[
-"زين",
-"@MouvidServices",
-"Ugz8lGQTauhtRskPwzh4AaABAg"
-],
-[
-"أوس",
-"@MaxMm11",
-"Ugz1neKlvgX71ebqOWl4AaABAg"
-],
-[
-"رز",
-"@Asrr-j9b1s",
-"UgzSNW3_0ea3Rhc8ohp4AaABAg"
-],
-[
-"نور",
-"@دعاءعلي-ت3ط",
-"UgwIaSFUc6lJ6urL13d4AaABAg"
-],
-[
-"هنوده",
-"@UfghSnzb",
-"Ugwhl1MUjSIPpvB1e3J4AaABAg"
-],
-[
-"هتان",
-"@OMm-i6c",
-"Ugx3hUfbGJqvbkusv7t4AaABAg"
-],
-[
-"علي",
-"@MinCraft-i6u",
-"Ugyyz2AkhRukQjX2zIV4AaABAg"
-],
-[
-"جود",
-"@جودالجودالصلاحات",
-"UgwL710ZVTQk931iFht4AaABAg"
-],
-[
-"ملاك",
-"@محمودعبدالعزيزلولو",
-"UgzSXXM3AlqzdjENowx4AaABAg"
-],
-[
-"مطلق",
-"@مضحكجداً-ف1ك",
-"Ugz4JKqDLvvIt5qy0_x4AaABAg"
-],
-[
-"ديم",
-"@Deem4432m",
-"UgxH15jBXAygtYsKEBh4AaABAg"
-],
-[
-"رافي",
-"@رافيالهندي",
-""
-],
-[
-"حبيبة",
-"@TolayWrea",
-""
-],
-[
-"غدي",
-"@غديالعون",
-""
-],
-[
-"مرتضى",
-"@BshsyBh",
-""
-],
-[
-"سلمى",
-"@سلمىالجعمل",
-""
-],
-[
-"إيلاء",
-"@ايلياءيحيى-ص6غ",
-""
-],
-[
-"غلا",
-"@عودهسليمانالبلوي",
-""
-],
-[
-"إيلاف",
-"@EilafAB",
-""
-],
-[
-"مزون",
-"@MHa-g8x8o",
-""
-],
-[
-"أزدام",
-"@AzadAbdo-p8n",
-""
-],
-[
-"أبرار",
-"@رزانالمصطفىالمصطفى",
-""
-],
-[
-"راكان",
-"@Sal-c5n3v",
-""
-],
-[
-"أسيل",
-"@AseelHusays",
-""
-],
-[
-"رولا",
-"@RedaLaz-u1g",
-""
-],
-[
-"أنس",
-"@Anasspro2",
-""
-],
-[
-"إيلاف",
-"@Elafjaber-k2u9n",
-""
-]
-],
-"texts": {
-"@سبيدرامان-ث8ن": "فواز",
-"@nadiaamer.888": "وسن",
-"@ماساالقسيم": "أنا ماسة 💎",
-"@AndR-h8q": "غنى",
-"@محمودشوبر-ن9ط": "شعيب",
-"@HadiMatar-b6o": "Hadi 😂❤",
-"@maisaamaisaa-b4f": "نجمه❤",
-"@DiDine-p7f": "سيفاكس",
-"@TiaChahine-x7z": "ليا❤❤",
-"@RosyMohammed-m9e": "اسمي رسل",
-"@عبيركريب": "اسمي فجر",
-"@EtabEtab-qj7ux": "غزل❤",
-"@امحيدر-د6ك7ن": "💛 نبأ",
-"@SirinneRamdane": "ملاك",
-"@ikram_err4": "اكرام",
-"@NohadAlmasre": "نهاد",
-"@امجابرالخلايله": "عثمان",
-"@غلا-ذ6ل5ذ": "غلا بليز🎉",
-"@MarwaMaher-fx5yz": "نادرة❤",
-"@SaeedAlmazrouei-w7o": "Saif",
-"@محمد-ح7خ3ظ": "محمد",
-"@CmwaterproofWhat": "انا اسمي روان",
-"@MuhametMuhamet-l5s": "❤❤هبة😊",
-"@مريمالمزروعي-ل7ز": "بليززززز ميثه",
-"@Killua_yt_ff": "ورد",
-"@نبيلةمفتاح": "فهدالسلطان",
-"@lofy-yz2iy": "افراهيم",
-"@AboElyas-v9s": "قول الياس",
-"@DdGg-cq2nf": "غفران",
-"@Dododaddy4530": "احمد من الاردن",
-"@ارياممحمد-غ8ث9س": "اريام",
-"@جميل-ض7ش4ث": "لانا امانه",
-"@Nawaf-x1w": "اسمي عزام",
-"@Ghinas7j": "أرجوك غنى",
-"@FgfZxz": "هتان",
-"@فوفوعتيبي-د1ف": "امل بليز",
-"@عمرالشمري-ع9ه": "عمر",
-"@الفالف-ض3ت": "عمر",
-"@خالدجانودي-خ9ع": "Ahmet",
-"@Youssef-f6i2p": "يوسف ❤",
-"@K-cr8rr": "اسمي نورسين ❤",
-"@zincruz8059": "واحمد",
-"@Meowghks": "مريم",
-"@منتضرحسين-ق9ف": "رقية",
-"@الفرات7": "أحمد",
-"@محمدلا-ج9ر": "اسمي ابراهيم",
-"@AsmaaHaj-w6b8r": "ربا❤",
-"@Nahed-d2w": "كرم",
-"@AliAli-h7f6m": "اسمي ريتاج ❤😊",
-"@MmmMmm-e5y8k": "بيان",
-"@TamaraTala-g1q": "تالا 😊❤",
-"@امعلي-ف6ث5ح": "عبدالله",
-"@MohdAhmad-vt1ww": "مرح ☺️",
-"@roufhamma": "انفل",
-"@naelAli-l6f": "منتضر",
-"@WedadWedad-c5x": "اسمي وداد❤",
-"@سارهالسبيعي-غ6ت": "اسمي خالد ❤❤",
-"@عبدو-و2": "عبد الرحمن",
-"@بشارالادريسي-ض9ج": "بشار",
-"@norr-r5s": "Roro بليز 🎉😊"
-},
-"quizBoards": {
-"2026-12-08": {
-"quizVideo": "59HvoMjoXc8",
-"answer": "ما فيه نهر دائم"
-},
-"2026-12-09": {
-"quizVideo": "EGFivULtOnY",
-"answer": "تبوك",
-"board": [
-"@بدريهاليامي-ف6ي",
-"@mayar16-16",
-"@SlimenFezazi-r9k",
-"أوس",
-"@ashrafghoniemcuriosman3374"
-],
-"drawSeed": 1796809810
-},
-"2026-12-11": {
-"quizVideo": "NiNpTpRzuds",
-"answer": "الربع الخالي",
-"board": [
-"سفانة",
-"عبدالعزيز",
-"محمد",
-"نايف",
-"عبدالملك"
-],
-"boardFrom": "EGFivULtOnY",
-"drawSeed": 1796983364
-},
-"2026-12-15": {
-"quizVideo": "pNj2sssvQjs",
-"answer": "جبال السروات",
-"board": [],
-"boardFrom": "NiNpTpRzuds (no comments found in Studio)"
-},
-"2026-12-19": {
-"quizVideo": "XvJrpSKyjgI",
-"answer": "النفود",
-"board": [
-"سندس",
-"شيماء",
-"إيلاف",
-"علا",
-"إسراء"
-],
-"boardFrom": "pNj2sssvQjs"
-},
-"2026-12-21": {
-"quizVideo": "WGCuURbVGWg",
-"answer": "حرة كشب",
-"board": [
-"حور",
-"آية",
-"حبيبة"
-],
-"boardFrom": "XvJrpSKyjgI",
-"publishAt": "2026-12-21T11:50:00Z"
-}
-},
-"longVideos": {
-"2026-12-10": {
-"id": "rP_fSkqm2D0",
-"title": "ماذا لو قدرت توقف الوقت؟!",
-"thumb": "وقّفت الوقت!",
-"clipShort": "oXiiVcOgBls",
-"src": "long/long3_src",
-"published": "2026-12-10T10:16Z",
-"ctrCheck": {
-"at": "2026-12-11T10:20Z",
-"impressions": 4400,
-"ctr": "1.7%",
-"views": 112,
-"avgView": "0:39",
-"action": "title change to «ماذا لو وقّفت الوقت بطقّة إصبع؟! ⏸️» attempted in Studio but Save stayed disabled — NOT applied; next run retry once (title or thumbnail)"
-}
-},
-"2026-12-11": {
-"id": "gWIvO3UGKjE",
-"title": "ماذا لو صرت أسرع إنسان في العالم؟!",
-"thumb": "أسرع من الكل!",
-"clipShort": "i_68eKoeTYg",
-"src": "long/long4_src",
-"published": "2026-12-11T10:05Z",
-"ctrCheck": {
-"at": "2026-12-12T10:05Z",
-"impressions": 3800,
-"ctr": "1.6%",
-"views": 104,
-"avgView": "0:55",
-"action": "title change to «ماذا لو سبقت السيارة برجولك؟! 🏃‍♂️⚡» NOT applied: Save was disabled because the video's audience (made-for-kids) field was empty (cause of the 12-10 failure too); after choosing 'not made for kids' the Save click was blocked by the run's permission guard. Owner should set audience=not for kids on rP_fSkqm2D0 + gWIvO3UGKjE, then the title/thumbnail change can be applied."
-}
-},
-"2026-12-12": {
-"title": "شرح كل خدعة يسويها مخك عليك كل يوم 🧠",
-"thumb": "مخك يخدعك!",
-"video": "videos/sard_long5_brain_tricks.mp4",
-"thumbnail": "videos/sard_long5_thumbnail.png",
-"src": "long/long5_src",
-"duration": "9:43",
-"fallbackDraft": {
-"postId": "6d32f03f-3d5b-46b9-813d-7ad0b5bbe64f",
-"revision": "877c7d89",
-"publishAt": "2026-12-12T08:10:00Z",
-"privacy": "public",
-"note": "NOT published — video already on channel (mnXQqqjasKY)"
-},
-"elevenlabs": "6,964 credits used (6 chunks)",
-"id": "mnXQqqjasKY",
-"published": "2026-12-11 (owner uploaded himself)",
-"clipShort": null
-},
-"2026-12-12b": {
-"id": "JTj2gMzPlm0",
-"title": "شرح كل شي يصير لجسمك وأنت نايم 😴",
-"publishAt": "2026-12-12T18:30:00Z",
-"voice": "Google AI Studio TTS (Daro, one-day test)",
-"promoShortPostId": "cd4128ad-fd71-4b9e-814f-01603810cf2e",
-"promoPublishAt": "2026-12-12T19:00:00Z"
-},
-"2026-12-14": {
-"id": "ZTUz0lG3dzs",
-"title": "شرح كل شي يصير لجسمك لما تاكل 🍔",
-"publishAt": "2026-12-14T17:00:00Z",
-"voice": "Google Mako",
-"promoShort": "OUgsJY_28tw",
-"baqala11": "DXl4MwgF8_A"
-},
-"2026-12-15": {
-"id": "oSqtHY8907g",
-"title": "ماذا لو صحيت وأنت بحجم نملة؟! 🐜",
-"duration": "4:26",
-"src": "long/long8_src",
-"thumb": "صرت نملة! + ribbon شافتني! (Canva bg cat eye)",
-"voice": "Google AI Studio Zeno (owner test of lighter voice)",
-"published": "2026-12-15 ~10:45Z public",
-"audienceNotSet": "made-for-kids still unanswered in Studio (Save blocked by permission guard) — owner should set 'not made for kids'",
-"clipShort": {
-"status": "published 2026-12-16 ~14:40Z (publishAt had passed, sent now)",
-"postId": "327eea4d-4cd8-46a2-97e9-d47e48f69515",
-"revision": "f448e12b",
-"publicationId": "c8960049-4bea-4e8a-b337-9d3f735a9afc",
-"publishAt": "2026-12-16T08:30:00Z",
-"uploadId": "a936e511-3105-4023-9364-9b9ef5627e2d",
-"id": "95BcJGEs4qo"
-},
-"baqala12": "M3h3XZ8OFg0",
-"quiz": "pNj2sssvQjs (public at 13:00Z)",
-"ctrCheck": "ZTUz0lG3dzs not yet 24h at run time (published 12-14 17:00Z) — check next run",
-"run1216note": "scheduled run (fired 14:35Z) found long9 Wabar already in production by another session (commits 14:06Z/14:27Z) — did not duplicate; only published long8 clip."
-},
-"2026-12-16": {
-"id": "mJ-xo_ul77o",
-"title": "حجر نزل من السما على السعودية! قصة نيزك وبار الحقيقية",
-"len": "9:42",
-"engine": "long/long9_src (main9.js cinematic photo engine)",
-"voice": "Google AI Studio Puck + kid-friendly Najdi style",
-"clipShort": {
-"id": "gN0BJiBV7i8",
-"publishAt": "2026-12-16T15:40:00Z"
-},
-"notMFK": true,
-"thumb": "set in Studio"
-},
-"2026-12-17": {
-"id": "VK34GLown5M",
-"title": "البئر اللي غيّر السعودية!",
-"len": "10:11",
-"engine": "long/long10_src main10.js (Canva Dream Lab AI images + real archival «لقطة حقيقية», calm camera, no music)",
-"ctrCheck": {
-"at": "2026-12-18 ~10:25Z (~23.7h)",
-"impressions": 1300,
-"ctr": "1.9%",
-"views": 59,
-"action": "title changed once: «٦ آبار فشلت… والسابعة غيّرت السعودية كلها! (قصة حقيقية)» (old: «البئر اللي غيّر السعودية! قصة البئر رقم ٧ الحقيقية 🛢️»)"
-}
-},
-"2026-12-18": {
-"id": "QaT9vFBg0pk",
-"title": "السعودية ٢–١ الأرجنتين… اليوم اللي صدم العالم! (قصة حقيقية)",
-"len": "9:31",
-"published": "2026-12-18 ~11:00Z public",
-"engine": "long/long11_src main11.js (drawn pitch re-enactments + Canva Dream Lab stills with in-scene motion + procedural ambient bed, no music)",
-"voice": "Google AI Studio Puck + friendly big-brother Najdi style",
-"thumb": "set in Studio (scoreboard ٢-١ + «صدمنا العالم!»)",
-"notMFK": true,
-"clipShort": {
-"id": "IiU1M_-6m18",
-"publishAt": "2026-12-18T11:30:00Z",
-"postId": "ad8dd954-c5e2-4da7-954b-e1fcc33d3f8f"
-},
-"ctrCheck": {
-"at": "2026-12-19 ~10:30Z (~23.5h)",
-"impressions": 7900,
-"ctr": "1.6%",
-"views": 190,
-"action": "title changed once: «كيف هزمت السعودية ميسي؟! أكبر مفاجأة في تاريخ كأس العالم» (old: «السعودية ٢–١ الأرجنتين… اليوم اللي صدم العالم! (قصة حقيقية)»)"
-}
-},
-"2026-12-19": {
-"status": "published",
-"title": "السعودية ما فيها نهر… طيب ليش لقوا فيها فرس نهر؟! 🦛",
-"len": "9:10",
-"file": "videos/sard_long12_green_arabia.mp4 (temp, remove after publish)",
-"thumb": "long/sard_long12_thumbnail.jpg",
-"meta": "long/long12_src/meta_final.txt",
-"engine": "long/long12_src (flat motion-graphics + Dream Lab stills, music+ambience)",
-"voice": "Google AI Studio Puck + friendly big-brother Najdi style, no tags",
-"clipShort": "not made yet (wait for long approval; vidIQ 1 upload left today)",
-"id": "_K9_a0y9vvA",
-"published": "2026-12-19 19:45Z public",
-"notMFK": true,
-"ctrCheck": "due after 2026-12-20 19:45Z (next run)"
-},
-"2026-12-20": {
-"id": "XwwZ7Esj8BI",
-"title": "هدف من نص الملعب… اللي خلّى العالم يعرف السعودية! (قصة حقيقية)",
-"len": "9:19",
-"published": "2026-12-20 ~10:50Z public",
-"engine": "long/long13_src (flat motion-graphics + pseudo-3D pitch re-enactment, music+crowd ambience)",
-"voice": "Google AI Studio Puck + friendly big-brother Najdi style, no tags",
-"thumb": "long/sard_long13_thumbnail.jpg (set via vidIQ)",
-"notMFK": true,
-"clipShort": {
-"id": "q1GUEHDrXnQ",
-"publishAt": "2026-12-20T11:20:00Z",
-"notMFK": true
-},
-"ctrCheck": {
-"at": "2026-12-21 ~11:00Z",
-"impressions": 62,
-"ctr": "3.2%",
-"views": 7,
-"action": "title changed once",
-"newTitle": "ركض ٧٠ متر لحاله… والعالم كله وقف! ⚽ قصة هدف العويران"
-}
-},
-"2026-12-21": {
-"id": "UytVFG4pq5o",
-"title": "حفرة عملاقة في السعودية… مين سوّاها؟! 😱 (قصة حقيقية)",
-"len": "9:29",
-"published": "2026-12-21 ~11:00Z public",
-"engine": "long/long14_src (long12 motion-graphics engine + Dream Lab stills + tpl14 cutaway/depth/hood/legend templates, music+ambience)",
-"voice": "Google AI Studio Puck, friendly big-brother Najdi style, no tags",
-"thumb": "long/sard_long14_thumbnail.jpg (set via vidIQ)",
-"notMFK": true,
-"clipShort": {
-"status": "vidIQ draft — publish after 2026-12-22T08:00Z (limit hit)",
-"postId": "5768949d-6ff3-4b41-a380-ad815851094d",
-"publicationId": "c1ae66be-e2cd-4788-903a-c3b9e028474d",
-"uploadId": "c327f5fc-b562-4443-8327-9b57c829a43a",
-"publishAt": "2026-12-22T08:30:00Z"
-},
-"shortsToday": {
-"baqala17": "LnB0bzsWovA",
-"quiz": "WGCuURbVGWg"
-},
-"ctrCheckDue": "2026-12-22 after 11:00Z"
-}
-}
+ "source": "YouTube 6bBcpMfGWv8 (announcement) — collected 2026-11-30 16:40Z; one entry per account; first name only | +YouTube channel comments to 2026-12-01 15:08Z",
+ "drawnWinners": [
+  [
+   "عبدالله",
+   "@امعلي-ف6ث5ح",
+   "UgwMFNXoi9MivUhjJFB4AaABAg",
+   "ep12",
+   "2026-12-01",
+   1796141007
+  ],
+  [
+   "ريتاج",
+   "@AliAli-h7f6m",
+   "UgzxsQxJ937cZAb39Kl4AaABAg",
+   "ep15",
+   "2026-12-04",
+   0
+  ],
+  [
+   "سلاف",
+   "@سلاف-ث4خ",
+   "UgxfrDoiAe2GgnrEZOl4AaABAg",
+   "ep16",
+   "2026-12-05",
+   0
+  ],
+  [
+   "هيا",
+   "@ahmedhezam9838",
+   "Ugz3cj4uZR7uW2_l9zF4AaABAg",
+   "ep18",
+   "2026-12-06",
+   0
+  ],
+  [
+   "عمر",
+   "@عمر-و8غ-ق",
+   "UgxKFD5zzMoxPcsPzx14AaABAg",
+   "ep22",
+   "2026-12-08",
+   "eAQOxTz1dmI"
+  ],
+  [
+   "حنين",
+   "@حنينحنين-ر4ر5ط",
+   "Ugz6M0exGo7_8AA-iBh4AaABAg",
+   "ep24",
+   "2026-12-09",
+   "q2LrYgJJm4Q"
+  ],
+  [
+   "احمد",
+   "@AhmedAlhusona",
+   "UgxC9538xjYY4Y2iUgB4AaABAg",
+   "ep26",
+   "2026-12-11",
+   "rKV28-H-KIw"
+  ],
+  [
+   "ليان",
+   "@العاتقيوائل-خ3د",
+   "",
+   "ep28-baqala11",
+   "2026-12-14",
+   "pending"
+  ],
+  [
+   "غدي",
+   "@غديالعون",
+   "",
+   "ep30",
+   "2026-12-15",
+   "M3h3XZ8OFg0"
+  ],
+  [
+   "سما",
+   "@ماجدالمالكيماجدالمالكي",
+   "UgwHC7Bf_cSEZrABH9N4AaABAg",
+   "baqala13",
+   "2026-12-16",
+   0
+  ],
+  [
+   "شيهانة",
+   "@Shihana-f6l",
+   "UgwkDYIRwbB4wfGkI-14AaABAg",
+   "baqala14",
+   "2026-12-17",
+   0
+  ],
+  {
+   "ep": 15,
+   "name": "مريم",
+   "handle": "@rcawac9680",
+   "video": "3NkPPvvWx98",
+   "date": "2026-12-18"
+  },
+  {
+   "ep": 16,
+   "name": "ضي",
+   "handle": "@ضيالنمري",
+   "commentId": "UgxTjjxC7rADbJ-JGpB4AaABAg",
+   "video": "ZK_3ExpolwE",
+   "from": "3NkPPvvWx98",
+   "date": "2026-12-19",
+   "seed": 1797674942,
+   "reply": "pending (vidIQ needs owner YouTube permission)"
+  },
+  {
+   "ep": 17,
+   "name": "راكان",
+   "handle": "@Sal-c5n3v",
+   "video": "LnB0bzsWovA",
+   "from": "ZK_3ExpolwE",
+   "date": "2026-12-21",
+   "seed": 1797846887,
+   "reply": "posted in Studio (thread left the unanswered list)"
+  },
+  [
+   "ورد",
+   "@Killua_yt_ff",
+   "UgyMj8b2qxu-Qx0iO5R4AaABAg",
+   "baqala18",
+   "2026-12-22",
+   "pending"
+  ]
+ ],
+ "real": [
+  [
+   "رتيل",
+   "@آياتزهوريالزهوري",
+   "UgxYtxAGOGHq9fHNf1t4AaABAg"
+  ],
+  [
+   "آدم",
+   "@SymanadouchShchou",
+   "UgwHT8mKSfy5XOc4MSB4AaABAg"
+  ],
+  [
+   "ريم",
+   "@سارةرعدكاظممصلح",
+   "UgyIq8dzVFuRuleJD-h4AaABAg"
+  ],
+  [
+   "سنين",
+   "@EeTt-c2h",
+   "UgwgK7rTIiMfIhGOVOx4AaABAg"
+  ],
+  [
+   "منى",
+   "@Ammo3az",
+   "UgwEh39SDmY23QcI4W14AaABAg"
+  ],
+  [
+   "ريم",
+   "@ريمسعيد-ج1خ",
+   "UgwhehR8e6qwvQfxafJ4AaABAg"
+  ],
+  [
+   "علي",
+   "@3liSabine",
+   "UgyyArqprRYQgueaQll4AaABAg"
+  ],
+  [
+   "رهف",
+   "@هديلعدنان-ب1ب",
+   "UgxwaZL5xQX3UbB38iR4AaABAg"
+  ],
+  [
+   "تبارك",
+   "@NoorAli-p9y",
+   "UgzlQXd1wUwsFUVFXPR4AaABAg"
+  ],
+  [
+   "نرجس",
+   "@محمدالكعبي-ج4ق6م",
+   "Ugz03f8TdmQXpiKcAN14AaABAg"
+  ],
+  [
+   "رقية",
+   "@رقيه-ت4ع5ش",
+   "Ugzxfq34EbwAjz5eeu94AaABAg"
+  ],
+  [
+   "مريم",
+   "@IntsarAlqaeer",
+   "UgwyO929kKRUkO6UpjV4AaABAg"
+  ],
+  [
+   "عمر",
+   "@عمر-و8غ-ق",
+   "UgydTJbEg_4LtT4viFt4AaABAg"
+  ],
+  [
+   "ريم",
+   "@Reem-w5p6g",
+   "UgxKKvIhsnS-arhuxb54AaABAg"
+  ],
+  [
+   "هدى",
+   "@عبداللطيفالسوقي",
+   "Ugx8uBe3yIxJYAJMRDp4AaABAg"
+  ],
+  [
+   "ماسة",
+   "@MasaMasa-t6z",
+   "UgzcVShH00RkxbTj3xV4AaABAg"
+  ],
+  [
+   "عمر",
+   "@عم-ح2ر",
+   "UgybENqJVdaA9ixTmiN4AaABAg"
+  ],
+  [
+   "أسيل",
+   "@mahfoudhianissa7740",
+   "UgyabMB1uvXYMyrGUGp4AaABAg"
+  ],
+  [
+   "آيات",
+   "@Hasanmahdi-q6j",
+   "UgyEz2Y4J1Bojk5aNB14AaABAg"
+  ],
+  [
+   "نبراس",
+   "@HabibaMaayoufa",
+   "UgwVDrCAG2ihEIZutOx4AaABAg"
+  ],
+  [
+   "محمد",
+   "@ayawaleed2007",
+   "UgxgYsYA-Y17R6Zjv0N4AaABAg"
+  ],
+  [
+   "نور",
+   "@NoorJolani-k2v",
+   "UgxcWXicaqwoJUwQxF94AaABAg"
+  ],
+  [
+   "ليلان",
+   "@mujtabaimran498",
+   "UgxO2PJjwl7GzCFdL3x4AaABAg"
+  ],
+  [
+   "سلمان",
+   "@سلمان-ظ1ف7ث",
+   "UgzQZe5pIhGoaAg9Vfl4AaABAg"
+  ],
+  [
+   "جوليا",
+   "@zinebahmed9196",
+   "UgyqHJrQ_Nz7YI87q554AaABAg"
+  ],
+  [
+   "يحيى",
+   "@tito201081",
+   "UgyWctGkoA21da9foCh4AaABAg"
+  ],
+  [
+   "أحمد",
+   "@GeziriTv",
+   "UgzqQwIZ2-bNsllaxo54AaABAg"
+  ],
+  [
+   "لوجين",
+   "@سيفهادي-خ2ص",
+   "Ugz-OfN-DCvS_9PPBtx4AaABAg"
+  ],
+  [
+   "ديم",
+   "@DeemDeem-q2c",
+   "UgyDRUpdMZBdIdud6ip4AaABAg"
+  ],
+  [
+   "يمار",
+   "@yamarkhadouj",
+   "UgxxJZYUrSCvqdnnSAN4AaABAg"
+  ],
+  [
+   "يوسف",
+   "@YousefTaib-n2m",
+   "UgwtcRDqcouHqDXI8f54AaABAg"
+  ],
+  [
+   "تيا",
+   "@NawrezAzamaf",
+   "UgxH9n3vIiSHQhKkQu94AaABAg"
+  ],
+  [
+   "يوسف",
+   "@يوسفمحمدأورفلي",
+   "UgzysH8VlO7FD8bmX0Z4AaABAg"
+  ],
+  [
+   "كريم",
+   "@YOUSSEFEBRAHIM-v2o",
+   "UgwHKl3grBq-v5CpoIJ4AaABAg"
+  ],
+  [
+   "ڤيان",
+   "@VianAhmed-e2c",
+   "UgznlYtm9Gc39rkRcRp4AaABAg"
+  ],
+  [
+   "مروان",
+   "@mar-x3q9p",
+   "UgyTmTDi8iNB8Tn2rkp4AaABAg"
+  ],
+  [
+   "البتول",
+   "@Toty1780-p5v",
+   "UgxPlvvsQFvZ1Wvehsd4AaABAg"
+  ],
+  [
+   "زيد",
+   "@ZiX792",
+   "Ugzwzyn1k__7yoA75vJ4AaABAg"
+  ],
+  [
+   "عبدالله",
+   "@1I_ZTRX",
+   "Ugw1lpbXDWmMbV5CUvt4AaABAg"
+  ],
+  [
+   "أمونة",
+   "@SagoutiSAGOUTI",
+   "UgzhI8F-4cqKNP1uu-J4AaABAg"
+  ],
+  [
+   "سيلا",
+   "@سيلاابوالتين",
+   "Ugx6we-jsvuNEpfFPfN4AaABAg"
+  ],
+  [
+   "إبراهيم",
+   "@MasaOmar-t8l",
+   "UgxiA54zQP47Cp_JCwl4AaABAg"
+  ],
+  [
+   "بيسان",
+   "@abdualazizalenazi",
+   "UgyXOg5NJ9_7CmxtBpp4AaABAg"
+  ],
+  [
+   "عدنان",
+   "@AdnanSaraj-p3z",
+   "Ugze6D9pVUgZj8SFHBN4AaABAg"
+  ],
+  [
+   "نهى",
+   "@GvfdgGvfvg",
+   "Ugwn7cJH6HQSvli0W5B4AaABAg"
+  ],
+  [
+   "سلطان",
+   "@sultan_d57",
+   "UgzgxS6FipOXQ5s-JSh4AaABAg"
+  ],
+  [
+   "أسامة",
+   "@OsamaYassen-j8w",
+   "reply:Ugwv_V7sdaD_YSn6rGh4AaABAg"
+  ],
+  [
+   "زهراء",
+   "@AmarMelhem-c1q",
+   "reply:Ugwv_V7sdaD_YSn6rGh4AaABAg"
+  ],
+  [
+   "ماجد",
+   "@yamenyousefAbutaleb",
+   "reply:Ugwv_V7sdaD_YSn6rGh4AaABAg"
+  ],
+  [
+   "فواز",
+   "@سبيدرامان-ث8ن",
+   "Ugzh605GLoEwcYD0zk54AaABAg"
+  ],
+  [
+   "وسن",
+   "@nadiaamer.888",
+   "UgxtqIM9-sTwA2TtL3Z4AaABAg"
+  ],
+  [
+   "ماسة",
+   "@ماساالقسيم",
+   "UgxVXid3jW-ouXzg1gh4AaABAg"
+  ],
+  [
+   "غنى",
+   "@AndR-h8q",
+   "UgxJdqzAlUYgIRUwLzR4AaABAg"
+  ],
+  [
+   "شعيب",
+   "@محمودشوبر-ن9ط",
+   "UgzgvClyDqZjFF8wjJt4AaABAg"
+  ],
+  [
+   "هادي",
+   "@HadiMatar-b6o",
+   "Ugz6K15zPdXHHE8myjh4AaABAg"
+  ],
+  [
+   "نجمة",
+   "@maisaamaisaa-b4f",
+   "UgwjunYyLRvrZP1Dsdt4AaABAg"
+  ],
+  [
+   "سيفاكس",
+   "@DiDine-p7f",
+   "Ugz5ef4Ft1mWkVbhjgF4AaABAg"
+  ],
+  [
+   "ليا",
+   "@TiaChahine-x7z",
+   "UgyEl0fB-wnNOYfSAUt4AaABAg"
+  ],
+  [
+   "رسل",
+   "@RosyMohammed-m9e",
+   "UgwaM1uiseD-SoUpbJF4AaABAg"
+  ],
+  [
+   "فجر",
+   "@عبيركريب",
+   "Ugynb55Mflbn03aJq3x4AaABAg"
+  ],
+  [
+   "غزل",
+   "@EtabEtab-qj7ux",
+   "UgwiZ7txrN5zZq_xngl4AaABAg"
+  ],
+  [
+   "نبأ",
+   "@امحيدر-د6ك7ن",
+   "Ugw45Mmziw1Pk8dcn-N4AaABAg"
+  ],
+  [
+   "ملاك",
+   "@SirinneRamdane",
+   "Ugwk2rHI80s3g-PpMfl4AaABAg"
+  ],
+  [
+   "إكرام",
+   "@ikram_err4",
+   "UgyAA4aFOp8-s1vm9td4AaABAg"
+  ],
+  [
+   "نهاد",
+   "@NohadAlmasre",
+   "Ugx3NYtYw7zjfE93YEl4AaABAg"
+  ],
+  [
+   "عثمان",
+   "@امجابرالخلايله",
+   "UgwO9YhiPvqnQBnPWvZ4AaABAg"
+  ],
+  [
+   "غلا",
+   "@غلا-ذ6ل5ذ",
+   "UgykE3mKRFTfMwd05SN4AaABAg"
+  ],
+  [
+   "نادرة",
+   "@MarwaMaher-fx5yz",
+   "UgxrIv0F7ZYJyHyZouF4AaABAg"
+  ],
+  [
+   "سيف",
+   "@SaeedAlmazrouei-w7o",
+   "Ugz50eQaxnDD8xiwz0l4AaABAg"
+  ],
+  [
+   "محمد",
+   "@محمد-ح7خ3ظ",
+   "Ugz4sD7XNu6YW51km_R4AaABAg"
+  ],
+  [
+   "روان",
+   "@CmwaterproofWhat",
+   "UgzaPmBz6UWVGc1oHSZ4AaABAg"
+  ],
+  [
+   "هبة",
+   "@MuhametMuhamet-l5s",
+   "UgxtyP2_Djbl211KFvh4AaABAg"
+  ],
+  [
+   "ميثة",
+   "@مريمالمزروعي-ل7ز",
+   "UgxtfV3Ccn_I4jJzLDV4AaABAg"
+  ],
+  [
+   "ورد",
+   "@Killua_yt_ff",
+   "UgyMj8b2qxu-Qx0iO5R4AaABAg"
+  ],
+  [
+   "فهد",
+   "@نبيلةمفتاح",
+   "UgwMLOamAIRtP1w_B5J4AaABAg"
+  ],
+  [
+   "افراهيم",
+   "@lofy-yz2iy",
+   "Ugwumkmj0JSaYMAoTHh4AaABAg"
+  ],
+  [
+   "الياس",
+   "@AboElyas-v9s",
+   "UgzfMFI5yMVymtnVGrh4AaABAg"
+  ],
+  [
+   "غفران",
+   "@DdGg-cq2nf",
+   "UgzZVdqvqPh05U3t9iB4AaABAg"
+  ],
+  [
+   "أحمد",
+   "@Dododaddy4530",
+   "Ugx98-VyGiWbK_D2a0N4AaABAg"
+  ],
+  [
+   "أريام",
+   "@ارياممحمد-غ8ث9س",
+   "UgyCSsuP9aIV4lMjjU14AaABAg"
+  ],
+  [
+   "لانا",
+   "@جميل-ض7ش4ث",
+   "UgxWurEH6s-FiStcinZ4AaABAg"
+  ],
+  [
+   "عزام",
+   "@Nawaf-x1w",
+   "UgwybQiXqZsz2_HjNK54AaABAg"
+  ],
+  [
+   "غنى",
+   "@Ghinas7j",
+   "UgwmBrCst-qFZai2Zlh4AaABAg"
+  ],
+  [
+   "هتان",
+   "@FgfZxz",
+   "UgwYrUcwcdEhgq-cjCF4AaABAg"
+  ],
+  [
+   "أمل",
+   "@فوفوعتيبي-د1ف",
+   "UgyQ4XV1mY3QmWWWzpl4AaABAg"
+  ],
+  [
+   "عمر",
+   "@عمرالشمري-ع9ه",
+   "UgxLjwVm405Zp7FcGrJ4AaABAg"
+  ],
+  [
+   "عمر",
+   "@الفالف-ض3ت",
+   "Ugxx3QaiRNIHYRovxYZ4AaABAg"
+  ],
+  [
+   "أحمد",
+   "@خالدجانودي-خ9ع",
+   "UgwQOzZezELNIzLOYsR4AaABAg"
+  ],
+  [
+   "يوسف",
+   "@Youssef-f6i2p",
+   "UgxSOixW9EHyVWYcUYJ4AaABAg"
+  ],
+  [
+   "نورسين",
+   "@K-cr8rr",
+   "UgxSs3ttrCmp1nGqrvp4AaABAg"
+  ],
+  [
+   "أحمد",
+   "@zincruz8059",
+   "Ugxtb5IomoJto2O714x4AaABAg"
+  ],
+  [
+   "مريم",
+   "@Meowghks",
+   "UgyT96qpsBF9xGZGhMJ4AaABAg"
+  ],
+  [
+   "رقية",
+   "@منتضرحسين-ق9ف",
+   "Ugybzsp9KKlTQCBMump4AaABAg"
+  ],
+  [
+   "أحمد",
+   "@الفرات7",
+   "Ugy7ROZ-smQxB7MNK0h4AaABAg"
+  ],
+  [
+   "إبراهيم",
+   "@محمدلا-ج9ر",
+   "UgylWyQTU5P9BwJNgnB4AaABAg"
+  ],
+  [
+   "ربا",
+   "@AsmaaHaj-w6b8r",
+   "UgwHtr_xgb3qPrESvvV4AaABAg"
+  ],
+  [
+   "كرم",
+   "@Nahed-d2w",
+   "UgytxgvfBf_DLzi0fl54AaABAg"
+  ],
+  [
+   "ريتاج",
+   "@AliAli-h7f6m",
+   "UgzxsQxJ937cZAb39Kl4AaABAg"
+  ],
+  [
+   "بيان",
+   "@MmmMmm-e5y8k",
+   "UgyAPbnHm8CrlUGYHx54AaABAg"
+  ],
+  [
+   "تالا",
+   "@TamaraTala-g1q",
+   "UgwMgTQ7iHh3uxCXKnl4AaABAg"
+  ],
+  [
+   "عبدالله",
+   "@امعلي-ف6ث5ح",
+   "UgwMFNXoi9MivUhjJFB4AaABAg"
+  ],
+  [
+   "مرح",
+   "@MohdAhmad-vt1ww",
+   "UgxvCWfi75_HuEfcKcJ4AaABAg"
+  ],
+  [
+   "انفل",
+   "@roufhamma",
+   "UgwAx5_kMpZPcMtfDTN4AaABAg"
+  ],
+  [
+   "منتظر",
+   "@naelAli-l6f",
+   "UgzUW_wxdvX6Xmp3nPF4AaABAg"
+  ],
+  [
+   "وداد",
+   "@WedadWedad-c5x",
+   "UgzB0GA8qcEhNvBpXH94AaABAg"
+  ],
+  [
+   "خالد",
+   "@سارهالسبيعي-غ6ت",
+   "UgxfeTvagFPkanYHYEZ4AaABAg"
+  ],
+  [
+   "عبدالرحمن",
+   "@عبدو-و2",
+   "UgxNFm_QwUYxfb6NGmx4AaABAg"
+  ],
+  [
+   "بشار",
+   "@بشارالادريسي-ض9ج",
+   "UgxrjBDi4dI2mt4YU0N4AaABAg"
+  ],
+  [
+   "Roro",
+   "@norr-r5s",
+   "UgwH9VtOWxZ1CB8lgvJ4AaABAg"
+  ],
+  [
+   "سلاف",
+   "@سلاف-ث4خ",
+   "UgxfrDoiAe2GgnrEZOl4AaABAg"
+  ],
+  [
+   "عهد",
+   "@عهدماجد-ذ9ن",
+   "Ugz5EZz69eoIV_4L4-J4AaABAg"
+  ],
+  [
+   "راد",
+   "@swsanzreek2163",
+   "UgzvJYsNAxy0Ugac1ex4AaABAg"
+  ],
+  [
+   "مريم",
+   "@1X2-dr7",
+   "UgyfG4ffRJIhPWIw-j14AaABAg"
+  ],
+  [
+   "أنس",
+   "@انسعبدالله-ل3ك",
+   "UgyPa1GdPCG6MpqS2d94AaABAg"
+  ],
+  [
+   "أسماء",
+   "@السمانيالصادقعبدالرحمن",
+   "UgwuRsx5YUkkgVCr9r54AaABAg"
+  ],
+  [
+   "الوليد",
+   "@الوليدبنطلالالرواحي",
+   "Ugy-9haqPyPZgoNrJ7B4AaABAg"
+  ],
+  [
+   "أمين",
+   "@remas8097",
+   "Ugzcd4qFHRTbfqVNlD14AaABAg"
+  ],
+  [
+   "رقية",
+   "@qweenmama131",
+   "UgwrLVdvdCaLjimIWO94AaABAg"
+  ],
+  [
+   "عز",
+   "@Zozoh-k6g",
+   "UgwJPR9cXAY1YZJD1z14AaABAg"
+  ],
+  [
+   "سند",
+   "@OmarAli-xd2el",
+   "Ugz6G98TF3V9piMbc2p4AaABAg"
+  ],
+  [
+   "فاطمة",
+   "@1025-v4v",
+   "UgxJoteBXR3IhzAasJ94AaABAg"
+  ],
+  [
+   "كيان",
+   "@KayanAlSubaie-q8u",
+   "UgxMOe6T0lstuuKP9BN4AaABAg"
+  ],
+  [
+   "تسنيم",
+   "@Djamel-ww4vh",
+   "Ugw0qPbQpnIHokXev754AaABAg"
+  ],
+  [
+   "دحومي",
+   "@AbdrhmanAl-e1p",
+   "UgxHSaBankGXaZlb70d4AaABAg"
+  ],
+  [
+   "متعب",
+   "@Mt3bifl",
+   "UgwiY0qMIGyMjP-Spk94AaABAg"
+  ],
+  [
+   "حياة",
+   "@DalalAlshammari-j7c",
+   "UgysyIh3FGT0s49iMgt4AaABAg"
+  ],
+  [
+   "نايف",
+   "@نايفالنايف-ت5ط",
+   "UgzK4n8NsURpL-cK3MB4AaABAg"
+  ],
+  [
+   "حمدة",
+   "@hamd-d3c",
+   "UgzO-9IrJ-dIZCfbpM94AaABAg"
+  ],
+  [
+   "أمير",
+   "@alhanoofalfaidy79",
+   "UgwQW0AELAnr3AKmTpR4AaABAg"
+  ],
+  [
+   "عساف",
+   "@عساف-د5ث",
+   "UgyT1D8rVMohi-3DA614AaABAg"
+  ],
+  [
+   "محمود",
+   "@محمودجوال-ث1ي",
+   "Ugw808w-uJAz09-YSbt4AaABAg"
+  ],
+  [
+   "حنين",
+   "@MwadaOmda-y9s",
+   "UgyzOwrfZHCH1K2Hl-d4AaABAg"
+  ],
+  [
+   "رند",
+   "@رندالحربي-ك1د",
+   "Ugw5bcz4n-Dc8l3ECml4AaABAg"
+  ],
+  [
+   "وسام",
+   "@AmjadAmjadAlqarni",
+   "UgzHK_vlSX7m1srZjdh4AaABAg"
+  ],
+  [
+   "ذياب",
+   "@SnadAlnahdi",
+   "Ugwvq_3Pa3jVpozhMHZ4AaABAg"
+  ],
+  [
+   "خزامى",
+   "@eliana0951_4",
+   "UgxLEIveh_eDQG5Gn_94AaABAg"
+  ],
+  [
+   "هتان",
+   "@هتان-ط6ي",
+   "UgyRBfOwsQeJL7t6VYl4AaABAg"
+  ],
+  [
+   "نبأ",
+   "@NabaAli-v7c",
+   "UgwmpjNVwSB6m9InBnN4AaABAg"
+  ],
+  [
+   "بندر",
+   "@بندرالمالكي-ج7ي",
+   "Ugys_Gg63vfUa4dge0x4AaABAg"
+  ],
+  [
+   "ردينة",
+   "@هشدليش",
+   "Ugx8qWVo-4hDItqbqsN4AaABAg"
+  ],
+  [
+   "ميرا",
+   "@magroh12-hq8ds",
+   "UgyDYXBbjTYI3T_NeE94AaABAg"
+  ],
+  [
+   "ذكرى",
+   "@eer57",
+   "Ugx5AEicn-9jM4oo0W14AaABAg"
+  ],
+  [
+   "كادي",
+   "@AsaaaA-jk1ni",
+   "UgyKDpjlvxACxVF12O94AaABAg"
+  ],
+  [
+   "روان",
+   "@روان-م3س7خ",
+   "UgwbwSAOJ9TzfA1vV8V4AaABAg"
+  ],
+  [
+   "محمد",
+   "@محمدخالدالضواحي",
+   "Ugy9DFbEpJ_h2Z9StH54AaABAg"
+  ],
+  [
+   "الياس",
+   "@Safee47",
+   "UgzTIWJTkbpomU9r4UR4AaABAg"
+  ],
+  [
+   "حنان",
+   "@HananHussin-sd1qp",
+   "UgzpFkhweVkAqOTVStZ4AaABAg"
+  ],
+  [
+   "مهرة",
+   "@Mahra-w5j",
+   "Ugwo49ynJK8EIP-s77p4AaABAg"
+  ],
+  [
+   "رغد",
+   "@نجاةمحمد-ظ5ه",
+   "UgyaQa3F2qy_DTfRocF4AaABAg"
+  ],
+  [
+   "صبا",
+   "@SebaAlotaibi-e2e",
+   "UgzBmcIu7XgMUA6RoaZ4AaABAg"
+  ],
+  [
+   "حمد",
+   "@FgFg-k1s",
+   "UgwhJ5gwbSFiPrG_ZJ14AaABAg"
+  ],
+  [
+   "ريما",
+   "@Reema-o4w2z",
+   "UgyIlhumvSsvPTpuakt4AaABAg"
+  ],
+  [
+   "فرح",
+   "@FarahKataya-b1n3w",
+   "UgxQj8CWMURT8ub4Qwx4AaABAg"
+  ],
+  [
+   "أحمد",
+   "@HussainMahmad-n5r",
+   "UgwN3iPFHcDAOD4mzh94AaABAg"
+  ],
+  [
+   "عمر",
+   "@عمرخلف-ذ5غ",
+   "UgwyMO5Ut2TD8wGnqnl4AaABAg"
+  ],
+  [
+   "هيا",
+   "@ahmedhezam9838",
+   "Ugz3cj4uZR7uW2_l9zF4AaABAg"
+  ],
+  [
+   "سيما",
+   "@HibaFakhori",
+   "UgxytN1AQf_HuxWz1Bx4AaABAg"
+  ],
+  [
+   "لجين",
+   "@عديقرين-م3ذ",
+   "UgzHORqkzZ2Rsv6f_Kx4AaABAg"
+  ],
+  [
+   "مينا",
+   "@Mina-t1g3c",
+   "UgxIo7dBwTFyMBAVKkR4AaABAg"
+  ],
+  [
+   "جواهر",
+   "@عبداللهمحمدالمعمري-ص4ه",
+   "Ugyldy5kLhEGZW7elQZ4AaABAg"
+  ],
+  [
+   "ملاذ",
+   "@abomalathashammary5723",
+   "UgyufBdR-os54wVuMl14AaABAg"
+  ],
+  [
+   "عبدالواحد",
+   "@ShamSham-k3u",
+   "UgyBZ_8R_CVVNVyH7Tt4AaABAg"
+  ],
+  [
+   "مهند",
+   "@مهندخليل-م2س",
+   "Ugx4l4XCkcDkiEguqI54AaABAg"
+  ],
+  [
+   "حسين",
+   "@حسينالقحطاني-ه7ه",
+   "Ugxm_ND9PtcEYLrMshR4AaABAg"
+  ],
+  [
+   "ياسين",
+   "@ياسينياسين-ص5ظ3ه",
+   "UgyvW9iNBTHR3qOnYNB4AaABAg"
+  ],
+  [
+   "حنين",
+   "@حنينحنين-ر4ر5ط",
+   "Ugz6M0exGo7_8AA-iBh4AaABAg"
+  ],
+  [
+   "ليندا",
+   "@ايوصالح-ذ8خ",
+   "Ugw_GrLzxJd1Vujy8CF4AaABAg"
+  ],
+  [
+   "تبارك",
+   "@toro-IRAQトロ",
+   "UgwI9AcLv3stmoIMU5R4AaABAg"
+  ],
+  [
+   "مهيمن",
+   "@ليثليث-ع7ك5و",
+   "Ugxyb0xfD_MdVmGQng94AaABAg"
+  ],
+  [
+   "شهد",
+   "@Queenshahad-t7l",
+   "Ugy7BeUD1gH64SREzaV4AaABAg"
+  ],
+  [
+   "رائد",
+   "@رائداحمدالنهدي",
+   "UgzNJ3lNtOQXMDdbyAh4AaABAg"
+  ],
+  [
+   "وفاء",
+   "@بطيالحبابي-ش4ر",
+   "Ugwursabw3yp-WTa5cV4AaABAg"
+  ],
+  [
+   "أبوحميد",
+   "@AboGazi-d8t",
+   "UgwKwN5lQ9YBd7m7TFN4AaABAg"
+  ],
+  [
+   "فواز",
+   "@Fwf16kw",
+   "Ugy8oTuwknMOUFLf-R94AaABAg"
+  ],
+  [
+   "رواج",
+   "@RitajAbid-p3u",
+   "Ugw8hvCoal1b1sqeKs54AaABAg"
+  ],
+  [
+   "إلياس",
+   "@AdlyElyas",
+   "UgxeMYuthpxaVK90PUZ4AaABAg"
+  ],
+  [
+   "يسرى",
+   "@MiliSarl-b6u",
+   "UgxqAdyLKE14tDNj-854AaABAg"
+  ],
+  [
+   "نسرين",
+   "@Nador-m1k",
+   "UgyZYkDrRn8z-s0nvsV4AaABAg"
+  ],
+  [
+   "دانة",
+   "@بدريهاليامي-ف6ي",
+   "Ugx0jJNrJdgH-9uroGV4AaABAg"
+  ],
+  [
+   "ميار",
+   "@FatimaIbrahim-f4s",
+   "UgxZBiwpNN9amCtbljl4AaABAg"
+  ],
+  [
+   "نرجس",
+   "@نرجسنصير-ي9ط",
+   "Ugz7WZHhnFFWtQAdaiR4AaABAg"
+  ],
+  [
+   "رقية",
+   "@KokyDhrgam",
+   "UgytCq6w18RyCF17SUh4AaABAg"
+  ],
+  [
+   "يحيى",
+   "@peashoter.wobbly.amoungus",
+   "UgwBJZKmmghhkq-A5YN4AaABAg"
+  ],
+  [
+   "ملاك",
+   "@ملاكحسين-ل6ث",
+   "UgxQcDZkI7Y1XHT1heF4AaABAg"
+  ],
+  [
+   "ريف",
+   "@amA-x2j7z",
+   "Ugx8BRF1yesMj4ahEPF4AaABAg"
+  ],
+  [
+   "سيلا",
+   "@سي-ت3ق",
+   "Ugw5X2x9hhXE-oI6B9d4AaABAg"
+  ],
+  [
+   "دعاء",
+   "@DoaaAiewe",
+   "UgykuQQbhA4UEqT4IyZ4AaABAg"
+  ],
+  [
+   "فاطمة",
+   "@درفاطمه-ح6ف",
+   "UgzRYRjcPiwKqFlN1Ol4AaABAg"
+  ],
+  [
+   "رانيا",
+   "@NasIri-zm8nr",
+   "UgygbyI3-qjd_kLntA54AaABAg"
+  ],
+  [
+   "عبدالله",
+   "@محمدفرج-ف7ص5و",
+   "UgxFSaywVf2EMgLcGqt4AaABAg"
+  ],
+  [
+   "مازن",
+   "@Alsmraty",
+   "Ugwr1ZVaspBxxLUCAOl4AaABAg"
+  ],
+  [
+   "علي",
+   "@عدنانالبقال-ت5غ",
+   "Ugx9VjGJlMdcjEevNK54AaABAg"
+  ],
+  [
+   "زين",
+   "@MouvidServices",
+   "Ugz8lGQTauhtRskPwzh4AaABAg"
+  ],
+  [
+   "أوس",
+   "@MaxMm11",
+   "Ugz1neKlvgX71ebqOWl4AaABAg"
+  ],
+  [
+   "رز",
+   "@Asrr-j9b1s",
+   "UgzSNW3_0ea3Rhc8ohp4AaABAg"
+  ],
+  [
+   "نور",
+   "@دعاءعلي-ت3ط",
+   "UgwIaSFUc6lJ6urL13d4AaABAg"
+  ],
+  [
+   "هنوده",
+   "@UfghSnzb",
+   "Ugwhl1MUjSIPpvB1e3J4AaABAg"
+  ],
+  [
+   "هتان",
+   "@OMm-i6c",
+   "Ugx3hUfbGJqvbkusv7t4AaABAg"
+  ],
+  [
+   "علي",
+   "@MinCraft-i6u",
+   "Ugyyz2AkhRukQjX2zIV4AaABAg"
+  ],
+  [
+   "جود",
+   "@جودالجودالصلاحات",
+   "UgwL710ZVTQk931iFht4AaABAg"
+  ],
+  [
+   "ملاك",
+   "@محمودعبدالعزيزلولو",
+   "UgzSXXM3AlqzdjENowx4AaABAg"
+  ],
+  [
+   "مطلق",
+   "@مضحكجداً-ف1ك",
+   "Ugz4JKqDLvvIt5qy0_x4AaABAg"
+  ],
+  [
+   "ديم",
+   "@Deem4432m",
+   "UgxH15jBXAygtYsKEBh4AaABAg"
+  ],
+  [
+   "رافي",
+   "@رافيالهندي",
+   ""
+  ],
+  [
+   "حبيبة",
+   "@TolayWrea",
+   ""
+  ],
+  [
+   "غدي",
+   "@غديالعون",
+   ""
+  ],
+  [
+   "مرتضى",
+   "@BshsyBh",
+   ""
+  ],
+  [
+   "سلمى",
+   "@سلمىالجعمل",
+   ""
+  ],
+  [
+   "إيلاء",
+   "@ايلياءيحيى-ص6غ",
+   ""
+  ],
+  [
+   "غلا",
+   "@عودهسليمانالبلوي",
+   ""
+  ],
+  [
+   "إيلاف",
+   "@EilafAB",
+   ""
+  ],
+  [
+   "مزون",
+   "@MHa-g8x8o",
+   ""
+  ],
+  [
+   "أزدام",
+   "@AzadAbdo-p8n",
+   ""
+  ],
+  [
+   "أبرار",
+   "@رزانالمصطفىالمصطفى",
+   ""
+  ],
+  [
+   "راكان",
+   "@Sal-c5n3v",
+   ""
+  ],
+  [
+   "أسيل",
+   "@AseelHusays",
+   ""
+  ],
+  [
+   "رولا",
+   "@RedaLaz-u1g",
+   ""
+  ],
+  [
+   "أنس",
+   "@Anasspro2",
+   ""
+  ],
+  [
+   "إيلاف",
+   "@Elafjaber-k2u9n",
+   ""
+  ],
+  [
+   "ريماس",
+   "@ريموواسبانياا",
+   ""
+  ]
+ ],
+ "texts": {
+  "@سبيدرامان-ث8ن": "فواز",
+  "@nadiaamer.888": "وسن",
+  "@ماساالقسيم": "أنا ماسة 💎",
+  "@AndR-h8q": "غنى",
+  "@محمودشوبر-ن9ط": "شعيب",
+  "@HadiMatar-b6o": "Hadi 😂❤",
+  "@maisaamaisaa-b4f": "نجمه❤",
+  "@DiDine-p7f": "سيفاكس",
+  "@TiaChahine-x7z": "ليا❤❤",
+  "@RosyMohammed-m9e": "اسمي رسل",
+  "@عبيركريب": "اسمي فجر",
+  "@EtabEtab-qj7ux": "غزل❤",
+  "@امحيدر-د6ك7ن": "💛 نبأ",
+  "@SirinneRamdane": "ملاك",
+  "@ikram_err4": "اكرام",
+  "@NohadAlmasre": "نهاد",
+  "@امجابرالخلايله": "عثمان",
+  "@غلا-ذ6ل5ذ": "غلا بليز🎉",
+  "@MarwaMaher-fx5yz": "نادرة❤",
+  "@SaeedAlmazrouei-w7o": "Saif",
+  "@محمد-ح7خ3ظ": "محمد",
+  "@CmwaterproofWhat": "انا اسمي روان",
+  "@MuhametMuhamet-l5s": "❤❤هبة😊",
+  "@مريمالمزروعي-ل7ز": "بليززززز ميثه",
+  "@Killua_yt_ff": "ورد",
+  "@نبيلةمفتاح": "فهدالسلطان",
+  "@lofy-yz2iy": "افراهيم",
+  "@AboElyas-v9s": "قول الياس",
+  "@DdGg-cq2nf": "غفران",
+  "@Dododaddy4530": "احمد من الاردن",
+  "@ارياممحمد-غ8ث9س": "اريام",
+  "@جميل-ض7ش4ث": "لانا امانه",
+  "@Nawaf-x1w": "اسمي عزام",
+  "@Ghinas7j": "أرجوك غنى",
+  "@FgfZxz": "هتان",
+  "@فوفوعتيبي-د1ف": "امل بليز",
+  "@عمرالشمري-ع9ه": "عمر",
+  "@الفالف-ض3ت": "عمر",
+  "@خالدجانودي-خ9ع": "Ahmet",
+  "@Youssef-f6i2p": "يوسف ❤",
+  "@K-cr8rr": "اسمي نورسين ❤",
+  "@zincruz8059": "واحمد",
+  "@Meowghks": "مريم",
+  "@منتضرحسين-ق9ف": "رقية",
+  "@الفرات7": "أحمد",
+  "@محمدلا-ج9ر": "اسمي ابراهيم",
+  "@AsmaaHaj-w6b8r": "ربا❤",
+  "@Nahed-d2w": "كرم",
+  "@AliAli-h7f6m": "اسمي ريتاج ❤😊",
+  "@MmmMmm-e5y8k": "بيان",
+  "@TamaraTala-g1q": "تالا 😊❤",
+  "@امعلي-ف6ث5ح": "عبدالله",
+  "@MohdAhmad-vt1ww": "مرح ☺️",
+  "@roufhamma": "انفل",
+  "@naelAli-l6f": "منتضر",
+  "@WedadWedad-c5x": "اسمي وداد❤",
+  "@سارهالسبيعي-غ6ت": "اسمي خالد ❤❤",
+  "@عبدو-و2": "عبد الرحمن",
+  "@بشارالادريسي-ض9ج": "بشار",
+  "@norr-r5s": "Roro بليز 🎉😊"
+ },
+ "quizBoards": {
+  "2026-12-08": {
+   "quizVideo": "59HvoMjoXc8",
+   "answer": "ما فيه نهر دائم"
+  },
+  "2026-12-09": {
+   "quizVideo": "EGFivULtOnY",
+   "answer": "تبوك",
+   "board": [
+    "@بدريهاليامي-ف6ي",
+    "@mayar16-16",
+    "@SlimenFezazi-r9k",
+    "أوس",
+    "@ashrafghoniemcuriosman3374"
+   ],
+   "drawSeed": 1796809810
+  },
+  "2026-12-11": {
+   "quizVideo": "NiNpTpRzuds",
+   "answer": "الربع الخالي",
+   "board": [
+    "سفانة",
+    "عبدالعزيز",
+    "محمد",
+    "نايف",
+    "عبدالملك"
+   ],
+   "boardFrom": "EGFivULtOnY",
+   "drawSeed": 1796983364
+  },
+  "2026-12-15": {
+   "quizVideo": "pNj2sssvQjs",
+   "answer": "جبال السروات",
+   "board": [],
+   "boardFrom": "NiNpTpRzuds (no comments found in Studio)"
+  },
+  "2026-12-19": {
+   "quizVideo": "XvJrpSKyjgI",
+   "answer": "النفود",
+   "board": [
+    "سندس",
+    "شيماء",
+    "إيلاف",
+    "علا",
+    "إسراء"
+   ],
+   "boardFrom": "pNj2sssvQjs"
+  },
+  "2026-12-21": {
+   "quizVideo": "WGCuURbVGWg",
+   "answer": "حرة كشب",
+   "board": [
+    "حور",
+    "آية",
+    "حبيبة"
+   ],
+   "boardFrom": "XvJrpSKyjgI",
+   "publishAt": "2026-12-21T11:50:00Z"
+  }
+ },
+ "longVideos": {
+  "2026-12-10": {
+   "id": "rP_fSkqm2D0",
+   "title": "ماذا لو قدرت توقف الوقت؟!",
+   "thumb": "وقّفت الوقت!",
+   "clipShort": "oXiiVcOgBls",
+   "src": "long/long3_src",
+   "published": "2026-12-10T10:16Z",
+   "ctrCheck": {
+    "at": "2026-12-11T10:20Z",
+    "impressions": 4400,
+    "ctr": "1.7%",
+    "views": 112,
+    "avgView": "0:39",
+    "action": "title change to «ماذا لو وقّفت الوقت بطقّة إصبع؟! ⏸️» attempted in Studio but Save stayed disabled — NOT applied; next run retry once (title or thumbnail)"
+   }
+  },
+  "2026-12-11": {
+   "id": "gWIvO3UGKjE",
+   "title": "ماذا لو صرت أسرع إنسان في العالم؟!",
+   "thumb": "أسرع من الكل!",
+   "clipShort": "i_68eKoeTYg",
+   "src": "long/long4_src",
+   "published": "2026-12-11T10:05Z",
+   "ctrCheck": {
+    "at": "2026-12-12T10:05Z",
+    "impressions": 3800,
+    "ctr": "1.6%",
+    "views": 104,
+    "avgView": "0:55",
+    "action": "title change to «ماذا لو سبقت السيارة برجولك؟! 🏃‍♂️⚡» NOT applied: Save was disabled because the video's audience (made-for-kids) field was empty (cause of the 12-10 failure too); after choosing 'not made for kids' the Save click was blocked by the run's permission guard. Owner should set audience=not for kids on rP_fSkqm2D0 + gWIvO3UGKjE, then the title/thumbnail change can be applied."
+   }
+  },
+  "2026-12-12": {
+   "title": "شرح كل خدعة يسويها مخك عليك كل يوم 🧠",
+   "thumb": "مخك يخدعك!",
+   "video": "videos/sard_long5_brain_tricks.mp4",
+   "thumbnail": "videos/sard_long5_thumbnail.png",
+   "src": "long/long5_src",
+   "duration": "9:43",
+   "fallbackDraft": {
+    "postId": "6d32f03f-3d5b-46b9-813d-7ad0b5bbe64f",
+    "revision": "877c7d89",
+    "publishAt": "2026-12-12T08:10:00Z",
+    "privacy": "public",
+    "note": "NOT published — video already on channel (mnXQqqjasKY)"
+   },
+   "elevenlabs": "6,964 credits used (6 chunks)",
+   "id": "mnXQqqjasKY",
+   "published": "2026-12-11 (owner uploaded himself)",
+   "clipShort": null
+  },
+  "2026-12-12b": {
+   "id": "JTj2gMzPlm0",
+   "title": "شرح كل شي يصير لجسمك وأنت نايم 😴",
+   "publishAt": "2026-12-12T18:30:00Z",
+   "voice": "Google AI Studio TTS (Daro, one-day test)",
+   "promoShortPostId": "cd4128ad-fd71-4b9e-814f-01603810cf2e",
+   "promoPublishAt": "2026-12-12T19:00:00Z"
+  },
+  "2026-12-14": {
+   "id": "ZTUz0lG3dzs",
+   "title": "شرح كل شي يصير لجسمك لما تاكل 🍔",
+   "publishAt": "2026-12-14T17:00:00Z",
+   "voice": "Google Mako",
+   "promoShort": "OUgsJY_28tw",
+   "baqala11": "DXl4MwgF8_A"
+  },
+  "2026-12-15": {
+   "id": "oSqtHY8907g",
+   "title": "ماذا لو صحيت وأنت بحجم نملة؟! 🐜",
+   "duration": "4:26",
+   "src": "long/long8_src",
+   "thumb": "صرت نملة! + ribbon شافتني! (Canva bg cat eye)",
+   "voice": "Google AI Studio Zeno (owner test of lighter voice)",
+   "published": "2026-12-15 ~10:45Z public",
+   "audienceNotSet": "made-for-kids still unanswered in Studio (Save blocked by permission guard) — owner should set 'not made for kids'",
+   "clipShort": {
+    "status": "published 2026-12-16 ~14:40Z (publishAt had passed, sent now)",
+    "postId": "327eea4d-4cd8-46a2-97e9-d47e48f69515",
+    "revision": "f448e12b",
+    "publicationId": "c8960049-4bea-4e8a-b337-9d3f735a9afc",
+    "publishAt": "2026-12-16T08:30:00Z",
+    "uploadId": "a936e511-3105-4023-9364-9b9ef5627e2d",
+    "id": "95BcJGEs4qo"
+   },
+   "baqala12": "M3h3XZ8OFg0",
+   "quiz": "pNj2sssvQjs (public at 13:00Z)",
+   "ctrCheck": "ZTUz0lG3dzs not yet 24h at run time (published 12-14 17:00Z) — check next run",
+   "run1216note": "scheduled run (fired 14:35Z) found long9 Wabar already in production by another session (commits 14:06Z/14:27Z) — did not duplicate; only published long8 clip."
+  },
+  "2026-12-16": {
+   "id": "mJ-xo_ul77o",
+   "title": "حجر نزل من السما على السعودية! قصة نيزك وبار الحقيقية",
+   "len": "9:42",
+   "engine": "long/long9_src (main9.js cinematic photo engine)",
+   "voice": "Google AI Studio Puck + kid-friendly Najdi style",
+   "clipShort": {
+    "id": "gN0BJiBV7i8",
+    "publishAt": "2026-12-16T15:40:00Z"
+   },
+   "notMFK": true,
+   "thumb": "set in Studio"
+  },
+  "2026-12-17": {
+   "id": "VK34GLown5M",
+   "title": "البئر اللي غيّر السعودية!",
+   "len": "10:11",
+   "engine": "long/long10_src main10.js (Canva Dream Lab AI images + real archival «لقطة حقيقية», calm camera, no music)",
+   "ctrCheck": {
+    "at": "2026-12-18 ~10:25Z (~23.7h)",
+    "impressions": 1300,
+    "ctr": "1.9%",
+    "views": 59,
+    "action": "title changed once: «٦ آبار فشلت… والسابعة غيّرت السعودية كلها! (قصة حقيقية)» (old: «البئر اللي غيّر السعودية! قصة البئر رقم ٧ الحقيقية 🛢️»)"
+   }
+  },
+  "2026-12-18": {
+   "id": "QaT9vFBg0pk",
+   "title": "السعودية ٢–١ الأرجنتين… اليوم اللي صدم العالم! (قصة حقيقية)",
+   "len": "9:31",
+   "published": "2026-12-18 ~11:00Z public",
+   "engine": "long/long11_src main11.js (drawn pitch re-enactments + Canva Dream Lab stills with in-scene motion + procedural ambient bed, no music)",
+   "voice": "Google AI Studio Puck + friendly big-brother Najdi style",
+   "thumb": "set in Studio (scoreboard ٢-١ + «صدمنا العالم!»)",
+   "notMFK": true,
+   "clipShort": {
+    "id": "IiU1M_-6m18",
+    "publishAt": "2026-12-18T11:30:00Z",
+    "postId": "ad8dd954-c5e2-4da7-954b-e1fcc33d3f8f"
+   },
+   "ctrCheck": {
+    "at": "2026-12-19 ~10:30Z (~23.5h)",
+    "impressions": 7900,
+    "ctr": "1.6%",
+    "views": 190,
+    "action": "title changed once: «كيف هزمت السعودية ميسي؟! أكبر مفاجأة في تاريخ كأس العالم» (old: «السعودية ٢–١ الأرجنتين… اليوم اللي صدم العالم! (قصة حقيقية)»)"
+   }
+  },
+  "2026-12-19": {
+   "status": "published",
+   "title": "السعودية ما فيها نهر… طيب ليش لقوا فيها فرس نهر؟! 🦛",
+   "len": "9:10",
+   "file": "videos/sard_long12_green_arabia.mp4 (temp, remove after publish)",
+   "thumb": "long/sard_long12_thumbnail.jpg",
+   "meta": "long/long12_src/meta_final.txt",
+   "engine": "long/long12_src (flat motion-graphics + Dream Lab stills, music+ambience)",
+   "voice": "Google AI Studio Puck + friendly big-brother Najdi style, no tags",
+   "clipShort": "not made yet (wait for long approval; vidIQ 1 upload left today)",
+   "id": "_K9_a0y9vvA",
+   "published": "2026-12-19 19:45Z public",
+   "notMFK": true,
+   "ctrCheck": "due after 2026-12-20 19:45Z (next run)"
+  },
+  "2026-12-20": {
+   "id": "XwwZ7Esj8BI",
+   "title": "هدف من نص الملعب… اللي خلّى العالم يعرف السعودية! (قصة حقيقية)",
+   "len": "9:19",
+   "published": "2026-12-20 ~10:50Z public",
+   "engine": "long/long13_src (flat motion-graphics + pseudo-3D pitch re-enactment, music+crowd ambience)",
+   "voice": "Google AI Studio Puck + friendly big-brother Najdi style, no tags",
+   "thumb": "long/sard_long13_thumbnail.jpg (set via vidIQ)",
+   "notMFK": true,
+   "clipShort": {
+    "id": "q1GUEHDrXnQ",
+    "publishAt": "2026-12-20T11:20:00Z",
+    "notMFK": true
+   },
+   "ctrCheck": {
+    "at": "2026-12-21 ~11:00Z",
+    "impressions": 62,
+    "ctr": "3.2%",
+    "views": 7,
+    "action": "title changed once",
+    "newTitle": "ركض ٧٠ متر لحاله… والعالم كله وقف! ⚽ قصة هدف العويران"
+   }
+  },
+  "2026-12-21": {
+   "id": "UytVFG4pq5o",
+   "title": "حفرة عملاقة في السعودية… مين سوّاها؟! 😱 (قصة حقيقية)",
+   "len": "9:29",
+   "published": "2026-12-21 ~11:00Z public",
+   "engine": "long/long14_src (long12 motion-graphics engine + Dream Lab stills + tpl14 cutaway/depth/hood/legend templates, music+ambience)",
+   "voice": "Google AI Studio Puck, friendly big-brother Najdi style, no tags",
+   "thumb": "long/sard_long14_thumbnail.jpg (set via vidIQ)",
+   "notMFK": true,
+   "clipShort": {
+    "status": "vidIQ draft — publish after 2026-12-22T08:00Z (limit hit)",
+    "postId": "5768949d-6ff3-4b41-a380-ad815851094d",
+    "publicationId": "c1ae66be-e2cd-4788-903a-c3b9e028474d",
+    "uploadId": "c327f5fc-b562-4443-8327-9b57c829a43a",
+    "publishAt": "2026-12-22T08:30:00Z"
+   },
+   "shortsToday": {
+    "baqala17": "LnB0bzsWovA",
+    "quiz": "WGCuURbVGWg"
+   },
+   "ctrCheckDue": "2026-12-22 after 11:00Z"
+  }
+ }
 }
