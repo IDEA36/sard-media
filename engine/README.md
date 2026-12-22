@@ -361,3 +361,7 @@ REFERENCE VIDEOS (study camera/editing): _RZacypQOxE, GAybZ7Ph4TU, 6EGqV6Jr7iA �
 - Monetization: YouTube «inauthentic content» (mass-produced / template with little variation). Baqala must vary: new story, new trick, real voice/commentary, different scenes each episode; never the same template with only a name swap.
 - Series proposal: «أشياء تسويها كل يوم… وما تدري ليش!» (everyday objects/habits secrets).
 - 12-22: Baqala template must change: new look/scenes/structure each episode. Before applying for YPP (only when ~4K hrs): set the most identical/weak shorts (early سؤال اليوم + look-alike baqala) to PRIVATE (not delete). Shorts watch time doesn't count to 4K anyway.
+
+## 📝 2026-12-22 OWNER RULE (from 12-23 on) — names short OPENING is fixed, template varies
+- First seconds of EVERY names short MUST be: «اكتب اسمك!» hook → why: «عشان يطلع اسمك في قائمة المتابعين» → «وهذي قائمة متابعين أمس» (show yesterday's names list) → then draw/winner → then the new story/trick.
+- This opening is what brought the views. Keep it every day; only change look/setting/story/colors after it.
