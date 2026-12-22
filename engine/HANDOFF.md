@@ -32,3 +32,4 @@ All rules: engine/README.md (read the 🛑 OWNER FEEDBACK sections at the bottom
 - Upcoming ideas list: السعودية ٢–١ الأرجنتين (next), Chile miners rescue, Hudson river landing, more Saudi true stories (pilot/soldier/captain), ماذا لو comparisons.
 - Owner wants to SEE progress: send ntfy pings per stage + a short Arabic status.
 - 12-19 long12 green Arabia published _K9_a0y9vvA (NOT_MFK set).
+- 2026-12-22 DONE (manual): long15 «١٢ شي تسويها كل يوم… وما تدري ليش!» OS20OVhhoSo (7:20, NEW everyday-secrets series, in-house flat cartoon engine long/long15_src tpl15.js, Canva+AI Studio images locked) + baqala18 «حيل الكاشير» XU7MP_1JtUU (new supermarket template, winner ورد @Killua_yt_ff, reply NOT posted yet). Both NOT_MFK. Voice: Gemini 3.8 Flash TTS Puck, style in Style box only; 'لايك' cut (English). vidIQ credits 1 left.
