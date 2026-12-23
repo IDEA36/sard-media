@@ -1,0 +1,67 @@
+// ===== ep19 — حيل البقالة | الحلقة ١٩: حيلة الملصق (fixed opening: اكتب اسمك → ليش → قائمة أمس → السحب) =====
+const milk=(s=1,tag=1)=>`<g transform="scale(${s})"><path d="M-55 -200 L55 -200 L70 -150 L70 60 L-70 60 L-70 -150Z" fill="#F2F2F0" stroke="#1C1C1E" stroke-width="7"/><rect x="-70" y="-110" width="140" height="80" fill="#2F6BFF"/><text y="-58" text-anchor="middle" font-size="34" fill="#fff" ${FT} direction="rtl">حليب</text>${tag?tagS('٢ ر.س',0,10):''}</g>`;
+const tagS=(txt,x,y,r=0,s=1)=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})"><rect x="-62" y="-30" width="124" height="60" rx="10" fill="#FFD23F" stroke="#1C1C1E" stroke-width="5"/><text y="14" text-anchor="middle" font-size="36" fill="#1C1C1E" ${FT} direction="rtl">${txt}</text></g>`;
+const choco=(s=1,tag='')=>`<g transform="scale(${s})"><rect x="-190" y="-150" width="380" height="250" rx="22" fill="#7B3F1E" stroke="#1C1C1E" stroke-width="8"/><rect x="-170" y="-130" width="340" height="80" rx="14" fill="#C23B30"/><text y="-74" text-anchor="middle" font-size="50" fill="#FFD23F" ${FT} direction="rtl">شوكولاتة</text>
+ ${[...Array(6)].map((_,i)=>`<rect x="${-160+(i%3)*110}" y="${-30+Math.floor(i/3)*60}" width="90" height="48" rx="8" fill="#5a2c14"/>`).join('')}
+ <g transform="translate(120 70)"><rect x="-56" y="-22" width="112" height="44" fill="#fff"/>${[...Array(12)].map((_,i)=>`<rect x="${-48+i*8}" y="-16" width="${i%3?3:5}" height="32" fill="#1C1C1E"/>`).join('')}</g>${tag?tagS(tag,-110,60,-8):''}</g>`;
+const peel=(t,t0)=>{const k=EIO((t-t0)/1.4);if(t<t0)return '';const x=lerp(480,700,k),y=lerp(1010,980,k)-Math.sin(k*Math.PI)*260;return tagS('٢ ر.س',x,y,lerp(0,-8,k)+Math.sin(t*10)*3,1.2)+g(x+40,y+30,.9,`<ellipse rx="34" ry="24" fill="${SKIN2}" stroke="#1C1C1E" stroke-width="5"/>`)};
+const scanner=(t,on)=>`<g><rect x="-60" y="-40" width="120" height="80" rx="16" fill="#2A2A2E" stroke="#1C1C1E" stroke-width="6"/><path d="M-20 40 L-30 150 H30 L20 40Z" fill="#2A2A2E"/>${on?`<path d="M0 -40 L-160 -230 L160 -230Z" fill="#ef4444" opacity="${.25+.15*Math.sin(t*40)}"/><path d="M-160 -230 H160" stroke="#ef4444" stroke-width="8"/>`:''}</g>`;
+// 0 HOOK: اكتب اسمك بالتعليقات!
+SC[0]=(t,d,T)=>`${VB}${rays(t,'#7C4DDB','#B39DFF')}
+ ${g(540,640,.92+.08*Math.sin(t*9),`<rect x="-470" y="-140" width="940" height="280" rx="60" fill="#fff" stroke="#1C1C1E" stroke-width="10"/>`+BT(0,48,'اكتب اسمك!',1,'#1C1C1E',140))}
+ ${g(540,1060,Math.max(0,PB(t,.35,.4)),`<rect x="-420" y="-90" width="840" height="180" rx="40" fill="#1C1C1E" stroke="#FFD23F" stroke-width="8"/><text y="-8" text-anchor="middle" font-size="40" fill="#aaa" ${FT} direction="rtl">أضف تعليقًا…</text><text y="56" text-anchor="middle" font-size="64" fill="#FFD23F" ${FT} direction="rtl">${'اسمك هنا'.slice(0,Math.floor(cl((t-.6)/1)*9))}</text>`)}
+ ${g(800+Math.sin(t*14)*30,1260+Math.cos(t*14)*14,1,`<path d="M-20 0 L120 -140 L150 -110 L10 30Z" fill="#FFD23F" stroke="#1C1C1E" stroke-width="6"/><path d="M-20 0 L10 30 L-34 44Z" fill="#1C1C1E"/>`)}</svg>`;
+// 1 WHY: عشان يطلع اسمك في قائمة متابعين سرد
+SC[1]=(t,d,T)=>`${VB}${rays(t,'#FF8A00','#FFC266')}
+ ${BT(540,520,'عشان يطلع اسمك…',PB(t,.05,.35),'#fff',96)}
+ ${g(540,980,Math.max(0,PB(t,.3,.45)),`<rect x="-430" y="-300" width="860" height="600" rx="44" fill="#F4EFE6" stroke="#1C1C1E" stroke-width="9"/><rect x="-330" y="-360" width="660" height="110" rx="55" fill="#FFD23F" stroke="#1C1C1E" stroke-width="6"/><text y="-286" text-anchor="middle" font-size="56" fill="#1C1C1E" ${FT} direction="rtl">قائمة المتابعين</text>
+  ${[...Array(9)].map((_,i)=>{const x=-270+(i%3)*270,y=-170+Math.floor(i/3)*150,me=i===4;return `<g opacity="${cl((t-.5-i*.06)/.2)}"><rect x="${x-115}" y="${y-50}" width="230" height="100" rx="24" fill="${me?'#C23B30':PCOL[i%8]}" stroke="#1C1C1E" stroke-width="5"/><text x="${x}" y="${y+16}" text-anchor="middle" font-size="44" fill="${me||PCOL[i%8]!=='#F2F2F0'?'#fff':'#1C1C1E'}" ${FT} direction="rtl">${me?'أنت!':'…'}</text></g>`}).join('')}`)}
+ ${g(540,1530,Math.max(0,PB(t,1,.4))*1.1,subBtn(t,t>1.8))}</svg>`;
+// 2 yesterday's list + draw
+function hi19(T){const t0=TL.sent[2].s+1.2,t1=TL.sent[3].s-.4;if(T<t0)return -1;const N=GN.length;const u=cl((T-t0)/(t1-t0));const steps=Math.max(12,Math.min(30,N*3));const k=Math.floor(steps*(1-Math.pow(1-u,2.3)));return ((WI-steps+k)%N+N)%N}
+const C19=Math.min(5,Math.max(2,Math.ceil(Math.sqrt(GN.length)))),R19=Math.ceil(GN.length/C19),CW19=Math.min(380,900/C19),CH19=Math.min(170,CW19*.45);
+const gx19=i=>540+(C19-1)/2*CW19-(i%C19)*CW19, gy19=i=>1000-(R19-1)/2*(CH19+30)+Math.floor(i/C19)*(CH19+30);
+const BOXH=Math.max(520,R19*(CH19+30)+200);
+const gridBg19=()=>`<rect width="1080" height="1920" fill="#1FA7A0"/><rect x="40" y="${1000-BOXH/2}" width="1000" height="${BOXH}" rx="44" fill="#F4EFE6" stroke="#1C1C1E" stroke-width="8"/>
+ <rect x="110" y="${1000-BOXH/2-75}" width="860" height="125" rx="62" fill="#FFD23F" stroke="#1C1C1E" stroke-width="6"/><text x="540" y="${1000-BOXH/2+10}" text-anchor="middle" font-size="62" fill="#1C1C1E" ${FT} direction="rtl">قائمة متابعين أمس</text>`;
+const cell19=(n,i,hi,a)=>{const x=gx19(i),y=gy19(i),fs=Math.min(72,CW19*.2);return `<g opacity="${a}">${hi?`<rect x="${x-CW19/2+2}" y="${y-CH19/2-6}" width="${CW19-4}" height="${CH19+12}" rx="30" fill="#FFD23F"/>`:''}<rect x="${x-CW19/2+14}" y="${y-CH19/2+4}" width="${CW19-28}" height="${CH19-8}" rx="26" fill="${PCOL[i%8]==='#F2F2F0'?'#2F6BFF':PCOL[i%8]}" stroke="#1C1C1E" stroke-width="6"/><text x="${x}" y="${y+fs*.36}" text-anchor="middle" font-size="${fs}" fill="#fff" ${FT} direction="rtl">${n}</text></g>`};
+SC[2]=(t,d,T)=>{const h=hi19(T);return `${VB}${gridBg19()}${GN.map((n,i)=>cell19(n,i,h===i,cl((t*3-Math.floor(i/C19))/1))).join('')}
+ ${h>=0?g(gx19(h),gy19(h),1+.06*Math.sin(t*30),`<rect x="${-CW19/2+6}" y="${-CH19/2-2}" width="${CW19-12}" height="${CH19+4}" rx="30" fill="none" stroke="#C23B30" stroke-width="12"/>`):''}
+ ${g(540,1810,Math.max(0,PB(t,.8,.4)),`<rect x="-420" y="-60" width="840" height="120" rx="60" fill="#C23B30"/><text y="22" text-anchor="middle" font-size="58" fill="#fff" ${FT} direction="rtl">مين بطل الحلقة؟</text>`)}</svg>`};
+// 3 winner card
+SC[3]=(t,d,T)=>`${VB}${rays(t,'#22B07D','#7CF0B5')}
+ ${BT(540,520,'بطل الحلقة',PB(t,.05,.35),'#fff',110)}
+ ${g(540,960,Math.max(0,PB(t,.2,.45)),`<rect x="-460" y="-230" width="920" height="420" rx="40" fill="#fff" stroke="#1C1C1E" stroke-width="10"/>
+  <circle cx="340" cy="-110" r="66" fill="${CU}"/><text x="340" y="-86" text-anchor="middle" font-size="66" fill="#fff" ${FT}>${WIN.name[0]}</text>
+  <text x="250" y="-118" text-anchor="start" font-size="44" fill="#1C1C1E" ${FT} direction="rtl">${WIN.handle}</text>
+  <text x="250" y="-68" text-anchor="start" font-size="30" fill="#888" ${FT} direction="rtl">تعليق على يوتيوب</text>
+  <text x="250" y="60" text-anchor="start" font-size="${WIN.text.length>12?64:96}" fill="#1C1C1E" ${FT} direction="rtl">${WIN.text}</text>`)}
+ ${conf(t,.4,60)}
+ ${t>.9?BT(540,1450,'مبروك يا '+WIN.name+'!',PB(t,.9,.35),'#FFD23F',100):''}</svg>`;
+// 4 the trick: sticker from milk onto chocolate
+SC[4]=(t,d,T)=>`${VB}${store(t)}
+ ${g(250,1060,1.45,abuSaad(t,'neutral'))}${counter(-20,520)}
+ ${g(480,1180,1.1,milk(1,t<.9))}${g(760,1180,.95,choco(1,t>2.3?'٢ ر.س':''))}
+ ${t<2.3?peel(t,.9):''}
+ ${g(930,1420,1.1,cust(t,t>2?'laugh':'neutral',amp(T)))}
+ ${g(540,560,Math.max(0,PB(t,.1,.4)),`<rect x="-400" y="-80" width="800" height="160" rx="40" fill="#1C1C1E" stroke="#FFD23F" stroke-width="8"/><text y="24" text-anchor="middle" font-size="70" fill="#FFD23F" ${FT} direction="rtl">حيلة الملصق!</text>`)}</svg>`;
+// 5 customer: بريالين بس!
+SC[5]=(t,d,T)=>`${VB}${store(t)}${counter(-20,1120)}
+ ${g(420,1150,1.15+.04*Math.sin(t*3),choco(1,'٢ ر.س'))}
+ ${g(900,1000,1.2,cust(t,'happy',amp(T)))}
+ ${g(560,560,Math.max(0,PB(t,.15,.4)),bubble('كم؟ بريالين بس!',700,64,1))}</svg>`;
+// 6 barcode scan → 35
+SC[6]=(t,d,T)=>{const on=t>.6,show=t>1.4;return `${VB}${rays(t,'#14213d','#22325a')}
+ ${g(540,1150,1.3,choco(1,'٢ ر.س'))}${g(540,1590,1.4,scanner(t,on&&!show))}
+ ${g(540,560,Math.max(0,show?PB(t,1.4,.4):0)*1.3,pos('٣٥ ر.س','#16a34a',t))}
+ ${show?BT(540,830,'الباركود يقول الصدق!',PB(t,1.7,.35),'#FFD23F',80):''}</svg>`};
+// 7 Abu Saleh laughs
+SC[7]=(t,d,T)=>`${VB}${store(t)}${counter(-20,1120)}
+ ${g(330,1060,1.5,abuSaad(t,'laugh',amp(T)))}${g(860,1080,1.2,cust(t,'shock',0))}${g(860,890,1.2,sweat(t))}
+ ${g(540,560,Math.max(0,PB(t,.1,.4)),bubble('الباركود ما يكذب يا حبيبي!',860,54,0))}</svg>`;
+// 8 CTA + loop
+SC[8]=(t,d,T)=>{const back=cl((t-(d-.45))/.4);return `${VB}${rays(t,'#7C4DDB','#B39DFF')}
+ ${g(540,560,Math.max(0,PB(t,.05,.4)),subBtn(t,t>1.4))}
+ ${g(540,920,Math.max(0,PB(t,.5,.4)),`<rect x="-460" y="-170" width="920" height="340" rx="40" fill="#1C1C1E" stroke="#fff" stroke-width="8"/><text y="-40" text-anchor="middle" font-size="68" fill="#FFD23F" ${FT} direction="rtl">اكتب اسمك بالتعليقات</text><text y="70" text-anchor="middle" font-size="60" fill="#fff" ${FT} direction="rtl">يمكن تكون البطل الجاي!</text>`)}
+ ${back>0?`<g opacity="${back}">${SC[0](0.02,1,0).replace(VB,'').replace('</svg>','')}</g>`:''}</svg>`};
+const TR=['none','wipeR','flash','iris','blurZoom','none','flash','wipeR','iris'];
