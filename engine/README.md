@@ -365,3 +365,5 @@ REFERENCE VIDEOS (study camera/editing): _RZacypQOxE, GAybZ7Ph4TU, 6EGqV6Jr7iA �
 ## 📝 2026-12-22 OWNER RULE (from 12-23 on) — names short OPENING is fixed, template varies
 - First seconds of EVERY names short MUST be: «اكتب اسمك!» hook → why: «عشان يطلع اسمك في قائمة المتابعين» → «وهذي قائمة متابعين أمس» (show yesterday's names list) → then draw/winner → then the new story/trick.
 - This opening is what brought the views. Keep it every day; only change look/setting/story/colors after it.
+
+- 2026-12-23 DONE (scheduled run): long16 «ماذا لو انقطع الإنترنت عن العالم كله… يوم كامل؟!» VKAEFvcdF1E (7:00, engine long/long16_src, Puck voice) + baqala19 wj-0h31ygzY (new fixed opening: اكتب اسمك → ليش → قائمة متابعين أمس → سحب; winner كيان @عليالقحطاني-ط8ث, trick = swapped price sticker) + clip vaZQNDAhxTE. vidIQ 3/3. Bridge dropped before Studio steps → NEXT RUN FIRST: set long/sard_long16_thumbnail.jpg on VKAEFvcdF1E, NOT_MFK on all 3, reply to كيان's comment on XU7MP_1JtUU. AI Studio TTS once improvised extra sentences after the text → style box now ends with "Read ONLY the given text… do not add anything"; always ASR-check chunk tails.
