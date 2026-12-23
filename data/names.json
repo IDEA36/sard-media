@@ -124,6 +124,25 @@
    "baqala18",
    "2026-12-22",
    "XU7MP_1JtUU"
+  ],
+  [
+   "كيان",
+   "@عليالقحطاني-ط8ث",
+   "",
+   "baqala19",
+   "2026-12-23",
+   "wj-0h31ygzY",
+   {
+    "seed": 1798027143,
+    "from": "XU7MP_1JtUU",
+    "pool": [
+     "أسامة",
+     "أسيل",
+     "إيلاف",
+     "كيان"
+    ],
+    "reply": "pending (bridge disconnected)"
+   }
   ]
  ],
  "real": [
@@ -1556,7 +1575,31 @@
    "published": "2026-12-22 manual session (~08:55Z)",
    "engine": "long/long15_src",
    "notMFK": true,
-   "note": "logged by scheduled run; baqala18 XU7MP_1JtUU same day"
+   "note": "logged by scheduled run; baqala18 XU7MP_1JtUU same day",
+   "ctrCheck": {
+    "at": "2026-12-23 ~12:05Z",
+    "impressions": 57,
+    "ctr": "8.0%",
+    "action": "none (CTR fine)"
+   }
+  },
+  "2026-12-23": {
+   "id": "VKAEFvcdF1E",
+   "title": "ماذا لو انقطع الإنترنت عن العالم كله… يوم كامل؟! 📵🌍",
+   "len": "7:00",
+   "published": "2026-12-23 ~12:03Z public (scheduled run)",
+   "engine": "long/long16_src (long12/15 flat motion-graphics engine + tpl16 scenes, music+ambience)",
+   "voice": "Google AI Studio Puck, friendly big-brother Najdi style + 'read only the text' rule (chunk 0 had an improvised tail → trimmed)",
+   "thumb": "long/sard_long16_thumbnail.jpg — NOT set yet (bridge disconnected, vidIQ credits 1) → set in Studio next run",
+   "notMFK": "pending — set NOT_MFK in Studio next run (all 3 videos)",
+   "clipShort": {
+    "id": "vaZQNDAhxTE",
+    "publishAt": "2026-12-23T13:10:00Z"
+   },
+   "shortsToday": {
+    "baqala19": "wj-0h31ygzY (publishAt 12:40Z)"
+   },
+   "ctrCheckDue": "2026-12-24 after 12:00Z"
   }
  }
 }
