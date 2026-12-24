@@ -367,3 +367,10 @@ REFERENCE VIDEOS (study camera/editing): _RZacypQOxE, GAybZ7Ph4TU, 6EGqV6Jr7iA �
 - This opening is what brought the views. Keep it every day; only change look/setting/story/colors after it.
 
 - 2026-12-23 DONE (scheduled run): long16 «ماذا لو انقطع الإنترنت عن العالم كله… يوم كامل؟!» VKAEFvcdF1E (7:00, engine long/long16_src, Puck voice) + baqala19 wj-0h31ygzY (new fixed opening: اكتب اسمك → ليش → قائمة متابعين أمس → سحب; winner كيان @عليالقحطاني-ط8ث, trick = swapped price sticker) + clip vaZQNDAhxTE. vidIQ 3/3. Bridge dropped before Studio steps → NEXT RUN FIRST: set long/sard_long16_thumbnail.jpg on VKAEFvcdF1E, NOT_MFK on all 3, reply to كيان's comment on XU7MP_1JtUU. AI Studio TTS once improvised extra sentences after the text → style box now ends with "Read ONLY the given text… do not add anything"; always ASR-check chunk tails.
+
+## 🛑 2026-12-24 OWNER RULE (overrides 12-22 everyday-series & all older plans)
+- EXACTLY 2 uploads/day: 1 long in the WABAR style (mJ-xo_ul77o, 16.5K views) + 1 names short. NO promo/clip shorts, NO سؤال اليوم, NO ماذا لو.
+- Long = real Saudi/Arab dramatic story/mystery, realistic cinematic images (NOT flat cartoons), Wabar-like opening & realistic thumbnail. Owner hated the cartoon thumbnail of OS20OVhhoSo.
+- Names short opening fixed (see 12-22 rule). Space uploads ≥3h.
+- Data 12-14→12-24: Wabar 16.5K; every other long <600. Names shorts eps 13/15 = 5.7K/6.7K, eps 16–18 collapsed (<100) when 3–4 shorts/day were posted → cannibalization.
+- Scheduled task trig_01HeLKV2qJAmja9fd9WV8EEC prompt rewritten 12-24 to these rules.
