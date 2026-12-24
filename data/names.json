@@ -1590,8 +1590,8 @@
    "published": "2026-12-23 ~12:03Z public (scheduled run)",
    "engine": "long/long16_src (long12/15 flat motion-graphics engine + tpl16 scenes, music+ambience)",
    "voice": "Google AI Studio Puck, friendly big-brother Najdi style + 'read only the text' rule (chunk 0 had an improvised tail → trimmed)",
-   "thumb": "long/sard_long16_thumbnail.jpg — NOT set yet (bridge disconnected, vidIQ credits 1) → set in Studio next run",
-   "notMFK": "pending — set NOT_MFK in Studio next run (all 3 videos)",
+   "thumb": "long/sard_long16_thumbnail.jpg — set in Studio 2026-12-24",
+   "notMFK": true,
    "clipShort": {
     "id": "vaZQNDAhxTE",
     "publishAt": "2026-12-23T13:10:00Z"
@@ -1599,7 +1599,31 @@
    "shortsToday": {
     "baqala19": "wj-0h31ygzY (publishAt 12:40Z)"
    },
-   "ctrCheckDue": "2026-12-24 after 12:00Z"
+   "ctrCheckDue": "2026-12-24 after 12:00Z",
+   "ctrCheck": {
+    "at": "2026-12-24 ~13:30Z (~25h)",
+    "impressions": 59,
+    "ctr": "1.7%",
+    "views": 5,
+    "action": "thumbnail changed once: set long/sard_long16_thumbnail.jpg in Studio (was auto frame) + NOT_MFK saved"
+   }
+  },
+  "2026-12-24": {
+   "id": "8TXi8e2ifuk",
+   "title": "ماذا لو صرت تفهم كلام الحيوانات… يوم كامل؟! 🐱🐝",
+   "len": "4:13",
+   "published": "2026-12-24 ~13:35Z public (scheduled run)",
+   "engine": "long/long17_src (long16 engine + tpl17 animal scenes: cat/ants/crow/bees/sheep/dolphins/elephant)",
+   "voice": "Google AI Studio Puck, friendly big-brother Najdi style (2 empty generations retried)",
+   "thumb": "long/sard_long17_thumbnail.jpg (set in Studio)",
+   "notMFK": true,
+   "clipShort": {
+    "id": "PwjAtejXueU",
+    "published": "2026-12-24 ~13:36Z",
+    "notMFK": true
+   },
+   "vidiqUploads": "2/3 used",
+   "ctrCheckDue": "2026-12-25 after 13:35Z"
   }
  }
 }
