@@ -374,3 +374,4 @@ REFERENCE VIDEOS (study camera/editing): _RZacypQOxE, GAybZ7Ph4TU, 6EGqV6Jr7iA �
 - Names short opening fixed (see 12-22 rule). Space uploads ≥3h.
 - Data 12-14→12-24: Wabar 16.5K; every other long <600. Names shorts eps 13/15 = 5.7K/6.7K, eps 16–18 collapsed (<100) when 3–4 shorts/day were posted → cannibalization.
 - Scheduled task trig_01HeLKV2qJAmja9fd9WV8EEC prompt rewritten 12-24 to these rules.
+- 12-24: Canva team التميز بلس (Education) AI image quota EXHAUSTED (Dream Lab 99%, MCP generate-image 'exceeded your credit quota'); renews 2026-12-31. Owner says use التميز بلس. Until then: real public-domain photos (Wikimedia/NASA/Saudi gov) labelled «لقطة حقيقية» + Ken Burns.
